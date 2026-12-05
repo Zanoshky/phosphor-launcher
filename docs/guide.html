@@ -65,7 +65,7 @@
 <section class="box " id="tour" aria-labelledby="tour-h"><h2 class="tag" id="tour-h">04 the tour, tips and the cheat sheet</h2>
 
 <p>The tour starts by itself after the first run. It has three steps, each one gesture tried on your real home: <code>swipe sideways</code> between pages, <code>swipe up</code> for apps and search, and <code>hold for the menu</code>. A ghost finger shows it, then you do it. The card has <code>‹ back</code>, <code>skip ›</code> and <code>end</code>; on the last step skip reads <code>finish ›</code>. TalkBack reads each step.</p>
-<p>A ready page often fills the whole screen with panels. Then the hold step asks you to tap ◆ up top instead, which opens the same menu. With the top bar hidden it asks you to hold a panel and let go, then tap <code>main menu</code> in its menu.</p>
+<p>A ready page often fills the whole screen with panels. Then the hold step asks you to tap ◆ up top instead, which opens the same menu. With the top bar hidden it asks you to hold a panel and let go, then tap <code>home ›</code> and <code>main menu</code> in its menu.</p>
 <p>The last card offers the <code>gesture cheat sheet</code>. If you changed your pages or panels during the tour, it also offers <code>undo the tour</code>, which puts them back, or <code>keep it like this</code>.</p>
 <h3>Tips</h3>
 <p>After the tour, short tips show one at a time, the first time each thing is near: the ◆ menu, the page name up top, your shortcuts, reading a notification, quick actions, a panel's menu and borders. A tip waits until the home is calm. <code>got it</code> puts it away for good. Main menu, <code>help</code>, <code>tips</code> shows them all again.</p>
@@ -95,20 +95,20 @@
   <dt>hold a quick action</dt><dd>pick your quick actions</dd>
   <dt>tap the weather</dt><dd>next place</dd>
   <dt>tap the clock</dt><dd>your clock app</dd>
-  <dt>hold a panel, let go</dt><dd>its own menu: size, move, replace</dd>
+  <dt>hold a panel, let go</dt><dd>its own menu: shows, look, options, place, remove, home. See <a href="#move">panel menus</a></dd>
   <dt>drag a border</dt><dd>resize panels</dd>
   <dt>double tap a border</dt><dd>side by side, or stacked again</dd>
   <dt>hold a panel, drag</dt><dd>move, swap or split, in edit mode or with <code>keep in place</code> off</dd>
 </dl>
 <p class="note">When the top bar is hidden, tap the empty top row for the main menu, and use <code>pages</code> in it in place of the path. Nothing needs a swipe: every swipe has a tap way too.</p>
 <h3 id="menu">The main menu</h3>
-<p>Hold empty space, or tap ◆ up top. If a page has no empty space, hold a panel and let go: its menu has a <code>main menu</code> row. Or type <code>:menu</code>.</p>
+<p>Hold empty space, or tap ◆ up top. If a page has no empty space, hold a panel and let go: its menu has <code>home ›</code>, and the main menu is in there. Or type <code>:menu</code>.</p>
 <dl class="keys">
   <dt>looks</dt><dd>the twenty <a href="#presets-look">presets</a>, then fine tune for one setting at a time</dd>
   <dt>ready pages</dt><dd>add a new page, ready made or classic. See <a href="#pages">pages</a>.</dd>
   <dt>add a panel</dt><dd>the picker. See <a href="#add">add a panel</a>.</dd>
   <dt>pages</dt><dd>every page, this page's name, order and removal, and go to</dd>
-  <dt>edit layout</dt><dd>one <code>move and size</code> row, straight into edit mode (also in a panel's hold menu), <code>move a panel</code> from a list, and <code>keep in place</code>. The size and move rows live inside edit mode.</dd>
+  <dt>edit layout</dt><dd>one <code>move and size</code> row, straight into edit mode (also under <code>home ›</code> in a panel's menu), <code>move a panel</code> from a list, and <code>keep in place</code>. You move and size panels by dragging inside edit mode, or with <code>rearrange</code> in a panel's <code>place</code> row.</dd>
   <dt>set as home</dt><dd>only until Phosphor is your home</dd>
   <dt>finish setup</dt><dd>only while setup steps are open</dd>
   <dt>help</dt><dd>tour and gestures (the tour, the gesture list, tips and the setup guide), the user guide, report a bug, privacy and permissions, more apps by zanoshky, insider and about with the version. Commands, the text editor and editor look sit under <code>customize</code>, <code>rice</code></dd>
@@ -144,7 +144,7 @@
 <ul class="term">
   <li><b>Add an app:</b> tap a <code>+</code> on the shelf and pick from <code>add to the shelf</code>.</li>
   <li><b>Open an app:</b> tap its cell.</li>
-  <li><b>Change the shelf:</b> hold an app and let go. The panel menu starts with <code>open</code>, <code>change app ›</code>, <code>move left</code>, <code>move right</code> and <code>remove from shelf</code>, then <code>apps on the shelf ›</code> and <code>labels</code>.</li>
+  <li><b>Change the shelf:</b> hold an app and let go. The panel menu starts with <code>open</code>, <code>change app ›</code>, <code>move left</code>, <code>move right</code> and <code>remove from shelf</code>, one row each with ↵. Then come <code>look</code> for the icons and <code>options ›</code>, which holds <code>apps on the shelf ›</code> and <code>labels</code>.</li>
   <li><b>Size:</b> <code>size</code> in the same menu, or the <code>◢</code> corner in edit mode.</li>
   <li><b>Labels:</b> auto, on or off. Auto shows names when there is room. The same row is in settings, <code>home</code>, <code>app shelf labels</code>.</li>
 </ul>
@@ -200,7 +200,7 @@
 <p>Free cells show a blueprint: a dashed grid with a <code>+</code> and the size of the free space. Each panel gets a frame with its size, a <code>✕</code> to remove it and a <code>◢</code> corner to resize it. The line under the strip says what you can do, and tapping it opens help.</p>
 <p>Back, home, <code>done</code> or opening the app list leave edit mode. Every change is already saved.</p>
 <h3 id="keep">Keep in place</h3>
-<p><code>keep in place</code> is on by default. It stops panels moving by accident outside edit mode. Edit mode always moves and sizes them. Turn it off in the main menu, <code>edit layout</code>, in any panel's menu, or in settings, <code>home</code>.</p>
+<p><code>keep in place</code> is on by default. It stops panels moving by accident outside edit mode. Edit mode always moves and sizes them. Turn it off in the main menu, <code>edit layout</code>, under <code>home ›</code> in any panel's menu, or in settings, <code>home</code>.</p>
 <p>The page is a grid of cells: 4 columns on a phone, 6 on a small tablet or a phone in landscape, 8 on a big tablet. Sizes read like Android widgets: <code>4x2</code> means 4 columns by 2 rows. Landscape and tablets keep their own placement.</p>
 
 </section>
@@ -219,17 +219,33 @@
 
 <section class="box " id="move" aria-labelledby="move-h"><h2 class="tag" id="move-h">10 move, resize and remove</h2>
 
+<h3 id="panelmenu">A panel's menu</h3>
+<p>Hold a panel and let go, or tap it in edit mode. Every panel has the same short menu, in the same order. A row that has nothing to show is left out:</p>
+<dl class="keys">
+  <dt>shows <code>3 of 5 ›</code></dt><dd>what the panel shows, with one on or off mark each. Every panel with a boxed title can hide it. Two groups: <code>on the panel</code> and <code>motion</code>. <code>show everything</code> turns them all back on.</dd>
+  <dt>look</dt><dd>one row you tap to step through the panel's looks, like <code>‹ big numbers ›</code> on the weather panel. A shelf steps its icons here.</dd>
+  <dt>options <code>4 ›</code></dt><dd>the rows only this kind of panel has, like the places of the weather panel or the visualizer of the player. A clock has <code>scanlines</code> here: the scanline look on clocks only, over the screen glass. Panels that show a time have their 12 or 24 hour choice here too.</dd>
+  <dt>actions</dt><dd>one row for each thing the panel can do, each with ↵ at its end.</dd>
+  <dt>place <code>4x2 · page 1 ›</code></dt><dd>its size and page, then <code>rearrange</code>, <code>move to page</code> and <code>replace with</code>.</dd>
+  <dt>remove <code>✗</code></dt><dd>takes the panel off the page. The edit strip offers undo for 6 seconds.</dd>
+  <dt>home <code>›</code></dt><dd>things about the page, not the panel: <code>add a window</code>, <code>move and size</code>, <code>keep in place</code>, <code>customize</code> and <code>main menu</code>.</dd>
+</dl>
+<p>Change a row and the menu stays open, at the same place in the list, so you can change the next one. Only <code>‹</code> (one menu up), <code>✗</code>, back or a tap outside leave it. A row that opens another screen leaves on purpose, like <code>remove</code>.</p>
+<p id="focussheet">Since 3.31 the menu opens as a sheet beside the panel, on the half of the screen the panel is not in. It is as tall as its rows, its border lines up with the panel borders, and it starts on the top bar row when it sits at the top. The rest of the screen dims, so only the panel you are editing stays lit, and you see each change as you make it.</p>
+<p>Moving without a drag (taps only): tap <code>place</code>, then <code>rearrange</code>. Phosphor goes into edit mode with the panel picked up. Drag it, or just tap the spot on the page where it should go. The old move arrows, swap, free space, beside and size rows are gone. To resize, drag the <code>◢</code> corner in edit mode.</p>
 <p>In edit mode:</p>
 <ul class="term">
-  <li><b>Tap a panel</b> for its menu: <code>what it shows</code> (every panel with a boxed title can hide it), the panel's own rows, <code>scanlines</code> (the scanline look on this kind of panel only, over the screen glass), <code>size ›</code> (wider, narrower, taller, shorter), <code>move ›</code>, <code>replace with ›</code>, <code>move to page ›</code>, <code>add a window</code>, <code>keep in place</code>, <code>remove</code> and <code>done</code>.</li>
+  <li><b>Tap a panel</b> for its menu, the one above.</li>
   <li><b>Hold and drag</b> a panel to move it. Drop it on another panel to swap them, or near an edge to split that space.</li>
   <li><b>Drag the ◢ corner</b> to resize. It grows only into free cells.</li>
   <li><b>Tap ✕</b> to remove a panel. The strip offers undo for 6 seconds.</li>
 </ul>
-<p>Outside edit mode, hold a panel and let go for the same menu, with <code>edit layout</code> and <code>main menu</code> added. Tool panels add their own rows to it. With <code>keep in place</code> off, you can also hold and drag a panel outside edit mode.</p>
+<p>Outside edit mode, hold a panel and let go for the same menu. Tool panels add their own rows to it. With <code>keep in place</code> off, you can also hold and drag a panel outside edit mode.</p>
 <p>While you drag, a line at the top or bottom says what will happen: MOVE, ADD, SWAP, SPLIT, RESIZE, or NO ROOM when it does not fit.</p>
+<h3 id="panelsettings">All panel settings in one place</h3>
+<p>Open settings and tap <code>panels</code>. It lists every kind of panel, in the picker's groups, and each one opens its <code>look</code>, <code>options ›</code> and <code>motion ›</code>: the same rows as the panel's own menu, but they change the kind for every panel of it. What belongs to one panel on a page, its parts, place, remove and home, is only in its own menu. A pro panel without pro has one row to the pro page. Settings search finds these rows too: type <code>visualizer</code> or <code>icon pack</code> and tap the result.</p>
 <h3 id="replace">Replace with</h3>
-<p>Tap <code>replace with ›</code> in a panel's menu to put another panel in its place. The panel picker opens with its live previews, but it shows only the panels that fit that box, and each card says <code>⇄ swap</code>. Tap one and it takes the same place at the same size, so nothing else on the page moves. Pick <code>android widget</code> (pro) and the widget chooser opens for that box. When nothing fits, the picker says <code>no other panel fits this box</code>.</p>
+<p>Tap <code>place</code>, then <code>replace with ›</code> in a panel's menu to put another panel in its place. The panel picker opens with its live previews, but it shows only the panels that fit that box, and each card says <code>⇄ swap</code>. Tap one and it takes the same place at the same size, so nothing else on the page moves. Pick <code>android widget</code> (pro) and the widget chooser opens for that box. When nothing fits, the picker says <code>no other panel fits this box</code>.</p>
 
 </section>
 
@@ -390,7 +406,7 @@
 
 <section class="box " id="tools" aria-labelledby="tools-h"><h2 class="tag" id="tools-h">17 tool pages and panels</h2>
 
-<p>Any page can be a tool: type <code>:layout</code> and the tool's name, like <code>:layout habits</code>. Then the tool fills the whole page and fits any text size. Many tools also come on a <a href="#ready">ready page</a>. Every tool is also a panel in the picker, so you can put several on one page. Hold a tool panel and let go for its own rows, after <code>what it shows</code>.</p>
+<p>Any page can be a tool: type <code>:layout</code> and the tool's name, like <code>:layout habits</code>. Then the tool fills the whole page and fits any text size. Many tools also come on a <a href="#ready">ready page</a>. Every tool is also a panel in the picker, so you can put several on one page. Hold a tool panel and let go for its own rows: its choices under <code>look</code> and <code>options ›</code>, and its actions as rows of their own.</p>
 <dl class="keys">
   <dt>todo</dt><dd>a todo list to add, tick and clear</dd>
   <dt>pomodoro</dt><dd>a focus timer with breaks and rounds. A focus round counts down 5 4 3 2 1 with a soft buzz first. Tap during the count to call it off. It buzzes when a phase ends, even with the screen off.</dd>
@@ -681,6 +697,7 @@
   <dt>look</dt><dd>looks, theme, wallpaper, fine tune</dd>
   <dt>motion and battery</dt><dd>frame rate, animations, touch ripples, page swipe line, letters by the line</dd>
   <dt>home</dt><dd>you, top bar, status bar, keep in place, app dock, app shelf icons, app shelf labels, hide passwords, app order, open the only match, quick actions, keyboard first, pull down, rotation, hinge gap, lock gesture, notifications, notification badges, app list, list options, hold time, text lines, hidden apps</dd>
+  <dt>panels</dt><dd>every kind of panel with its look, options and motion. See <a href="#panelsettings">all panel settings</a>.</dd>
   <dt>clock and weather</dt><dd>clock, clock font (block, round, led, ascii, shade, round led), date format, units, weather places, forecast model, calendar app</dd>
   <dt>feel</dt><dd>haptics (off, soft, normal, strong), scroll ticks, try every effect</dd>
   <dt>phone</dt><dd>lock screen, screen saver, link devices</dd>
