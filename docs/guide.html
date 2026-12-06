@@ -110,7 +110,7 @@
   <dt>ready pages</dt><dd>add a new page, ready made or classic. See <a href="#pages">pages</a>.</dd>
   <dt>add a panel</dt><dd>the picker. See <a href="#add">add a panel</a>.</dd>
   <dt>pages</dt><dd>every page, this page's name, order and removal, and go to</dd>
-  <dt>edit layout</dt><dd>one <code>move and size</code> row, straight into edit mode (also under <code>home ›</code> in a panel's menu), <code>move a panel</code> from a list, and <code>keep in place</code>. You move and size panels by dragging inside edit mode, or with <code>rearrange</code> in a panel's <code>place</code> row.</dd>
+  <dt>edit layout</dt><dd>one <code>move and size</code> row, straight into edit mode (also under <code>home ›</code> in a panel's menu, and since 3.35 in its <code>place</code> menu: hold the panel, let go, <code>place</code>, <code>move and size</code>), <code>move a panel</code> from a list, and <code>keep in place</code>. You move and size panels by dragging inside edit mode, or with <code>rearrange</code> in a panel's <code>place</code> row.</dd>
   <dt>set as home</dt><dd>only until Phosphor is your home</dd>
   <dt>finish setup</dt><dd>only while setup steps are open</dd>
   <dt>help</dt><dd>tour and gestures (the tour, the gesture list, tips and the setup guide), the user guide, report a bug, privacy and permissions, more apps by zanoshky, insider and about with the version. Commands, the text editor and editor look sit under <code>settings</code>, <code>rice</code></dd>
@@ -201,6 +201,7 @@
 <p>Pages, looks and settings are in the main menu, one hold or a tap on ◆ away.</p>
 <p>Free cells show a blueprint: a dashed grid with a <code>+</code> and the size of the free space. Each panel gets a frame with its size, a <code>✕</code> to remove it and a <code>◢</code> corner to resize it. The line under the strip says what you can do, and tapping it opens help.</p>
 <p>Back, home, <code>done</code> or opening the app list leave edit mode. Every change is already saved.</p>
+<p>On a tablet, since 3.35, the border and corner handles near the screen edge always drag the panel. The page no longer slides away, and Android's back gesture no longer takes them.</p>
 <h3 id="keep">Keep in place</h3>
 <p><code>keep in place</code> is on by default. It stops panels moving by accident outside edit mode. Edit mode always moves and sizes them. Turn it off in the main menu, <code>edit layout</code>, under <code>home ›</code> in any panel's menu, or in settings, <code>home</code>.</p>
 <p>The page is a grid of cells: 4 columns on a phone, 6 on a small tablet or a phone in landscape, 8 on a big tablet. Sizes read like Android widgets: <code>4x2</code> means 4 columns by 2 rows. Landscape and tablets keep their own placement.</p>
@@ -360,6 +361,7 @@
 <section class="box " id="weather" aria-labelledby="weather-h"><h2 class="tag" id="weather-h">15 weather and places</h2>
 
 <p>Weather comes from Open Meteo. There is no account and no key. It is fetched at most every 30 minutes.</p>
+<p>Since 3.35 the weather panel also fits a small box. Under its full height it shows the temperature and the sky on one line, so a <code>4x2</code> weather works with big text, and at 200% text it no longer says it needs more room.</p>
 <p>Under settings, <code>clock and weather</code>, <code>weather places</code>:</p>
 <ul class="term">
   <li><code>add a city</code>: type a name. With only cities set, no location permission is needed.</li>
@@ -699,9 +701,10 @@
   <dt>support the developer</dt><dd>insider: an optional subscription, see <a href="#support">below</a></dd>
   <dt>about</dt><dd>the version. A tap replays the boot.</dd>
 </dl>
+<p id="sharesettings">Since 3.35 <code>copy settings</code> and <code>paste settings</code> are rows on the settings page itself, under a <code>share settings</code> header. Before, they were under <code>settings</code>, <code>rice</code>. The page title now reads <code>settings</code>, where it used to read customize. Copy puts your setup on the clipboard as plain text, and paste brings it back on this or another phone.</p>
 <p><code>rate us</code> sits just above help in the main menu: rate Phosphor on Google Play, or tell us what is wrong. Phosphor never asks on its own.</p>
 <p><code>hidden apps</code> lists the apps you hid, so you can bring one back. <code>hinge gap</code> keeps every panel off the fold on a two screen phone.</p>
-<p id="foldable">On a foldable, the folded and the open screen each keep their own home: which panels sit on a page, where and how big. Your pages, their names and what each panel shows stay shared. The first time you fold, the folded screen starts as a copy of the open one, and from then on a change on one screen leaves the other alone. While you edit, a short line says which screen's layout you are changing. Copy and paste settings carries both layouts. Turning the open screen keeps its layout, only resized, so every panel and every app on a shelf stays (since 3.24). Since 3.25 an older landscape layout saved before 3.24 no longer wins on an unfolded foldable, and it is cleared the first time the phone is turned. A phone turned on its side still lays the page out for the wide screen. On the short cover screen the line you type into, as when you sign in, stays above the keyboard and its toolbar. Phones that do not fold work as before. <code>app shelf icons</code> draws each app's own icon in your theme's inks. Work profile apps say "(work)".</p>
+<p id="foldable">On a foldable, the folded and the open screen each keep their own home: which panels sit on a page, where and how big. Your pages, their names and what each panel shows stay shared. The first time you fold, the folded screen starts as a copy of the open one, and from then on a change on one screen leaves the other alone. While you edit, a short line says which screen's layout you are changing. <code>copy settings</code> and <code>paste settings</code> carry both layouts. Turning the open screen keeps its layout, only resized, so every panel and every app on a shelf stays (since 3.24). Since 3.25 an older landscape layout saved before 3.24 no longer wins on an unfolded foldable, and it is cleared the first time the phone is turned. A phone turned on its side still lays the page out for the wide screen. On the short cover screen the line you type into, as when you sign in, stays above the keyboard and its toolbar. Phones that do not fold work as before. <code>app shelf icons</code> draws each app's own icon in your theme's inks. Work profile apps say "(work)".</p>
 <p>The tour, the cheat sheet, tips and the setup guide are in the main menu, under <code>help</code>, <code>tour and gestures</code>. Reset to defaults is its own row at the end of <code>help</code>. The text editor and editor look are under <code>settings</code>, <code>rice</code>. The player's rows and the weather style are in each panel's own menu.</p>
 <h3 id="textlines">Text lines</h3>
 <p>Settings, <code>home</code>, <code>text lines</code> steps through <code>full</code>, <code>quiet</code> and <code>bare</code>. Quiet hides the captions, counts and hints around a panel's content. Bare also hides every panel title, so the content gets all the room. Place names, unlocks and advice stay. A hold menu row that the level hides says so.</p>
