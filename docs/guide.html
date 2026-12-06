@@ -40,6 +40,8 @@
   <li><code>3 of 3 · make it your home</code>: <code>set as home</code>, <code>allow notifications</code> and <code>allow weather</code>. Tap <code>start</code> when you are ready.</li>
 </ol>
 <p><code>start</code> ends the first run and begins the <a href="#tour">tour</a>. Back goes one screen back, and on the first screen it skips. Change it all later: tap ◆ up top, then <code>looks</code> or <code>ready pages</code>.</p>
+<p id="firstlook">Since 3.33 a new install starts on the look <code>house</code>: true black with one blue light, and a smooth glow behind the panels. Other looks are one tap away in <code>looks</code>.</p>
+<p id="firsthint">Since 3.32 the three sample pages leave empty rows, so there is empty space to hold for the menu. On a new install a first hint sits in that empty space: <code>hold here for the menu</code> and <code>looks, pages and settings</code>. Tap it to open the menu. It goes away once you have opened the main menu 3 times. An older install that is updated does not get it.</p>
 <h3>Finish setup</h3>
 <p>The rest waits in the setup guide. While a step is open, the top bar says <code>◇ finish setup</code> and the main menu has a <code>finish setup</code> row with how many are left. The guide has six steps, and each step has a button that opens the right system screen. A step ticks itself once it is done.</p>
 <ol class="steps">
@@ -64,7 +66,7 @@
 
 <section class="box " id="tour" aria-labelledby="tour-h"><h2 class="tag" id="tour-h">04 the tour, tips and the cheat sheet</h2>
 
-<p>The tour starts by itself after the first run. It has three steps, each one gesture tried on your real home: <code>swipe sideways</code> between pages, <code>swipe up</code> for apps and search, and <code>hold for the menu</code>. A ghost finger shows it, then you do it. The card has <code>‹ back</code>, <code>skip ›</code> and <code>end</code>; on the last step skip reads <code>finish ›</code>. TalkBack reads each step.</p>
+<p>The tour starts by itself after the first run. It has three steps, each one gesture tried on your real home: <code>hold for the menu</code>, then <code>swipe sideways</code> between pages, then <code>swipe up</code> for apps and search. Since 3.32 the hold for the menu comes first. A ghost finger shows it, then you do it. The card has <code>‹ back</code>, <code>skip ›</code> and <code>end</code>; on the last step skip reads <code>finish ›</code>. TalkBack reads each step.</p>
 <p>A ready page often fills the whole screen with panels. Then the hold step asks you to tap ◆ up top instead, which opens the same menu. With the top bar hidden it asks you to hold a panel and let go, then tap <code>home ›</code> and <code>main menu</code> in its menu.</p>
 <p>The last card offers the <code>gesture cheat sheet</code>. If you changed your pages or panels during the tour, it also offers <code>undo the tour</code>, which puts them back, or <code>keep it like this</code>.</p>
 <h3>Tips</h3>
@@ -104,14 +106,14 @@
 <h3 id="menu">The main menu</h3>
 <p>Hold empty space, or tap ◆ up top. If a page has no empty space, hold a panel and let go: its menu has <code>home ›</code>, and the main menu is in there. Or type <code>:menu</code>.</p>
 <dl class="keys">
-  <dt>looks</dt><dd>the twenty <a href="#presets-look">presets</a>, then fine tune for one setting at a time</dd>
+  <dt>looks</dt><dd>the twelve <a href="#presets-look">presets</a>, then fine tune for one setting at a time</dd>
   <dt>ready pages</dt><dd>add a new page, ready made or classic. See <a href="#pages">pages</a>.</dd>
   <dt>add a panel</dt><dd>the picker. See <a href="#add">add a panel</a>.</dd>
   <dt>pages</dt><dd>every page, this page's name, order and removal, and go to</dd>
   <dt>edit layout</dt><dd>one <code>move and size</code> row, straight into edit mode (also under <code>home ›</code> in a panel's menu), <code>move a panel</code> from a list, and <code>keep in place</code>. You move and size panels by dragging inside edit mode, or with <code>rearrange</code> in a panel's <code>place</code> row.</dd>
   <dt>set as home</dt><dd>only until Phosphor is your home</dd>
   <dt>finish setup</dt><dd>only while setup steps are open</dd>
-  <dt>help</dt><dd>tour and gestures (the tour, the gesture list, tips and the setup guide), the user guide, report a bug, privacy and permissions, more apps by zanoshky, insider and about with the version. Commands, the text editor and editor look sit under <code>customize</code>, <code>rice</code></dd>
+  <dt>help</dt><dd>tour and gestures (the tour, the gesture list, tips and the setup guide), the user guide, report a bug, privacy and permissions, more apps by zanoshky, insider and about with the version. Commands, the text editor and editor look sit under <code>settings</code>, <code>rice</code></dd>
   <dt>settings</dt><dd>every setting. See the <a href="#settings">settings map</a>.</dd>
 </dl>
 
@@ -228,7 +230,7 @@
   <dt>actions</dt><dd>one row for each thing the panel can do, each with ↵ at its end.</dd>
   <dt>place <code>4x2 · page 1 ›</code></dt><dd>its size and page, then <code>rearrange</code>, <code>move to page</code> and <code>replace with</code>.</dd>
   <dt>remove <code>✗</code></dt><dd>takes the panel off the page. The edit strip offers undo for 6 seconds.</dd>
-  <dt>home <code>›</code></dt><dd>things about the page, not the panel: <code>add a window</code>, <code>move and size</code>, <code>keep in place</code>, <code>customize</code> and <code>main menu</code>.</dd>
+  <dt>home <code>›</code></dt><dd>things about the page, not the panel: <code>add a window</code>, <code>move and size</code>, <code>keep in place</code>, <code>settings</code> and <code>main menu</code>.</dd>
 </dl>
 <p>Change a row and the menu stays open, at the same place in the list, so you can change the next one. Only <code>‹</code> (one menu up), <code>✗</code>, back or a tap outside leave it. A row that opens another screen leaves on purpose, like <code>remove</code>.</p>
 <p id="focussheet">Since 3.31 the menu opens as a sheet beside the panel, on the half of the screen the panel is not in. It is as tall as its rows, its border lines up with the panel borders, and it starts on the top bar row when it sits at the top. The rest of the screen dims, so only the panel you are editing stays lit, and you see each change as you make it.</p>
@@ -485,7 +487,7 @@
 <dl class="keys">
   <dt>widgets</dt><dd>Android widgets from your other apps, drawn inside a phosphor box on the grid. The widget chooser shows each widget's own picture beside its row, as Android's own widget picker does, and each app's row shows one of its widgets. A widget stack holds several in one box: swipe to flip through.</dd>
   <dt>2fa codes</dt><dd>an authenticator for your sign in codes, kept encrypted on this phone only and never in a backup. Scan a QR code with the camera or from a picture, bring all your codes over from Google Authenticator in one scan, and keep your own backup file sealed with a passphrase.</dd>
-  <dt>editor</dt><dd>plain text and json files: open a file, format it, check it and walk it as a tree. <code>editor look</code> under <code>customize</code>, <code>rice</code> changes its extras.</dd>
+  <dt>editor</dt><dd>plain text and json files: open a file, format it, check it and walk it as a tree. <code>editor look</code> under <code>settings</code>, <code>rice</code> changes its extras.</dd>
   <dt>passwords</dt><dd>strong passwords and passphrases, made on the phone and never saved. The clipboard is cleared after. <code>hide passwords</code> in settings keeps them hidden until tapped.</dd>
   <dt>clipboard</dt><dd>what you copied, sealed on this phone, with pins. Off until you turn it on. Private copies like passwords are skipped.</dd>
   <dt>friend</dt><dd>fli, the terminal pet, as a panel: 18 pets with big line art, five traits (kindness, patience, playfulness, wisdom and humor) and 600 bits of everyday life advice. Feed it, pet it, play with it and ask it for advice. Roll an egg or type a seed.</dd>
@@ -538,36 +540,25 @@
 </dl>
 <p>Glass follows the photo. There is no glass row.</p>
 <h3 id="presets-look">Presets</h3>
-<p>Each preset is a whole look in one tap: theme, background, motion, crt, weather style, live weather and day and night. Pages, panels, text size and your phone wallpaper stay as they are. <code>my own look</code> brings back the look you had before the first preset, your own picture or video too. A preset built on a pro theme shows a pro tag, and without pro a tap opens the pro menu. There are twenty, in two groups.</p>
-<p><b>phosphor looks</b></p>
+<p>Each preset is a whole look in one tap: theme, background, motion, crt, weather style, live weather and day and night. Since 3.34 it also sets its own frames and clock digits, so no two feel the same. Pages, panels, text size and your phone wallpaper stay as they are. <code>my own look</code> brings back the look you had before the first preset, your own picture or video too. A preset built on a pro theme shows a pro tag, and without pro a tap opens the pro menu.</p>
+<p id="twelve">Since 3.34 there are twelve looks, cut down from 49. Every palette is still in the theme list under fine tune, <code>theme</code>.</p>
 <dl class="keys">
-  <dt>classy black</dt><dd>black glass on true black (pro)</dd>
-  <dt>camel and navy</dt><dd>camel ink on navy, a calm night sky (the default)</dd>
-  <dt>cream and forest</dt><dd>forest ink on cream paper</dd>
-  <dt>eink paper</dt><dd>grey ink on paper, nothing moves</dd>
-  <dt>evergreen</dt><dd>cream on forest, fireflies</dd>
-  <dt>emerald</dt><dd>jade glass, a green aurora (pro)</dd>
-  <dt>rose</dt><dd>rose gold, falling petals (pro)</dd>
-  <dt>liquid glass</dt><dd>smoked glass, rising bubbles</dd>
-  <dt>house</dt><dd>true black, one blue light</dd>
-  <dt>green screen</dt><dd>green phosphor, matrix rain</dd>
-  <dt>neon dusk</dt><dd>pink neon dusk at warp speed (pro)</dd>
+  <dt>house</dt><dd>true black, one blue light, block digits. A new install starts here (since 3.33)</dd>
+  <dt>nebula</dt><dd>camel ink on a deep space nebula</dd>
+  <dt>floating</dt><dd>no frames, clear glass over a lone tree at night, round digits</dd>
+  <dt>terminal</dt><dd>amber crt, square frames, pipes behind, ascii digits</dd>
+  <dt>paper</dt><dd>ink on paper, a bare tree, thin square frames</dd>
+  <dt>neon</dt><dd>violet circuits, double frames, dotted digits</dd>
+  <dt>minimal</dt><dd>grey pines, no frames, led digits, lots of air</dd>
+  <dt>green screen</dt><dd>green phosphor, matrix rain, heavy frames, ascii digits</dd>
+  <dt>neon dusk</dt><dd>pink neon dusk at warp speed, double frames (pro)</dd>
+  <dt>synthwave 84</dt><dd>neon pink at warp speed, heavy frames, block digits (pro)</dd>
+  <dt>flexoki paper</dt><dd>flexoki ink on paper, square frames, still (pro)</dd>
+  <dt>catppuccin latte</dt><dd>latte pastels on paper, round frames, still</dd>
 </dl>
-<p><b>rice palettes</b>, the colours people run on Hyprland and in their terminals, each on a solid screen with a calm scene:</p>
-<dl class="keys">
-  <dt>catppuccin</dt><dd>soft pastels, mocha, quiet stars</dd>
-  <dt>tokyo night</dt><dd>neon city blues in the rain</dd>
-  <dt>gruvbox</dt><dd>warm retro, glowing embers</dd>
-  <dt>nord</dt><dd>arctic blue, falling snow</dd>
-  <dt>catppuccin day and night</dt><dd>latte by day, mocha by night (pro)</dd>
-  <dt>dracula</dt><dd>vampire purple, meteors (pro)</dd>
-  <dt>rose pine</dt><dd>muted rose, falling petals (pro)</dd>
-  <dt>everforest</dt><dd>green forest, fireflies (pro)</dd>
-  <dt>kanagawa</dt><dd>the great wave, ink and tide (pro)</dd>
-</dl>
-<p>Eink paper is grey ink on warm paper with no colour and no glow. The clock does not glitch, and the preset turns motion, crt and live weather off, so the screen changes only when something real changes.</p>
-<div class="pair"><figure><div class="phone"><img src="img/look-camel-and-navy.webp" width="540" height="1200" loading="lazy" alt="The camel and navy preset: a cream clock and camel ink on navy under a calm night sky."></div><figcaption>camel and navy</figcaption></figure><figure><div class="phone"><img src="img/look-cream-and-forest.webp" width="540" height="1200" loading="lazy" alt="The cream and forest preset: forest green ink printed on cream paper."></div><figcaption>cream and forest</figcaption></figure><figure><div class="phone"><img src="img/look-neon-dusk.webp" width="540" height="1200" loading="lazy" alt="The neon dusk preset: pale pink ink on a pink and purple neon dusk."></div><figcaption>neon dusk</figcaption></figure></div>
-<p>Pick a look is also the first screen of the first run. The phosphor looks are on the <a href="index.html#looks">home page</a>.</p>
+<p>Paper, flexoki paper and catppuccin latte print light and keep still. Since 3.33 the glow behind the panels is a smooth mist in the look's own colour, not grey stripes, and since 3.34 the glow light passes evenly over the text and the clock, with no dark boxes behind words.</p>
+<div class="pair"><figure><div class="phone"><img src="img/look-house.webp" width="540" height="1200" loading="lazy" alt="The house look: a pale blue pixel clock on true black, with thin blue frames."></div><figcaption>house</figcaption></figure><figure><div class="phone"><img src="img/look-green-screen.webp" width="540" height="1200" loading="lazy" alt="The green screen look: green phosphor text on black."></div><figcaption>green screen</figcaption></figure><figure><div class="phone"><img src="img/look-neon-dusk.webp" width="540" height="1200" loading="lazy" alt="The neon dusk look: pale pink ink on a pink and purple neon dusk."></div><figcaption>neon dusk</figcaption></figure></div>
+<p>Pick a look is also the first screen of the first run. The looks are on the <a href="index.html#looks">home page</a>.</p>
 <h3>Themes</h3>
 <p>20 themes come with the app. Dark ones glow like an old monitor: phosphor (black and #0068ff), amber, matrix, ice, crimson, violet, cyan, sakura, toxic, navy and evergreen. Light ones print instead: paper, chalk, riso and forest, with crisp ink, a second ink offset under the clock like a riso print, and paper grain in place of scanlines. Then eink, and four rice palettes in their authors' own colours: catppuccin mocha, tokyo night, gruvbox and nord.</p>
 <p id="c64">With pro, 31 more: pure black, pure white, gold, ember, jade, orchid, rose gold, blueprint, dune, nebula, miami, glacier and c128; the rice palettes catppuccin latte, dracula, rose pine, everforest and kanagawa; c64 and vt320 in cyberspace.online's own colours; six night themes (red, blue, yellow, pink, rose and green, one colour on black); and five day themes (blue, pink, green, orange and violet on white). The vt320 brings its own VT323 font and gives your font back when you leave it.</p>
@@ -711,7 +702,7 @@
 <p><code>rate us</code> sits just above help in the main menu: rate Phosphor on Google Play, or tell us what is wrong. Phosphor never asks on its own.</p>
 <p><code>hidden apps</code> lists the apps you hid, so you can bring one back. <code>hinge gap</code> keeps every panel off the fold on a two screen phone.</p>
 <p id="foldable">On a foldable, the folded and the open screen each keep their own home: which panels sit on a page, where and how big. Your pages, their names and what each panel shows stay shared. The first time you fold, the folded screen starts as a copy of the open one, and from then on a change on one screen leaves the other alone. While you edit, a short line says which screen's layout you are changing. Copy and paste settings carries both layouts. Turning the open screen keeps its layout, only resized, so every panel and every app on a shelf stays (since 3.24). Since 3.25 an older landscape layout saved before 3.24 no longer wins on an unfolded foldable, and it is cleared the first time the phone is turned. A phone turned on its side still lays the page out for the wide screen. On the short cover screen the line you type into, as when you sign in, stays above the keyboard and its toolbar. Phones that do not fold work as before. <code>app shelf icons</code> draws each app's own icon in your theme's inks. Work profile apps say "(work)".</p>
-<p>The tour, the cheat sheet, tips and the setup guide are in the main menu, under <code>help</code>, <code>tour and gestures</code>. Reset to defaults is its own row at the end of <code>help</code>. The text editor and editor look are under <code>customize</code>, <code>rice</code>. The player's rows and the weather style are in each panel's own menu.</p>
+<p>The tour, the cheat sheet, tips and the setup guide are in the main menu, under <code>help</code>, <code>tour and gestures</code>. Reset to defaults is its own row at the end of <code>help</code>. The text editor and editor look are under <code>settings</code>, <code>rice</code>. The player's rows and the weather style are in each panel's own menu.</p>
 <h3 id="textlines">Text lines</h3>
 <p>Settings, <code>home</code>, <code>text lines</code> steps through <code>full</code>, <code>quiet</code> and <code>bare</code>. Quiet hides the captions, counts and hints around a panel's content. Bare also hides every panel title, so the content gets all the room. Place names, unlocks and advice stay. A hold menu row that the level hides says so.</p>
 <h3 id="you">You</h3>
