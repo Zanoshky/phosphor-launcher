@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy · Phosphor user guide</title>
+<meta name="description" content="How the Phosphor launcher handles your data: no account, no ads, no analytics, no server of ours. Only the features you use connect out, each listed here, and any location sent is rounded to about a kilometre.">
+<meta name="theme-color" content="#000000">
+<meta property="og:title" content="Privacy policy · Phosphor user guide">
+<meta property="og:description" content="How the Phosphor launcher handles your data: no account, no ads, no analytics, no server of ours. Only the features you use connect out, each listed here, and any location sent is rounded to about a kilometre.">
+<meta property="og:image" content="img/look-camel-and-navy.webp">
+<link rel="icon" type="image/png" href="img/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+<header class="top">
+  <a class="brand" href="index.html"><img src="img/icon-192.png" alt="" width="32" height="32"><span><span aria-hidden="true">◆ </span>phosphor <span class="path">~/privacy</span></span></a>
+  <nav class="nav" aria-label="Guide pages"><ul><li><a href="index.html">home</a></li><li><a href="guide.html">guide</a></li><li><a href="use-cases.html">use cases</a></li><li><a href="cookbook.html">cookbook</a></li><li><a href="runbook.html">runbook</a></li><li><a href="faq.html">faq</a></li><li><a href="report.html">report a bug</a></li></ul></nav>
+</header>
+<main id="main">
+
+<h1>Privacy policy<span class="cursor" aria-hidden="true"></span></h1>
+<p class="lede">How Phosphor handles your data, and what it never does.</p>
+<p class="dim">Effective 2 December 2026</p>
+
+<p>Phosphor is an Android home screen app (a launcher) made by Marko Zanoski. This policy explains what the app does with your data. The short version: <strong>there is no server of ours, and almost everything stays on your phone.</strong> Our promises are under "What we do not do" below.</p>
+<section class="box" id="what-stays-on-your-phone" aria-labelledby="what-stays-on-your-phone-h"><h2 class="tag" id="what-stays-on-your-phone-h">What stays on your phone</h2>
+<p>To work as a launcher and show its panels, Phosphor reads some things on your device. None of these are sent to us or to anyone else.</p>
+<ul class="term">
+<li><strong>Installed apps.</strong> The list of apps you can open, so they appear in the drawer, search and dock. This includes the apps in your private space (Android 15 and newer) while it is unlocked, and the names you give apps.</li>
+<li><strong>How often you open each app.</strong> A simple count, kept in the app's own storage, used to fill the dock with your most used apps.</li>
+<li><strong>Notifications.</strong> Only if you turn on notification access. They are shown in the log panel and can be opened or dismissed from there. They are never stored after they are gone and never leave the phone.</li>
+<li><strong>Media playback.</strong> With notification access, the title and controls of what is playing, for the media panel.</li>
+<li><strong>Sound levels.</strong> Only if you turn on real visualizer and agree to the short notice the app shows first. Android lets an app see the music playing on the phone only through the microphone permission, so the media panel uses it to read how loud each band of the sound is, many times a second. No sound is recorded, saved or sent, and the microphone itself is not listened to.</li>
+<li><strong>Calendar.</strong> Only if you allow it. Your upcoming events for the next two weeks are read to show the agenda and the next event. Nothing is written to your calendar.</li>
+<li><strong>Lock screen.</strong> If you set Phosphor as your lock screen wallpaper, it draws the same things the home screen already reads: the weather, battery, your next event and how many notifications are waiting. It uses the same data on the phone and sends nothing new. Anyone who can see your locked phone can see those lines, so each one can be turned off in settings.</li>
+<li><strong>System status.</strong> Battery, memory, storage and network traffic numbers, read from Android to draw the gauges.</li>
+<li><strong>Precise location (GPS panel, pro).</strong> Only if you add the GPS panel and allow precise location. Your position, speed, height and the satellites in view are shown on screen while the panel is visible. The precise position is never saved, logged or sent anywhere by the app. To name the town on the panel, a position rounded to about a kilometre is passed to the geocoder built into Android (see below). If you tap the panel to open a map, your precise position is handed to the map app you pick, or to openstreetmap.org in your browser, because you asked for it. To get a fix, Android's own location service (Google's on most phones) may use nearby Wi-Fi and cell towers under its own terms.</li>
+<li><strong>Sensors (panel, pro).</strong> Motion, compass, light, pressure and similar readings, read from Android only while the sensors panel is on screen. They are never saved or sent, and no permission is needed.</li>
+<li><strong>Your settings.</strong> Theme, layout, quick actions, lock screen lines and similar choices, kept in the app's own storage.</li>
+</ul>
+</section>
+<section class="box" id="what-leaves-your-phone" aria-labelledby="what-leaves-your-phone-h"><h2 class="tag" id="what-leaves-your-phone-h">What leaves your phone</h2>
+<p>Only what the features you use need, and never anything to us. Each connection below happens only while you use that feature: a panel only while it is on your home and on screen, the rest when you start them. Connections are encrypted wherever the site offers it. Like any visit to a website, each host sees your IP address and that the request comes from "phosphor launcher". No account, name, device id or other data from the app is sent unless it is listed here. Each host's own terms and privacy policy apply to its requests.</p>
+
+<h3>Your location, rounded</h3>
+<p>Only if you allow location access, <strong>your location</strong> is used for the weather and for the panels below that need a place. Before it leaves the phone, every position is <strong>rounded to two decimals, about a kilometre</strong>, even when Android has a precise GPS fix (for example because you allowed precise location for the GPS panel). The app never sends the exact position. Google Play lists this as precise location in Data safety, because it counts only an area of 3 square km or more as approximate.</p>
+<ul class="term">
+<li><strong>Weather.</strong> The rounded coordinates are sent to <a href="https://open-meteo.com/">Open Meteo</a> (api.open-meteo.com), which returns the forecast. It needs no account or key.</li>
+<li><strong>Town name.</strong> To show the name of your town, the rounded coordinates are passed to the geocoder built into Android, which is provided by your phone's system (usually Google).</li>
+<li><strong>Sea panel.</strong> The rounded coordinates, or those of a beach or town you name for it, are sent to the same weather service's marine address (marine-api.open-meteo.com), which returns the waves, swell, sea temperature and sea level for that spot. A name you type is sent once to its geocoder to find the place.</li>
+<li><strong>Air quality panel.</strong> The rounded coordinates are sent to the same weather service's air quality address, which returns air quality and pollen for that spot.</li>
+<li><strong>Rain radar panel (pro).</strong> The app asks a rain radar tile service for its list of recent radar maps, then fetches the map tiles around you. The rounded coordinates are part of each tile's address.</li>
+</ul>
+<p>We do not receive, store or see your location. Instead of location access you can type a city in settings. Then only that city name is sent to Open Meteo (<span style="white-space:nowrap">geocoding-api.open-meteo.com</span>) once, to find its coordinates, and the forecast is fetched for that city. With neither, the weather simply stays off and nothing is sent. Sunrise and sunset, the aurora, earthquake distances and space station passes are worked out on the phone from the same rounded place; it is not sent for those.</p>
+
+<h3>Panels that fetch from the web</h3>
+<p>Only if you add the panel. None of these receive your location.</p>
+<ul class="term">
+<li><strong>Public holidays.</strong> date.nager.at receives the country you picked (or your phone's region) and the year. With school holidays on (the panel's menu), openholidaysapi.org receives the same country code and the years, and returns the school breaks and zones; the zone you pick stays on your phone, and breaks you add yourself are never sent.</li>
+<li><strong>On this day.</strong> en.wikipedia.org receives today's date and returns its events, births and featured article.</li>
+<li><strong>Aurora (pro).</strong> services.swpc.noaa.gov, the US space weather service, returns the Kp forecast and the solar wind. Nothing about you is sent.</li>
+<li><strong>Earthquakes (pro).</strong> earthquake.usgs.gov, the US Geological Survey, returns the list of recent quakes. Nothing about you is sent.</li>
+<li><strong>Space station (pro).</strong> celestrak.org returns the station's orbit, or db.satnogs.org when it does not answer, and corquaid.github.io the list of people in space. Nothing about you is sent.</li>
+<li><strong>Rocket launches (pro).</strong> ll.thespacedevs.com returns the next launches. Nothing about you is sent.</li>
+<li><strong>Currency rates (pro).</strong> api.frankfurter.dev receives the currencies you picked and returns their rates.</li>
+<li><strong>Git contributions (pro).</strong> The <strong>user name you type</strong> is sent to github.com and api.github.com, or to gitlab.com, which return that account's public contribution graph, repositories and recent public events. No password or token is asked for or sent.</li>
+<li><strong>Ping and site checks (pro).</strong> The hosts you list (out of the box 1.1.1.1 from Cloudflare, 8.8.8.8 from Google and your own router) are pinged, or reached with a short connection, to time the answer. For each site you add, the app looks up its name, opens a secure connection to read its certificate date, and asks the site's home page for its status. Those hosts see your IP address and nothing else.</li>
+</ul>
+
+<h3>Browser panel (Insider)</h3>
+<p>Only if you add the browser panel. It fetches the pages you open, and the words you search go to the search engine you pick: lite.duckduckgo.com, wiby.me or en.m.wikipedia.org. Each site sees your IP address and a request from "phosphor-text-browser", like any visit to a website. The address, back list, bookmarks and settings are kept on the phone, and the last page is kept in the app's cache. <strong>Open full</strong> shows a page in a web view inside the app, in its own process: it keeps that site's cookies, refuses third party cookies, has no access to your files or location, and can be cleared from its menu with "clear cookies and site data". Its cookies and logins are left out of Android backups. "Clear history" in the panel's menu forgets the pages read; bookmarks stay.</p>
+
+<h3>Discord panel (Insider)</h3>
+<p>Only if you add the discord panel and give it a bot token of your own, made in the Discord Developer Portal. The panel reads one channel of your own server, read only: it never posts, reacts or changes anything. The app talks to discord.com (the Discord API) and nothing else, and only while the panel is on screen; nothing runs in the background. Discord sees your IP address, the bot token and the requests, like any app that uses its API, under Discord's own terms. <strong>The bot token is kept sealed on the phone</strong> and is sent only to discord.com. It is left out of Android backups and is never logged. Messages are read from Discord to the phone only; nothing you read goes to us, and nothing is written back to Discord. The server and channel names you pick are kept on the phone.</p>
+
+<h3>Portfolio panel (Insider)</h3>
+<p>Only if you add the portfolio panel. You type your holdings (a symbol, the shares and the price you paid) and the app asks query1.finance.yahoo.com for the prices of those symbols, and for currency rates when you pick another currency, only while the panel is on screen. Yahoo sees your IP address and the symbols, like any visit to its service. <strong>Your holdings are kept sealed on the phone</strong> with a key held by Android's secure key store, the cached prices too. They are left out of Android backups and device transfers, are not part of copied settings and are never logged. Nothing you type goes to us.</p>
+
+<h3>Termux scripts (early access)</h3>
+<p>Only if you set up Termux under settings, termux. Phosphor asks your own Termux app to run the command you type after t in the terminal panel, or the script you set in a script panel, and shows what it prints. The output stays on the phone, is left out of Android backups and is never sent to us. What a script of yours contacts is up to that script; the ready widgets at <a href="https://termux.zanoski.com/widgets">termux.zanoski.com/widgets</a> say which hosts each one reaches.</p>
+
+<h3>Opened in your browser or another app</h3>
+<ul class="term">
+<li><strong>Web search.</strong> When you search the web from the app drawer, your words go to your phone's search app. If there is none, duckduckgo.com opens in your browser with them.</li>
+<li><strong>Links you tap,</strong> such as this policy (settings, privacy and permissions, privacy policy), Keyglow on Google Play, a link in a QR code or an article in the news panel, open in your browser or the matching app, under that site's terms.</li>
+</ul>
+</section>
+<section class="box" id="link-theme-sync-with-your-own-devices" aria-labelledby="link-theme-sync-with-your-own-devices-h"><h2 class="tag" id="link-theme-sync-with-your-own-devices-h">Link: theme sync with your own devices</h2>
+<p>Only if you turn on <strong>link</strong> in the settings (it is off until you do). Link keeps the theme in step between your own phones and computers on the same wifi, the way KDE Connect does.</p>
+<ul class="term">
+<li>While link is on, the app announces itself on your local network with your phone's model name (for example "Pixel 9") and a random device id, so your other devices can find it.</li>
+<li>It only talks to devices you paired by comparing a six digit code on both screens. To those devices it sends the theme name, a few theme colours and the opacity setting, and it takes the same from them.</li>
+<li>Everything goes directly between your devices on your own network. Nothing is sent over the internet, and nothing reaches us. Messages are signed with a key only your paired devices share.</li>
+<li>To stop, turn link off or forget a device in the link menu. Uninstalling the app removes the pairing keys.</li>
+</ul>
+</section>
+<section class="box" id="radio-optional" aria-labelledby="radio-optional-h"><h2 class="tag" id="radio-optional-h">Radio (optional)</h2>
+<p>Only if you open radio and press play. Radio is an optional feature, and the app never connects to it on its own.</p>
+<ul class="term">
+<li>The app fetches the station list from <a href="https://github.com/bjarneo/cliamp">cliamp</a> radio (<span style="white-space:nowrap">radio.cliamp.stream</span>), a free internet radio run by the cliamp music player project, and streams the station you pick over an encrypted connection.</li>
+<li>Like any internet radio, the stream server sees your IP address and which station you play while you listen. No account, name or other data from the app is sent. cliamp radio's own terms apply to that connection.</li>
+<li>Your last station is remembered on your phone only. Press stop and nothing connects again until you play.</li>
+</ul>
+</section>
+<section class="box" id="news-optional-pro" aria-labelledby="news-optional-pro-h"><h2 class="tag" id="news-optional-pro-h">News (optional, pro)</h2>
+<p>Only if you add the news panel. It fetches the RSS and Atom feeds you choose straight from the sites that publish them (when you type a site's address instead of a feed, the app reads that page once to find its feed; out of the box Hacker News, Ars Technica, The Verge and BBC World), over an encrypted connection when the site offers it, and only while the panel is on screen.</p>
+<ul class="term">
+<li>Like any visit to a website, each feed's site sees your IP address when the app fetches it. No account, name or other data from the app is sent. Each site's own terms apply.</li>
+<li>Headlines, what you have read and your feed list are kept in the app's own storage. An OPML file you import or share goes only where you send it.</li>
+</ul>
+</section>
+<section class="box" id="cyberspace-optional" aria-labelledby="cyberspace-optional-h"><h2 class="tag" id="cyberspace-optional-h">Cyberspace (optional)</h2>
+<p>Only if you add the cyberspace panel or type <code>cs</code> in the terminal. Cyberspace is a social network run by cyberspace.online, not by us, and its own <a href="https://cyberspace.online/terms">terms</a> apply. It is for people 16 and older; before the first sign in the app shows its rules once and asks you to agree.</p>
+<ul class="term">
+<li><strong>Without signing in.</strong> The app fetches the public feed from <span style="white-space:nowrap">cyberspace.online/feed.xml</span>, at most every ten minutes and only while the panel is on screen. The site sees your IP address, as with any visit. Nothing else is sent.</li>
+<li><strong>Signed in (pro).</strong> Your email and password go once to <span style="white-space:nowrap">api.cyberspace.online</span> to sign in. The password is never stored. After that the app talks to <span style="white-space:nowrap">api.cyberspace.online</span>, and to the live chat service cyberspace names at sign in while a room or mail is open, to show your feed, mail, rooms and the globe, and sends what you type or tap there: posts, mail, and chat lines. Nothing is sent on its own.</li>
+<li><strong>What is kept.</strong> Only the sign in token that lets the app stay signed in, with your user id and name, sealed with a key held by Android's secure key store on this phone, plus the first page of each tab so it opens fast. Both are left out of Android backups. Sign out deletes them.</li>
+<li><strong>No background traffic.</strong> Nothing is fetched while the panel is hidden or the screen is off. Nothing goes to us, and nothing goes to any AI service.</li>
+<li>Opening a profile or a link opens it in your browser, under that site's own terms.</li>
+</ul>
+</section>
+<section class="box" id="phosphor-pro-optional-purchase" aria-labelledby="phosphor-pro-optional-purchase-h"><h2 class="tag" id="phosphor-pro-optional-purchase-h">Phosphor pro (optional purchase)</h2>
+<p>Pro is one optional purchase in the app. Everything it adds works on your phone only and sends nothing to us or anyone else, apart from signing in to cyberspace, described above.</p>
+<ul class="term">
+<li><strong>Android widgets.</strong> Widgets from your other apps can be placed on the home screen inside phosphor boxes. Android asks you once to allow Phosphor to show widgets. Each widget is drawn by its own app, which decides what it shows and fetches; Phosphor only gives it space on the screen and passes on your taps.</li>
+<li><strong>2fa codes.</strong> The setup keys you add, by pasting or typing them, scanning a QR code or picking a picture of one, are kept in a file in the app's private storage, encrypted with a key held by Android's secure key store on this phone. They are never sent anywhere, never shared through link, and left out of Android backups, so they cannot be restored on another phone. After a key is added from the clipboard, the clipboard is cleared. Keep the backup codes each site gives you: if you clear the app's storage, uninstall the app or lose the phone, the keys are gone.</li>
+<li><strong>Scanning QR codes.</strong> When you choose to scan, Phosphor asks for the camera. The picture is read on your phone, one frame at a time, only to find the code; no picture is saved or sent. A picture you pick from your phone is read the same way and not kept. Codes moved over from a Google Authenticator export are read on your phone the same way.</li>
+<li><strong>Your own backup file.</strong> If you export your 2fa codes, Phosphor seals them with a passphrase you choose (PBKDF2 and AES GCM) and saves the file where you pick through Android's file picker. Without the passphrase the file cannot be read, and we cannot recover it. The file goes nowhere else unless you move it yourself.</li>
+<li><strong>Clipboard history.</strong> Off until you turn it on. Then, when you come back to the home screen, text you copied in other apps is kept so you can copy it again. Android may show a short note each time a new copy is read. Copies that apps mark as sensitive, such as passwords and 2fa codes, are skipped. The history is kept in a file in the app's private storage, encrypted with a key held by Android's secure key store on this phone, left out of Android backups, and removed after the time you pick (pinned items stay until you remove them). It is never sent anywhere and never shared through link.</li>
+<li><strong>People you pick (pro).</strong> Contacts in search and the people panel show only the people you choose yourself in Android's own contact picker. Phosphor does not have permission to read your contacts and never sees the others. For each person you pick it keeps the name, the phone number and a link to open them in your contacts app, in a file in the app's private storage, encrypted with a key held by Android's secure key store on this phone and left out of Android backups. You can remove anyone at any time under settings, chosen people. Calling or texting opens your phone or messages app with the number filled in. Nothing is written to your contacts and nothing is sent anywhere.</li>
+<li><strong>Wifi panel (pro).</strong> Only if you add the panel, agree to a short notice and allow location: Android shows the wifi networks around only to apps with location access. It reads their names, signal, channel and whether they are locked, on your phone, while the panel shows. Nothing is saved or sent, and your location is not used.</li>
+<li><strong>Health data (pro).</strong> Only if you add the health panel, agree to a short notice and allow it in Health Connect. Phosphor reads your steps, heart rate, and sleep with its stages, so the panel and the lock wallpaper can show them. It only reads: it never writes, changes or deletes anything in Health Connect. Today's numbers are kept on your phone so the panel shows at once, and replaced with each new read. Health data is never sent to us or anyone else, never used for ads, and never shared with other apps. Without Health Connect, Phosphor counts steps with the phone's own step counter instead, kept on your phone the same way. Phosphor's use of information received from Health Connect follows the Health Connect Permissions policy, including its Limited Use requirements.</li>
+<li><strong>Bluetooth gear (pro).</strong> Only if you add the devices panel, agree to a short notice and allow nearby devices. Phosphor reads the names, kind and battery level of the buds, headphones, watches, speakers and cars already paired with this phone, and keeps a day of battery levels on your phone for the graph. It never scans for new devices, never connects to anything, and sends nothing anywhere.</li>
+<li><strong>Your purchase.</strong> To know whether you have pro, or the optional Insider subscription, the app asks Google Play and remembers the answer on your phone.</li>
+</ul>
+</section>
+<section class="box" id="lock-gesture-optional-accessibility-service" aria-labelledby="lock-gesture-optional-accessibility-service-h"><h2 class="tag" id="lock-gesture-optional-accessibility-service-h">Lock gesture (optional accessibility service)</h2>
+<p>Phosphor can lock your phone when you double tap the top bar or an empty spot on your home screen, like pressing the power button. It is off until you turn it on. Android only lets an app lock the screen this way through an accessibility service, so the app asks you to turn on a service called <strong>Phosphor lock</strong> in Android's accessibility settings, and explains it before it sends you there.</p>
+<ul class="term">
+<li>The service does one thing: it locks the screen when you use the lock gesture or tap "lock phone" in the app. Fingerprint and face unlock keep working.</li>
+<li>It does not read what is on your screen, does not see other apps or what you type, and receives no accessibility events. It collects, stores and shares no data, and nothing is sent to us or anyone else.</li>
+<li>You can turn it off at any time in Android settings, Accessibility, Phosphor lock. The lock gesture then stops and nothing else changes.</li>
+</ul>
+</section>
+<section class="box" id="permissions" aria-labelledby="permissions-h"><h2 class="tag" id="permissions-h">Permissions</h2>
+<ul class="term">
+<li><strong>Accessibility service (Phosphor lock):</strong> only to lock the screen with the lock gesture. It reads nothing on screen. Optional and off until you turn it on in Android settings.</li>
+<li><strong>Internet and network state:</strong> for the weather and the other connections listed under "What leaves your phone", radio when you play it, to show your connection, and for link on your local network.</li>
+<li><strong>Location rounded to about a kilometre, or a city you type:</strong> for the weather and the panels that need a place, as above, rounded to about a kilometre before anything is sent. Optional.</li>
+<li><strong>Precise location:</strong> only for the GPS panel and the wifi panel (pro), asked when you add one. Android lists the wifi networks around only with it. The precise position stays on screen and is never sent by the app; anything sent is rounded as above. Optional.</li>
+<li><strong>Local network (Android 17 and newer):</strong> only for link, asked after a short notice when you turn it on. Android may call it nearby devices. It lets link listen on your wifi, find your own phones and computers and pair with them; nothing goes to the internet. Without it link stays off. Optional.</li>
+<li><strong>Calendar (read only):</strong> for the agenda. Optional.</li>
+<li><strong>Wifi state:</strong> only for the wifi panel (pro), to read the networks around and ask for a fresh scan while it shows.</li>
+<li><strong>Microphone and audio settings:</strong> only for real visualizer, to read the loudness of what is playing. Optional and off until you turn it on; a notice explains it before Android asks.</li>
+<li><strong>Notification access:</strong> for the notification log and media panel. Optional, turned on by you in Android settings.</li>
+<li><strong>Foreground service and notifications:</strong> so radio keeps playing with the screen off and shows its controls in a notification. Only while radio plays.</li>
+<li><strong>Expand status bar:</strong> so a swipe down opens your notification shade.</li>
+<li><strong>Private space apps (Android 15 and newer):</strong> Android shows the apps in your private space only to the home app you choose. This lets Phosphor list them, marked private, in the drawer and search while the private space is unlocked. When you lock it they leave at once. They are never put in the dock, pins or folders. Phosphor does not lock, unlock or open the private space, and nothing about it leaves your phone.</li>
+<li><strong>Request to delete apps:</strong> so you can uninstall an app from its menu. Android always asks you to confirm.</li>
+<li><strong>Do not disturb access:</strong> only if you want the quick action to switch it. Optional.</li>
+<li><strong>Camera:</strong> only to scan 2fa QR codes (pro), asked the first time you scan. Optional.</li>
+<li><strong>Health Connect (read only):</strong> steps, heart rate and sleep, only for the health panel (pro), asked after a short notice. Read only while the home is open; the lock wallpaper shows the last read. Optional.</li>
+<li><strong>Physical activity:</strong> only to count steps with the phone's own step counter where there is no Health Connect (Android 13 and older). Optional.</li>
+<li><strong>Nearby devices:</strong> only for the devices panel (pro), to read the names and battery of your paired Bluetooth gear, asked after a short notice. Optional.</li>
+<li><strong>Billing:</strong> so you can buy Phosphor pro, or subscribe to Insider, through Google Play. Optional.</li>
+<li><strong>Run commands in Termux:</strong> only for Termux scripts (early access), asked when you set them up. It lets the terminal panel's t and the script panel ask your own Termux app to run the command you set and send back what it prints. Optional.</li>
+<li><strong>Vibration:</strong> for the haptic feel of taps, swipes and menus.</li>
+</ul>
+</section>
+<section class="box" id="what-we-do-not-do" aria-labelledby="what-we-do-not-do-h"><h2 class="tag" id="what-we-do-not-do-h">What we do not do</h2>
+<ul class="term">
+<li>No accounts and no sign in. The one exception is one you choose: the cyberspace sign in is optional, stays off until you turn it on, and goes to cyberspace.online, not to us (see Cyberspace above).</li>
+<li>No ads and no advertising identifiers.</li>
+<li>No analytics, crash reporting or tracking libraries.</li>
+<li>No cloud suggestions, no voice typing and no AI service.</li>
+<li>No selling or sharing of data, because we do not collect any.</li>
+</ul>
+</section>
+<section class="box" id="payments" aria-labelledby="payments-h"><h2 class="tag" id="payments-h">Payments</h2>
+<p>Phosphor, Phosphor pro and the Insider subscription are bought through Google Play. Google handles the payment under its own privacy policy. We receive no card details and no personal data from those purchases beyond what Google Play shows every developer in aggregate sales reports and the order record Google keeps for refunds.</p>
+</section>
+<section class="box" id="children" aria-labelledby="children-h"><h2 class="tag" id="children-h">Children</h2>
+<p>Phosphor is a general audience app and is not directed at children under 13. It collects no personal data from anyone.</p>
+</section>
+<section class="box" id="deleting-your-data" aria-labelledby="deleting-your-data-h"><h2 class="tag" id="deleting-your-data-h">Deleting your data</h2>
+<p>Everything Phosphor keeps is on your phone. If Android backup is on, Android copies the app's settings, notes and other saved data to your own Google account backup and can restore them on a new phone; your 2fa codes, clipboard history, cyberspace sign in, Home Assistant token, saved QR codes, health readings, link pairing keys, purchase record and the browser's cookies and logins are left out of that backup. We cannot see those backups. To remove the data, clear the app's storage in Android settings or uninstall the app, and delete the backup in your Google account if you want that gone too. There is nothing on our side to delete.</p>
+</section>
+<section class="box" id="changes" aria-labelledby="changes-h"><h2 class="tag" id="changes-h">Changes</h2>
+<p>If this policy changes, the new version will be posted on this page with a new effective date. If a change ever means data leaves your phone in a new way, the app will ask you first.</p>
+</section>
+<section class="box" id="contact" aria-labelledby="contact-h"><h2 class="tag" id="contact-h">Contact</h2>
+<p>Questions about privacy: <a href="mailto:support@zanoski.com">support@zanoski.com</a></p>
+</section>
+</main>
+<footer>
+  <ul>
+    <li><a href="https://play.google.com/store/apps/details?id=com.zanoshky.phosphor&amp;referrer=utm_source%3Dgithub%26utm_medium%3Dguide%26utm_campaign%3Dphosphor-2026-11">Google Play</a></li>
+    <li><a href="privacy.html">Privacy policy</a></li>
+    <li><a href="terms.html">Terms</a></li>
+    <li><a href="https://github.com/Zanoshky/phosphor-launcher/issues">Issues</a></li>
+    <li><a href="https://github.com/Zanoshky/phosphor-launcher/blob/main/LICENSE">License</a></li>
+  </ul>
+  <p>Guide text and images are shared under CC BY 4.0. The Phosphor app itself is proprietary. Made by Marko Zanoski.</p>
+</footer>
+</div>
+</body>
+</html>

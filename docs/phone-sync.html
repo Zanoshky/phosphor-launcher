@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phone Sync · Phosphor user guide</title>
+<meta name="description" content="Keep your Phosphor theme in step with Omarchy on your computer, both ways. How to set up the Phone Sync plugin and pair your phone.">
+<meta name="theme-color" content="#000000">
+<meta property="og:title" content="Phone Sync · Phosphor user guide">
+<meta property="og:description" content="Keep your Phosphor theme in step with Omarchy on your computer, both ways. How to set up the Phone Sync plugin and pair your phone.">
+<meta property="og:image" content="img/look-camel-and-navy.webp">
+<link rel="icon" type="image/png" href="img/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+<header class="top">
+  <a class="brand" href="index.html"><img src="img/icon-192.png" alt="" width="32" height="32"><span><span aria-hidden="true">◆ </span>phosphor <span class="path">~/phone-sync</span></span></a>
+  <nav class="nav" aria-label="Guide pages"><ul><li><a href="index.html">home</a></li><li><a href="guide.html">guide</a></li><li><a href="use-cases.html">use cases</a></li><li><a href="cookbook.html">cookbook</a></li><li><a href="runbook.html">runbook</a></li><li><a href="faq.html">faq</a></li><li><a href="report.html">report a bug</a></li></ul></nav>
+</header>
+<main id="main">
+
+<h1>Phone Sync<span class="cursor" aria-hidden="true"></span></h1>
+<p class="lede">Your phone and your Omarchy desktop, in the same colours.</p>
+<p>Pick a theme in Omarchy and Phosphor follows, in the exact colours. Pick a theme in Phosphor and Omarchy follows. It works over your own wifi, with nothing to install on the phone and no ports to open on the computer.</p>
+<section class="box" id="what-you-need" aria-labelledby="what-you-need-h"><h2 class="tag" id="what-you-need-h">What you need</h2>
+<ul class="term">
+<li><strong>Phosphor 1.4 or newer</strong> on your phone.</li>
+<li>A computer running <a href="https://omarchy.org/">Omarchy</a>, with the <strong>Phone Sync</strong> plugin.</li>
+<li>Both on the same wifi.</li>
+</ul>
+</section>
+<section class="box" id="1-add-the-plugin-to-omarchy" aria-labelledby="1-add-the-plugin-to-omarchy-h"><h2 class="tag" id="1-add-the-plugin-to-omarchy-h">1. Add the plugin to Omarchy</h2>
+<p>Phone Sync is on its way to <a href="https://plugins.omarchy.org/">plugins.omarchy.org</a>. Once it is listed, install it from there, or run this in a terminal:</p>
+<pre><code>omarchy plugin add https://github.com/Zanoshky/omarchy-phonesync.git --enable</code></pre>
+<p>If the phone icon is not on your bar yet, add "Phone Sync" from Setup, then Plugins.</p>
+</section>
+<section class="box" id="2-turn-on-link-in-phosphor" aria-labelledby="2-turn-on-link-in-phosphor-h"><h2 class="tag" id="2-turn-on-link-in-phosphor-h">2. Turn on link in Phosphor</h2>
+<p>Open settings, then <strong>link devices</strong>, and turn <strong>link</strong> on. You can also type <strong>:link</strong> in search. The menu shows your phone's name and its address on the wifi. Leave it open for now.</p>
+</section>
+<section class="box" id="3-pair" aria-labelledby="3-pair-h"><h2 class="tag" id="3-pair-h">3. Pair</h2>
+<ol class="steps">
+<li>On the computer, click the phone icon in the bar. Your phone shows up in the list. Click it.</li>
+<li>Both screens now show a six digit code. Check that they match.</li>
+<li>Say yes on both. That is it.</li>
+</ol>
+<p>If the phone does not show up (some networks block finding devices), click <strong>Pair by address</strong> and type the address from the phone's link menu.</p>
+</section>
+<section class="box" id="using-it" aria-labelledby="using-it-h"><h2 class="tag" id="using-it-h">Using it</h2>
+<ul class="term">
+<li><strong>Omarchy to phone.</strong> When you switch the Omarchy theme, Phosphor copies its colours exactly. It appears as "omarchy" plus its name in your themes.</li>
+<li><strong>Phone to Omarchy.</strong> When you pick a theme in Phosphor, the plugin makes a full Omarchy theme from its colours, with a matching 4K background, and switches to it. Light themes like paper stay light.</li>
+<li><strong>Newest wins.</strong> If you change the theme on one side while the other is away, the newer pick wins when they meet again.</li>
+<li><strong>Right now.</strong> A middle click on the bar icon sends the current Omarchy theme to the phone at once.</li>
+</ul>
+</section>
+<section class="box" id="privacy" aria-labelledby="privacy-h"><h2 class="tag" id="privacy-h">Privacy</h2>
+<p>Everything goes straight between your phone and your computer on your own network. Only the theme name and colours are sent, only to devices you paired, and each message is signed with a key only they share. Nothing reaches the internet or us. The <a href="privacy.html">privacy policy</a> has the details.</p>
+</section>
+<section class="box" id="to-stop" aria-labelledby="to-stop-h"><h2 class="tag" id="to-stop-h">To stop</h2>
+<p>Turn link off on the phone, or forget the device in the link menu on either side.</p>
+</section>
+</main>
+<footer>
+  <ul>
+    <li><a href="https://play.google.com/store/apps/details?id=com.zanoshky.phosphor&amp;referrer=utm_source%3Dgithub%26utm_medium%3Dguide%26utm_campaign%3Dphosphor-2026-11">Google Play</a></li>
+    <li><a href="privacy.html">Privacy policy</a></li>
+    <li><a href="terms.html">Terms</a></li>
+    <li><a href="https://github.com/Zanoshky/phosphor-launcher/issues">Issues</a></li>
+    <li><a href="https://github.com/Zanoshky/phosphor-launcher/blob/main/LICENSE">License</a></li>
+  </ul>
+  <p>Guide text and images are shared under CC BY 4.0. The Phosphor app itself is proprietary. Made by Marko Zanoski.</p>
+</footer>
+</div>
+</body>
+</html>
