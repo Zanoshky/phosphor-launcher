@@ -34,7 +34,7 @@
 <section class="box " id="notif" aria-labelledby="notif-h"><h2 class="tag" id="notif-h">notifications are empty</h2>
 <p>The log, the badges and the media panel need notification access. Without it they stay empty.</p>
 <ol class="steps"><li>Open settings, <code>privacy</code>, <code>privacy and permissions</code>.</li><li>Tap <code>notification access</code> and turn Phosphor on in Android's page.</li></ol><p>Nothing read this way leaves the phone. If you hid an app's notifications, settings, <code>home</code>, <code>notifications</code> lists it: tap it to show it again.</p>
-<p>On a Xiaomi phone (MIUI or HyperOS) the notifications can go quiet after an app update or a force stop, because Android refuses the link in the background. Since 3.29 Phosphor reconnects it a few seconds after home shows: open home and wait. If they stay empty, turn <code>notification access</code> off and on again in Android's page, and check that autostart is allowed for Phosphor in the phone's own settings.</p>
+<p>On a Xiaomi phone (MIUI or HyperOS) the notifications can go quiet after an app update or a force stop. The reason is that Android refuses the link in the background. Since 3.29 Phosphor reconnects it a few seconds after home shows: open home and wait. If they stay empty, turn <code>notification access</code> off and on again in Android's page, and check that autostart is allowed for Phosphor in the phone's own settings.</p>
 </section>
 <section class="box " id="weather" aria-labelledby="weather-h"><h2 class="tag" id="weather-h">weather is empty or wrong</h2>
 <p>Weather follows the phone's location, rounded to about 1 km. With location off, or far from a town, it has nothing to go on.</p>
@@ -49,7 +49,7 @@
 <p>Settings, <code>home</code>, <code>text lines</code> is on <code>quiet</code> or <code>bare</code>. Set it to <code>full</code>. A long press that feels too slow or too fast is <code>hold time</code>, in the same place.</p>
 </section>
 <section class="box " id="saver" aria-labelledby="saver-h"><h2 class="tag" id="saver-h">the screen saver never starts</h2>
-<p>Android starts a screen saver only when the screen times out while charging, and only if its own "when to start" says so. Picking Phosphor is not enough.</p>
+<p>Android starts a screen saver only when the screen times out while charging, and only if its own "when to start" says so. You must also pick Phosphor.</p>
 <ol class="steps"><li>Open settings, <code>phone</code>, <code>screen saver</code>.</li><li>If you see <code>when to start</code> saying not while charging, tap it and pick while charging in Android's page.</li><li>Put the phone on the charger and let the screen time out.</li></ol>
 </section>
 <section class="box " id="pro" aria-labelledby="pro-h"><h2 class="tag" id="pro-h">pro is missing</h2>
@@ -70,7 +70,7 @@
 </section>
 <section class="box " id="lockpanel" aria-labelledby="lockpanel-h"><h2 class="tag" id="lockpanel-h">a lock panel is gone or looks old</h2>
 <p>Each lock starts with fresh panels. They move and fetch only while the phone is locked and the screen is on.</p>
-<ol class="steps"><li>Looks old: lock the phone and turn the screen on again. Behind an unlocked home the lock holds still.</li><li>The lock holds 2 panels, or 3 on a tablet or in landscape. Adding one more takes the first off, and turning a phone back upright shows only the first two.</li><li>Uptime and aurora need pro. Health and devices need pro and their access allowed in their panel first.</li><li>A panel that hit a problem is taken off until the lock shows again. Lock the phone once more.</li><li>Check settings, <code>phone</code>, <code>lock screen</code>, <code>widgets on the lock</code>. A panel on the lock shows its number.</li></ol><p>The lock shows plain black? Phosphor started in safe mode: open home and tap <code>try again</code>. See <a href="guide.html#lockpanels">your panels on the lock</a>.</p>
+<ol class="steps"><li>Looks old: lock the phone and turn the screen on again. Behind an unlocked home the lock holds still.</li><li>The lock holds 2 panels, or 3 on a tablet or in landscape. If you add one more panel, the first one goes off. If you turn a phone back upright, it shows only the first two.</li><li>Uptime and aurora need pro. Health and devices need pro and their access allowed in their panel first.</li><li>A panel that hit a problem is taken off until the lock shows again. Lock the phone once more.</li><li>Check settings, <code>phone</code>, <code>lock screen</code>, <code>widgets on the lock</code>. A panel on the lock shows its number.</li></ol><p>The lock shows plain black? Phosphor started in safe mode: open home and tap <code>try again</code>. See <a href="guide.html#lockpanels">your panels on the lock</a>.</p>
 </section>
 <section class="box " id="health" aria-labelledby="health-h"><h2 class="tag" id="health-h">the health panel is empty</h2>
 <p>Steps, heart and sleep come from Health Connect, and only the types you allow.</p>
@@ -113,7 +113,7 @@
     <li><a href="https://github.com/Zanoshky/phosphor-launcher/issues">Issues</a></li>
     <li><a href="https://github.com/Zanoshky/phosphor-launcher/blob/main/LICENSE">License</a></li>
   </ul>
-  <p>Guide text and images are shared under CC BY 4.0. The Phosphor app itself is proprietary. Made by Marko Zanoski.</p>
+  <p>Marko shares the guide text and images under CC BY 4.0. The Phosphor app itself is proprietary. Made by Marko Zanoski.</p>
 </footer>
 </div>
 </body>

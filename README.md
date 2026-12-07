@@ -4,7 +4,7 @@
 
 <h1 align="center">Phosphor</h1>
 
-<p align="center">Your home screen, as a living terminal. Phosphor draws your whole home screen in text, like an old monitor: a big block clock, a sky that follows the real weather, live gauges, your notifications, small tools, cliamp radio and your apps, all on one glowing grid.</p>
+<p align="center">Your home screen, as a living terminal. Phosphor draws your whole home screen in text, like an old monitor: a big block clock, a sky that follows the real weather, live gauges, your notifications, small tools, cliamp radio and your apps. All of it is on one glowing grid.</p>
 
 <p align="center">
   <a href="https://play.google.com/store/apps/details?id=com.zanoshky.phosphor&amp;referrer=utm_source%3Dgithub%26utm_medium%3Dreadme%26utm_campaign%3Dphosphor-2026-11"><b>Google Play</b></a> ·
@@ -48,4 +48,4 @@ The guide source is plain HTML in [docs](docs).
 
 ## License
 
-The guide text and images in this repo are shared under [CC BY 4.0](LICENSE). The Phosphor app itself is proprietary and is not covered by this license.
+Marko shares the guide text and images in this repo under [CC BY 4.0](LICENSE). The Phosphor app itself is proprietary and is not covered by this license.

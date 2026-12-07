@@ -53,7 +53,7 @@
   <li><code>battery</code>: tips to save power, with <code>battery saver</code> and <code>motion off</code> buttons. See <a href="#battery">battery</a>.</li>
 </ol>
 <p>Under the steps the guide offers <code>take the tour</code>, <code>pick your look</code> (the <a href="#presets-look">presets</a>) and <code>lock gesture</code> (see <a href="#lockgesture">lock gesture</a>). <code>stop reminding</code> hides the nudge. Open the guide any time from the main menu, <code>help</code>, <code>tour and gestures</code>, <code>setup guide</code>, or type <code>:setup</code> in search.</p>
-<p class="note">On a phone that had Phosphor before version 1.86, there was no first run, and the hint reads <code>◇ setup n/6</code> until the first three steps are done.</p>
+<p class="note">On a phone that had Phosphor before version 1.86, there was no first run. The hint reads <code>◇ setup n/6</code> until the first three steps are done.</p>
 
 </section>
 
@@ -234,8 +234,8 @@
   <dt>home <code>›</code></dt><dd>things about the page, not the panel: <code>add a window</code>, <code>move and size</code>, <code>keep in place</code>, <code>settings</code> and <code>main menu</code>.</dd>
 </dl>
 <p>Change a row and the menu stays open, at the same place in the list, so you can change the next one. Only <code>‹</code> (one menu up), <code>✗</code>, back or a tap outside leave it. A row that opens another screen leaves on purpose, like <code>remove</code>.</p>
-<p id="focussheet">Since 3.31 the menu opens as a sheet beside the panel, on the half of the screen the panel is not in. It is as tall as its rows, its border lines up with the panel borders, and it starts on the top bar row when it sits at the top. The rest of the screen dims, so only the panel you are editing stays lit, and you see each change as you make it.</p>
-<p>Moving without a drag (taps only): tap <code>place</code>, then <code>rearrange</code>. Phosphor goes into edit mode with the panel picked up. Drag it, or just tap the spot on the page where it should go. The old move arrows, swap, free space, beside and size rows are gone. To resize, drag the <code>◢</code> corner in edit mode.</p>
+<p id="focussheet">Since 3.31 the menu opens as a sheet beside the panel, on the half of the screen the panel is not in. It is as tall as its rows. Its border lines up with the panel borders. It starts on the top bar row when it sits at the top. The rest of the screen dims, so only the panel you are editing stays lit, and you see each change as you make it.</p>
+<p>To move a panel without a drag (taps only): tap <code>place</code>, then <code>rearrange</code>. Phosphor goes into edit mode with the panel picked up. Drag it, or just tap the spot on the page where it should go. The old move arrows, swap, free space, beside and size rows are gone. To resize, drag the <code>◢</code> corner in edit mode.</p>
 <p>In edit mode:</p>
 <ul class="term">
   <li><b>Tap a panel</b> for its menu, the one above.</li>
@@ -342,7 +342,7 @@
   <dt>month, when there is room</dt><dd>this month under the rest</dd>
 </dl>
 <p>On a short screen the clock, the player and the quick rows get smaller first.</p>
-<p id="pullpage">Since 3.36 the pull down has its own row on the settings home, <code>pull down</code>, as well as the one under <code>home</code>. Its page holds <code>two step pull</code> (off means one pull opens everything), the parts of the sheet, and at the end a <code>tabs and filters</code> group: <code>notification tabs</code> (all, people, alerts, quiet), <code>notification snooze</code> and <code>app filters</code>, the all, frequent, recent, new row above the app list. Turning app filters off puts the app list back on all. These are the same switches as on the notifications page and in the app list options, so a change in one place shows in the other. <code>copy settings</code> and <code>paste settings</code> carry them as <code>two_step</code>, <code>notifications_tabs</code>, <code>notifications_snooze</code> and <code>quick_mark</code>.</p>
+<p id="pullpage">Since 3.36 the pull down has its own row on the settings home, <code>pull down</code>, as well as the one under <code>home</code>. Its page holds <code>two step pull</code> (off means one pull opens everything), the parts of the sheet, and at the end a <code>tabs and filters</code> group: <code>notification tabs</code> (all, people, alerts, quiet), <code>notification snooze</code> and <code>app filters</code>, the all, frequent, recent, new row above the app list. If you turn app filters off, the app list goes back to all. These are the same switches as on the notifications page and in the app list options. A change in one place shows in the other. <code>copy settings</code> and <code>paste settings</code> carry them as <code>two_step</code>, <code>notifications_tabs</code>, <code>notifications_snooze</code> and <code>quick_mark</code>.</p>
 <p id="chips">Since 3.36 the six quick chips on the short first sheet (torch, wifi, bt, sound, dnd, gps) have no box marks. Each chip is a filled box with its name in the centre: in your theme's accent colour with bold text when on, and a faint box when off.</p>
 <p id="twostep">With <code>two step pull</code> on, a short first pull opens a small sheet with six quick chips and your notifications. Pull again for everything. Find it in settings, <code>home</code>, <code>pull down ›</code>, under <code>the sheet shows</code>. Since 3.29 the new pull down is switched on once for everyone who updates: <code>two step pull</code>, the notification tabs, the snooze button and the marks on tiles are on, and a swipe down that opened Android's shade now opens the sheet. A pull down you picked yourself, like app search or an app, stays. Anyone can switch it back in settings, <code>home</code>, <code>pull down ›</code>.</p>
 <dl class="keys">
@@ -357,14 +357,14 @@
 <p>Quick actions show up to seven actions you pick from nineteen: torch, wifi, bluetooth, sound, do not disturb, location, battery saver, airplane, mobile data, nfc, hotspot, volume, brightness, rotation, cast, camera, timer, calculator and screen.</p>
 <p>Torch, sound and do not disturb switch in place. Others open the right system page and show their live state. A taller panel adds sliders for media, screen, ring and alarm volume, each with <code>−</code> and <code>+</code>.</p>
 <p>Pick your actions under settings, <code>home</code>, <code>quick actions</code>, or hold a quick action.</p>
-<p id="quickedit">Since 3.29 the quick box in the pull down sheet has a <code>checks</code> look, and a ↗ on each tile that only opens an Android panel (turn it off with <code>arrow on panel tiles</code>). You can also edit the box in place: tap <code>edit</code> to add, remove and swap tiles, with no menu in between.</p>
+<p id="quickedit">Since 3.29 the quick box in the pull down sheet has a <code>checks</code> look. Each tile that only opens an Android panel has a ↗ (turn it off with <code>arrow on panel tiles</code>). You can also edit the box in place: tap <code>edit</code> to add, remove and swap tiles, with no menu in between.</p>
 
 </section>
 
 <section class="box " id="weather" aria-labelledby="weather-h"><h2 class="tag" id="weather-h">15 weather and places</h2>
 
 <p>Weather comes from Open Meteo. There is no account and no key. It is fetched at most every 30 minutes.</p>
-<p>Since 3.35 the weather panel also fits a small box. Under its full height it shows the temperature and the sky on one line, so a <code>4x2</code> weather works with big text, and at 200% text it no longer says it needs more room.</p>
+<p>Since 3.35 the weather panel also fits a small box. Under its full height it shows the temperature and the sky on one line. So a <code>4x2</code> weather works with big text. At 200% text it no longer says it needs more room.</p>
 <p>Under settings, <code>clock and weather</code>, <code>weather places</code>:</p>
 <ul class="term">
   <li><code>add a city</code>: type a name. With only cities set, no location permission is needed.</li>
@@ -376,7 +376,7 @@
   <li><code>auto</code>: Open Meteo picks the best model for each place. In Norway, Sweden, Finland and Denmark that is already MET Norway. This is the default.</li>
   <li><code>met norway</code>, <code>ecmwf</code>, <code>dwd icon</code>, <code>gfs</code>, <code>météo france</code>: always that model, everywhere.</li>
 </ul>
-<p>With a model picked, the bottom of the weather panel names it, like <code>just now · met norway</code>. When a model has no reading of its own (UV in ECMWF, the rain chance in Météo France) or ends sooner (Météo France covers about 5 days), auto fills the rest, and the panel says so: <code>météo france for 5 days</code>.</p>
+<p>With a model picked, the bottom of the weather panel names it, like <code>just now · met norway</code>. A model can have no reading of its own (UV in ECMWF, the rain chance in Météo France). A model can also end sooner (Météo France covers approximately 5 days). Then auto fills the rest. The panel says so: <code>météo france for 5 days</code>.</p>
 <p><code>calendar app</code> picks which app opens your events and days, so Android stops asking each time. <code>ask each time</code> leaves it to Android.</p>
 <h3 id="wxstyles">Weather styles</h3>
 <p>Hold the weather panel and let go. Its menu has <code>style</code> and <code>weather places</code>. Tap <code>style</code>, or its <code>‹ ›</code>, to step through:</p>
@@ -407,7 +407,7 @@
   <dt>album art</dt><dd>the cover in square pixels, in its <code>real colours</code> or your <code>theme inks</code></dd>
   <dt>cover behind player</dt><dd>the album cover softly blurred behind the player</dd>
 </dl>
-<p><b>Real visualizer</b> (the same menu) makes the bars follow the loudness of the music, and gives now playing on the lock screen real cava bars too. Android asks for the microphone for this, because that is the permission that reads the sound mix. Nothing is recorded, kept or sent. Off until you turn it on.</p>
+<p><b>Real visualizer</b> (the same menu) makes the bars follow the loudness of the music. It also gives now playing on the lock screen real cava bars. Android asks for the microphone for this, because that is the permission that reads the sound mix. Nothing is recorded, kept or sent. Off until you turn it on.</p>
 
 </section>
 
@@ -476,7 +476,7 @@
   <dt>sea</dt><dd>waves, swell and sea temperature at a spot you pick</dd>
   <dt>cyberspace</dt><dd>the cyberspace.online terminal network. The public feed is free. With pro, sign in for your feed, replies, inbox, C-Mail, cIRC chat rooms and a braille globe of members. Your password is used once and never kept. At sign in a paste cell sits at the end of the line, and a password manager can offer your saved password. The feed pages forward with more and back one page at a time with back.</dd>
 </dl>
-<p>In the picker, countdown, since, progress, binary, word clock and on this day are in the time and weather group, cyberspace and meeting in phone, network, terminal, gauges and ip in system, and the rest in tools.</p>
+<p>In the picker, countdown, since, progress, binary, word clock and on this day are in the time and weather group. Cyberspace and meeting are in phone. Network, terminal, gauges and ip are in system. The rest are in tools.</p>
 <h3 id="school">School holidays</h3>
 <p>The holidays panel puts the school breaks of your zone among the public holidays. While school is out it says <code>school's out</code>, with a bar, the days left and the day school starts again. Before that it counts down to the next break, with the school days to go. The month and the list mark the school days off too. The dates come from OpenHolidays, for about 36 countries, most of them in Europe.</p>
 <p>Hold the panel for its rows:</p>
@@ -490,8 +490,8 @@
 <h3 id="protools">Pro panels</h3>
 <p>These come with <a href="#pro">phosphor pro</a>. Most are a page and a panel like any other tool.</p>
 <dl class="keys">
-  <dt>widgets</dt><dd>Android widgets from your other apps, drawn inside a phosphor box on the grid. The widget chooser shows each widget's own picture beside its row, as Android's own widget picker does, and each app's row shows one of its widgets. A widget stack holds several in one box: swipe to flip through.</dd>
-  <dt>2fa codes</dt><dd>an authenticator for your sign in codes, kept encrypted on this phone only and never in a backup. Scan a QR code with the camera or from a picture, bring all your codes over from Google Authenticator in one scan, and keep your own backup file sealed with a passphrase.</dd>
+  <dt>widgets</dt><dd>Android widgets from your other apps, drawn inside a phosphor box on the grid. The widget chooser shows each widget's own picture beside its row, as Android's own widget picker does. The row of each app shows one of its widgets. A widget stack holds several in one box: swipe to flip through.</dd>
+  <dt>2fa codes</dt><dd>an authenticator for your sign in codes, kept encrypted on this phone only and never in a backup. Scan a QR code with the camera or from a picture. Bring all your codes over from Google Authenticator in one scan. Keep your own backup file sealed with a passphrase.</dd>
   <dt>editor</dt><dd>plain text and json files: open a file, format it, check it and walk it as a tree. <code>editor look</code> under <code>settings</code>, <code>rice</code> changes its extras.</dd>
   <dt>passwords</dt><dd>strong passwords and passphrases, made on the phone and never saved. The clipboard is cleared after. <code>hide passwords</code> in settings keeps them hidden until tapped.</dd>
   <dt>clipboard</dt><dd>what you copied, sealed on this phone, with pins. Off until you turn it on. Private copies like passwords are skipped.</dd>
@@ -509,7 +509,7 @@
   <dt>git</dt><dd>your GitHub or GitLab contribution graph</dd>
   <dt>trace</dt><dd>the route to any host, hop by hop, with loss and latency, as mtr shows it. No root needed.</dd>
   <dt>ambience</dt><dd>a wallpaper scene in a box, like an aquarium, fire or lava, fed by your phone</dd>
-  <dt>matchday</dt><dd>follow up to 3 teams from football, NBA, NFL, NHL and more: a countdown to kickoff, then the live score, minute, goals and cards, form, standing and the league table. On match day it glows in the teams' kit colours, with a strip of the days to kickoff, a tug of war bar and confetti when your side scores live. It fetches only while it is on screen.</dd>
+  <dt>matchday</dt><dd>follow up to 3 teams from football, NBA, NFL, NHL and more: a countdown to kickoff, then the live score, minute, goals and cards, form, standing and the league table. On match day it glows in the teams' kit colours. It shows a strip of the days to kickoff and a tug of war bar. When your side scores live, confetti falls. It fetches only while it is on screen.</dd>
   <dt>devices</dt><dd>a verdict first, then a map with your phone in the middle and a line to every connected device, each with its battery. A low one turns red, away ones are dashed, and the last day is a graph. Hold the panel for a row to allow nearby devices. It never scans.</dd>
   <dt>health</dt><dd>steps toward your goal, heart rate and last night's sleep with its stages, from Health Connect. Without Health Connect it counts steps with the phone's own step counter. Read on this phone only, and nothing in the background.</dd>
   <dt>people</dt><dd>the people you pick in Android's contact picker. Tap one to call or text.</dd>
@@ -521,7 +521,7 @@
   <dt>apod</dt><dd>NASA's picture of the day in your theme's colours</dd>
   <dt>speed</dt><dd>a speed test: download, upload and ping, from Cloudflare</dd>
   <dt>uptime</dt><dd>your own sites, up or down this month</dd>
-  <dt>hass</dt><dd>your Home Assistant, one tap away: lights, switches and readings. Your token stays on this phone.</dd>
+  <dt>hass</dt><dd>your Home Assistant, one tap from home: lights, switches and readings. Your token stays on this phone.</dd>
 </dl>
 <div class="pair"><figure><div class="phone"><img src="img/new-habits.webp" width="540" height="1080" loading="lazy" alt="A habits and focus page: a habit grid with months July to October, a countdown of 73 days left to new year, and a stopwatch at zero with start and reset keys."></div><figcaption>habits, countdown and stopwatch</figcaption></figure><figure><div class="phone"><img src="img/new-hacker.webp" width="540" height="1080" loading="lazy" alt="A hacker page in the matrix theme: a cmatrix panel of falling green kana, a binary clock reading 05:52:18, and a network panel, with the pipes background crawling at the top."></div><figcaption>cmatrix, binary and network over pipes</figcaption></figure></div>
 
@@ -561,17 +561,17 @@
   <dt>flexoki paper</dt><dd>flexoki ink on paper, square frames, still (pro)</dd>
   <dt>catppuccin latte</dt><dd>latte pastels on paper, round frames, still</dd>
 </dl>
-<p>Paper, flexoki paper and catppuccin latte print light and keep still. Since 3.33 the glow behind the panels is a smooth mist in the look's own colour, not grey stripes, and since 3.34 the glow light passes evenly over the text and the clock, with no dark boxes behind words.</p>
+<p>Paper, flexoki paper and catppuccin latte print light and keep still. Since 3.33 the glow behind the panels is a smooth mist in the look's own colour, not grey stripes. Since 3.34 the glow light passes evenly over the text and the clock. There are no dark boxes behind words.</p>
 <div class="pair"><figure><div class="phone"><img src="img/look-house.webp" width="540" height="1200" loading="lazy" alt="The house look: a pale blue pixel clock on true black, with thin blue frames."></div><figcaption>house</figcaption></figure><figure><div class="phone"><img src="img/look-green-screen.webp" width="540" height="1200" loading="lazy" alt="The green screen look: green phosphor text on black."></div><figcaption>green screen</figcaption></figure><figure><div class="phone"><img src="img/look-neon-dusk.webp" width="540" height="1200" loading="lazy" alt="The neon dusk look: pale pink ink on a pink and purple neon dusk."></div><figcaption>neon dusk</figcaption></figure></div>
 <p>Pick a look is also the first screen of the first run. The looks are on the <a href="index.html#looks">home page</a>.</p>
 <h3>Themes</h3>
-<p>20 themes come with the app. Dark ones glow like an old monitor: phosphor (black and #0068ff), amber, matrix, ice, crimson, violet, cyan, sakura, toxic, navy and evergreen. Light ones print instead: paper, chalk, riso and forest, with crisp ink, a second ink offset under the clock like a riso print, and paper grain in place of scanlines. Then eink, and four rice palettes in their authors' own colours: catppuccin mocha, tokyo night, gruvbox and nord.</p>
+<p>20 themes come with the app. Dark ones glow like an old monitor: phosphor (black and #0068ff), amber, matrix, ice, crimson, violet, cyan, sakura, toxic, navy and evergreen. Light ones print instead: paper, chalk, riso and forest. They have crisp ink and paper grain in place of scanlines. A second ink is offset under the clock like a riso print. Then eink, and four rice palettes in their authors' own colours: catppuccin mocha, tokyo night, gruvbox and nord.</p>
 <p id="c64">With pro, 31 more: pure black, pure white, gold, ember, jade, orchid, rose gold, blueprint, dune, nebula, miami, glacier and c128; the rice palettes catppuccin latte, dracula, rose pine, everforest and kanagawa; c64 and vt320 in cyberspace.online's own colours; six night themes (red, blue, yellow, pink, rose and green, one colour on black); and five day themes (blue, pink, green, orange and violet on white). The vt320 brings its own VT323 font and gives your font back when you leave it.</p>
 <p>The lock screen and the screen saver use the same theme list.</p>
 <h3 id="ownpicture">Your own picture and video</h3>
-<p>Fine tune, <code>background</code>, <code>choose your own</code>: pick any photo, and it sits behind the grid. On Android 13 and up the photo picker opens, cloud albums too. Phosphor keeps a copy inside the app, so it stays when the original is gone. Text stays easy to read on very bright or very dark photos, photos taken sideways show upright, and a see through image shows your theme behind it, on the lock screen too. <code>remove your picture</code> is on the same page.</p>
+<p>Fine tune, <code>background</code>, <code>choose your own</code>: pick any photo, and it sits behind the grid. On Android 13 and up the photo picker opens, cloud albums too. Phosphor keeps a copy inside the app, so it stays when the original is gone. Text stays easy to read on very bright or very dark photos. Photos taken sideways show upright. A see through image shows your theme behind it, on the lock screen too. <code>remove your picture</code> is on the same page.</p>
 <p><code>your own video</code> does the same with a short clip: it plays muted behind the grid and Phosphor keeps its own copy. If the clip changes brightness fast, Phosphor softens the change so the screen never flashes more than three times a second.</p>
-<p>The rest of the page is <code>app wallpapers</code>: plain, then seven photos and fourteen animations, all as live cards of one size. A wallpaper saved by an older version that is gone now (the silk and glass pictures) opens as plain with the calm night sky, and a saved plain stays plain.</p>
+<p>The rest of the page is <code>app wallpapers</code>: plain, then seven photos and fourteen animations, all as live cards of one size. An older version saved a wallpaper that is gone now (the silk and glass pictures). It opens as plain with the calm night sky. A saved plain stays plain.</p>
 <div class="pair"><figure><div class="phone"><img src="img/new-background.webp" width="540" height="1200" loading="lazy" alt="The Background menu: choose your own, your own video and app wallpapers."></div><figcaption>background</figcaption></figure><figure><div class="phone"><img src="img/new-app-wallpapers.webp" width="540" height="1200" loading="lazy" alt="App wallpapers: plain colour, then seven photos with their credits."></div><figcaption>app wallpapers</figcaption></figure><figure><div class="phone"><img src="img/new-background-200.webp" width="540" height="1200" loading="lazy" alt="The Background menu at 200 percent text size."></div><figcaption>at 200% text</figcaption></figure></div>
 <h3 id="clockpicture">Your own picture behind the clock</h3>
 <p>Since 3.40 the big clock panel can have a photo of your own behind it. Hold the clock panel, let go, and tap <code>picture</code>. Pick a photo from your phone. Phosphor keeps a copy inside the app, out of backups, and never puts it in the settings text. <code>remove picture</code> takes it away.</p>
@@ -627,7 +627,7 @@
   <dt>page swipe line</dt><dd>the bright line where two pages meet as you swipe</dd>
   <dt>letters by the line</dt><dd>the flicker of letters that line leaves</dd>
 </dl>
-<p>Small things you will notice: the screen turns on like an old tube, a sheen runs along every bar, a ripple runs through the grid where you touch, and sparks fly when an app opens.</p>
+<p>Small things you will notice: the screen turns on like an old tube. A sheen runs along every bar. A ripple runs through the grid where you touch. Sparks fly when an app opens.</p>
 
 </section>
 
@@ -662,7 +662,7 @@
 <dl class="keys">
   <dt>hide system cards</dt><dd>opens Android's own lock screen page</dd>
 </dl>
-<p>A running countdown, pomodoro or stopwatch shows on the lock wallpaper with its time ticking, and so does your work time while you are clocked in on the punch panel. On Android 16 and up a running timer is also a live chip in the status bar.</p>
+<p>A countdown, pomodoro or stopwatch that runs shows on the lock wallpaper with its time ticking. Your work time shows there too while you are clocked in on the punch panel. On Android 16 and up a running timer is also a live chip in the status bar.</p>
 <h3 id="lockpanels">Your panels on the lock</h3>
 <p>The lock screen is Phosphor's own wallpaper, so your Phosphor panels can draw there too. Android widgets of other apps can not. Tap <code>widgets on the lock</code> and tap a panel to put it on or take it off. They show in the order you add them: up to 2, or 3 on a tablet or in landscape. When the lock is full, the first one makes room.</p>
 <p>Only panels with nothing private on them are in the list, and none of them needs a touch: holidays and school breaks, sun and moon, battery, countdown, since, progress, life in dots, word clock, gauges, storage, pomodoro, stopwatch, water, habits, planets, world clock, matrix, donut, fire, pipes, sea and life. With pro also uptime and aurora, and health and devices once you allow them in their panel. Notes, 2fa codes, passwords, the clipboard, people, the browser, notifications and games never go on the lock.</p>
@@ -720,7 +720,7 @@
 <p><code>rate us</code> sits just above help in the main menu: rate Phosphor on Google Play, or tell us what is wrong. Phosphor never asks on its own.</p>
 <p id="clockkeys">In the settings text the clock picks are <code>clock_across</code> and <code>clock_down</code> (0 to 100, 50 at first), <code>clock_dim</code> (0 to 90, 40 at first) and <code>clock_layout</code> (<code>auto</code>, <code>side</code> for one row, <code>stacked</code> for two rows). The photo itself is never in the settings text.</p>
 <p><code>hidden apps</code> lists the apps you hid, so you can bring one back. <code>hinge gap</code> keeps every panel off the fold on a two screen phone.</p>
-<p id="foldable">On a foldable, the folded and the open screen each keep their own home: which panels sit on a page, where and how big. Your pages, their names and what each panel shows stay shared. The first time you fold, the folded screen starts as a copy of the open one, and from then on a change on one screen leaves the other alone. While you edit, a short line says which screen's layout you are changing. <code>copy settings</code> and <code>paste settings</code> carry both layouts. Turning the open screen keeps its layout, only resized, so every panel and every app on a shelf stays (since 3.24). Since 3.25 an older landscape layout saved before 3.24 no longer wins on an unfolded foldable, and it is cleared the first time the phone is turned. A phone turned on its side still lays the page out for the wide screen. On the short cover screen the line you type into, as when you sign in, stays above the keyboard and its toolbar. Phones that do not fold work as before. <code>app shelf icons</code> draws each app's own icon in your theme's inks. Work profile apps say "(work)".</p>
+<p id="foldable">On a foldable, the folded and the open screen each keep their own home: which panels sit on a page, where and how big. Your pages, their names and what each panel shows stay shared. The first time you fold, the folded screen starts as a copy of the open one. After that, a change on one screen leaves the other alone. While you edit, a short line says which screen's layout you are changing. <code>copy settings</code> and <code>paste settings</code> carry both layouts. If you turn the open screen, it keeps its layout, only resized, so every panel and every app on a shelf stays (since 3.24). Since 3.25 an older landscape layout saved before 3.24 no longer wins on an unfolded foldable. The first time you turn the phone, Phosphor clears it. A phone turned on its side still lays the page out for the wide screen. On the short cover screen the line you type into, as when you sign in, stays above the keyboard and its toolbar. Phones that do not fold work as before. <code>app shelf icons</code> draws each app's own icon in your theme's inks. Work profile apps say "(work)".</p>
 <p>The tour, the cheat sheet, tips and the setup guide are in the main menu, under <code>help</code>, <code>tour and gestures</code>. Reset to defaults is its own row at the end of <code>help</code>. The text editor rows, the player's rows and the weather style are in each panel's own menu.</p>
 <h3 id="textlines">Text lines</h3>
 <p>Settings, <code>home</code>, <code>text lines</code> steps through <code>full</code>, <code>quiet</code> and <code>bare</code>. Quiet hides the captions, counts and hints around a panel's content. Bare also hides every panel title, so the content gets all the room. Place names, unlocks and advice stay. A hold menu row that the level hides says so.</p>
@@ -741,19 +741,19 @@
 <section class="box " id="pro" aria-labelledby="pro-h"><h2 class="tag" id="pro-h">24 phosphor pro</h2>
 
 <p>The app you bought is complete and yours to keep. Pro is an optional extra on top: one purchase adds every extra, now and later, with no subscription. Open settings, <code>phosphor pro</code>, then <code>add pro extras</code>. Without pro, a pro panel shows a padlock card that opens this menu.</p>
-<p><code>what pro adds</code> lists each extra: android widgets, 2fa codes, text and json editor, passwords, widget stacks, clipboard history, friend, a little pet, news reader and ticker, the cyberspace client, gps, satellites and sky, sensors, level and compass, live world panels (radar, aurora, quakes, iss, rates and more), ping and git, ambience, contacts in search, pro themes and crt looks. Trace, matchday, devices, health, people, wifi, ticker, lyrics, screen time, data, apod, speed, uptime and hass are pro panels too, in the pro group of the picker, and so are seven of the ready pages. See <a href="#protools">pro panels</a>, <a href="#crt">crt</a> and <a href="#c64">pro themes</a>.</p>
+<p><code>what pro adds</code> lists each extra: android widgets, 2fa codes, text and json editor, passwords, widget stacks, clipboard history, friend, a little pet, news reader and ticker, the cyberspace client, gps, satellites and sky, sensors, level and compass, live world panels (radar, aurora, quakes, iss, rates and more), ping and git, ambience, contacts in search, pro themes and crt looks. Trace, matchday, devices, health, people, wifi, ticker, lyrics, screen time, data, apod, speed, uptime and hass are pro panels too. They are in the pro group of the picker. Seven of the ready pages are pro too. See <a href="#protools">pro panels</a>, <a href="#crt">crt</a> and <a href="#c64">pro themes</a>.</p>
 <p><code>restore purchase</code> brings pro back on a new phone. Since 3.23 the menu stays open and says what Google Play answered: pro restored, no pro on this google account, or why Play could not answer. If it says no pro on this google account, switch to the account you bought with in the Play Store and tap restore again.</p>
 <h3 id="support">Insider</h3>
-<p>Separate from pro, and fully optional: a 0.99 a month subscription through Google Play that pays for bug fixes and the live feeds Phosphor shows, like weather, radar, the ISS and quakes. Insiders get new features before everyone else (each one opens to every user on a set date), their bug reports and ideas read first, and an Insider mark in About with their date. Nothing free or in Pro ever moves behind it. Open settings and scroll to the end: <code>insider</code> is under support the developer. Once you subscribe, the same row says thank you and opens Google Play, where you can cancel any time.</p>
+<p>Separate from pro, and fully optional: a 0.99 a month subscription through Google Play. It pays for bug fixes and the live feeds Phosphor shows, like weather, radar, the ISS and quakes. Insiders get new features before everyone else (each one opens to every user on a set date). Their bug reports and ideas are read first. They also get an Insider mark in About with their date. Nothing free or in Pro ever moves behind it. Open settings and scroll to the end: <code>insider</code> is under support the developer. Once you subscribe, the same row says thank you and opens Google Play, where you can cancel any time.</p>
 <h3 id="browser">Browser panel, for insiders</h3>
 <p>A web browser on your home screen. Pages come in as text in your theme, like lynx: tap a link to follow it, tap a search box to type, Back goes back. Add <code>browser</code> from the tools group of the picker. Tap the address row to type an address or words to search. Hold the panel for <code>bookmark this</code>, <code>bookmarks</code>, <code>reader view</code>, <code>search with</code> (duckduckgo, wiby or wikipedia), <code>share link</code>, <code>fill the page</code>, <code>text size</code> and <code>clear history</code>.</p>
 <p>A page that needs more, a login or a video, opens full: <code>open full</code> shows the page as it really is, in its own window, with <code>javascript in full</code> on or off. Its menu clears cookies and site data. <code>open in your browser</code> hands the page to your usual browser. The browser panel comes with Insider and stays with it. It does not come to Pro later. Without Insider the panel shows a card that opens the Insider menu.</p>
 <h3 id="discord">Discord panel, for insiders</h3>
-<p>A live, read only view of one channel of your own Discord server, drawn on the grid. It reads with your own bot, so you make one first: in the Discord Developer Portal create an application, add a bot, turn on the Message Content intent, copy its token, and invite the bot to your server with permission to view the channel. Then add <code>discord</code> from the picker, paste the token into the setup card, and pick a server and a channel. New posts rise and glow, embeds show as a coloured side line, and you can drag down for older posts.</p>
+<p>A live, read only view of one channel of your own Discord server, drawn on the grid. It reads with your own bot, so you make one first: in the Discord Developer Portal create an application. Add a bot. Turn on the Message Content intent. Copy its token. Invite the bot to your server with permission to view the channel. Then add <code>discord</code> from the picker, paste the token into the setup card, and pick a server and a channel. New posts rise and glow, embeds show as a coloured side line, and you can drag down for older posts.</p>
 <p>It never posts, reacts or changes anything. It asks Discord about every 45 seconds, only while the panel is on screen, so nothing runs in the background. The token is kept sealed on your phone, out of backups, and is sent only to discord.com. Messages are read from Discord to the phone only, and nothing goes to us. If the bot token stops working or the bot cannot see a channel, the panel says so with a one tap fix. The discord panel comes with Insider and stays with it. It does not come to Pro later. Without Insider the panel shows a faded sample and a card that opens the Insider menu.</p>
 <h3 id="portfolio">Portfolio panel, for insiders</h3>
-<p>What your stocks and coins are worth, drawn on the grid. Add a <code>portfolio</code> panel, hold it and type your holdings, one line each: a symbol, the shares and the price you paid, like <code>AAPL 10 150</code> or <code>BTC-USD 0.5 30000</code>. Shares and price are optional. Without shares it shows the average gain or loss in percent.</p>
-<p>It shows the total value, your profit and loss, and today's move, then a bar for how the holdings are split, a row for each one, and a chart of the day when the panel is tall enough. Tap it to hide the amounts and keep the percent. In its menu pick the currency (EUR, USD, GBP, CHF, JPY, CAD or AUD). Prices come from Yahoo Finance, the same as the ticker, and only while the panel is on screen.</p>
+<p>What your stocks and coins are worth, drawn on the grid. Add a <code>portfolio</code> panel, hold it and type your holdings, one line each: a symbol, the shares and the price you paid, like <code>AAPL 10 150</code> or <code>BTC-USD 0.5 30000</code>. Shares and price are optional. Without shares it shows the average gain or loss in %.</p>
+<p>It shows the total value, your profit and loss, and today's move. Then it shows a bar for how the holdings are split and a row for each one. When the panel is tall enough, it also shows a chart of the day. Tap it to hide the amounts and keep the % figure. In its menu pick the currency (EUR, USD, GBP, CHF, JPY, CAD or AUD). Prices come from Yahoo Finance, the same as the ticker, and only while the panel is on screen.</p>
 <p>Your holdings are kept sealed on your phone, left out of backups and copied settings, and never sent anywhere. It is for insiders only; without Insider it shows a faded sample.</p>
 <h3 id="termux">Termux scripts, early access</h3>
 <p>Run your own scripts from Termux on the home screen. It is for insiders only, and pro does not open it, the same as the browser panel. Phosphor does not bring Linux with it: you need the free Termux app from F-Droid or GitHub. The Google Play Termux cannot take commands from other apps.</p>
@@ -797,7 +797,7 @@
 <section class="box " id="privacy" aria-labelledby="privacy-h"><h2 class="tag" id="privacy-h">27 privacy and permissions</h2>
 
 <p>Settings, <code>privacy and permissions</code> opens the privacy page. It lists our promises: no ads, no tracking, no analytics, no crash reports, no error reports, no account and no AI. Phosphor has no server of its own: what it fetches comes straight from each service to your phone.</p>
-<p>Some things go past the phone only when you turn them on: the cyberspace sign in (pro), link devices, the network panels you place, and Android backup of your settings and notes. 2fa codes, the clipboard, sign ins, health readings, link keys, the Home Assistant token, the Discord bot token and the browser's cookies never go into a backup.</p>
+<p>Some things go past the phone only when you turn them on: the cyberspace sign in (pro), link devices, the network panels you place, and Android backup of your settings and notes. 2fa codes, the clipboard, sign ins, health readings, link keys, the Home Assistant token, the Discord bot token and the browser's cookies. None of these go into a backup.</p>
 <p>Every permission is optional and asked only when you turn on what needs it. The page lists each one with whether it is allowed now, and a tap opens Android's page for Phosphor, where you can change it:</p>
 <dl class="keys">
   <dt>location</dt><dd>weather where you are, rounded to about 1 km. A typed place works without it. Precise only for the gps panel (pro).</dd>
@@ -813,7 +813,7 @@
   <dt>termux commands</dt><dd>only for <a href="#termux">termux scripts</a>: runs only what you type in the terminal panel or set in a script panel, in your own Termux</dd>
 </dl>
 <p>The page also lists what Android allows without asking, like internet, alarms and vibrate, each with what it is for.</p>
-<p>Day and night works out sunrise and sunset on the phone, from the place the weather already uses. Neither your location nor the gps position is sent to us. The app connects only for the features you use: the weather and a typed city, the radio while a station plays, and the panels you add that fetch from the web (air quality, holidays, on this day, news, radar, aurora, quakes, the space station, launches, rates, ping, git, matchday and cyberspace). Every host and what it receives is in the full <a href="privacy.html">privacy policy</a>, the last row of the privacy page.</p>
+<p>Day and night works out sunrise and sunset on the phone, from the place the weather already uses. Neither your location nor the gps position is sent to us. The app connects only for the features you use: the weather and a typed city, and the radio while a station plays. Also the panels you add that fetch from the web. These are (air quality, holidays, on this day, news, radar, aurora, quakes, the space station, launches, rates, ping, git, matchday and cyberspace). Every host and what it receives is in the full <a href="privacy.html">privacy policy</a>, the last row of the privacy page.</p>
 
 </section>
 
@@ -822,7 +822,7 @@
 <p>Main menu, <code>help</code>, then <code>reset to defaults</code> (the last row) puts look, pages and panels back to a fresh install, the basic sample home. Notes, weather places, pinned apps and linked devices stay.</p>
 <p>It saves your settings first. Open the same row again and tap <code>bring back the saved copy</code> to undo, or <code>keep my settings</code> to leave it.</p>
 <h3 id="safemode">Safe mode</h3>
-<p>If Phosphor stops three times in a row, in any part of the app (home, the lock wallpaper, the screen saver or the notifications), it starts bare. Home shows a short note with <code>apps</code>, <code>try again</code> and <code>pick another home</code>, and the lock wallpaper and the screen saver show plain black. Your pages and settings are kept. <code>try again</code> brings the full home back.</p>
+<p>Phosphor can stop three times in a row in any part of the app (home, the lock wallpaper, the screen saver or the notifications). Then it starts bare. Home shows a short note with <code>apps</code>, <code>try again</code> and <code>pick another home</code>, and the lock wallpaper and the screen saver show plain black. Your pages and settings are kept. <code>try again</code> brings the full home back.</p>
 
 </section>
 
@@ -835,7 +835,7 @@
     <li><a href="https://github.com/Zanoshky/phosphor-launcher/issues">Issues</a></li>
     <li><a href="https://github.com/Zanoshky/phosphor-launcher/blob/main/LICENSE">License</a></li>
   </ul>
-  <p>Guide text and images are shared under CC BY 4.0. The Phosphor app itself is proprietary. Made by Marko Zanoski.</p>
+  <p>Marko shares the guide text and images under CC BY 4.0. The Phosphor app itself is proprietary. Made by Marko Zanoski.</p>
 </footer>
 </div>
 </body>
