@@ -1,0 +1,1450 @@
+# phosphor.conf reference for Phosphor 3.42
+# Hyprland style: section { key = value }, # comments, one setting per line.
+# Every option is shown as key = default, with its kind, range and meaning above it.
+# An option that is not in your file keeps its default. An option marked unset has no default value.
+# Live editor: https://zanoshky.github.io/phosphor-launcher/config.html
+
+# ===== general { } =====
+# The look and feel of the whole home: colours, background, the home itself, the app list, music and
+# the lock screen and screen saver.
+general {
+    # one of the words, phosphor, amber, matrix, ice, crimson, violet, cyan, sakura, toxic, navy,
+    # paper, chalk, riso, forest, evergreen, eink, catppuccin-mocha, tokyo-night, gruvbox, nord,
+    # catppuccin-latte, dracula, rose-pine, everforest, kanagawa, catppuccin-macchiato. The colour
+    # theme of the home. Only the built in themes can be named here.
+    theme = phosphor
+    # one of the words, plain, cats_paw, dragon_sunset, falcon_heavy, kennedy_sunset,
+    # apollo_earthrise, iss_aurora, great_wave. The picture behind the panels. plain shows only the
+    # theme colour.
+    wallpaper = plain
+    # text. A gradient behind the panels: gradient, two or more colours, and an angle in degrees. off
+    # keeps the plain colour.
+    background = off
+    # one of the words, off, rain, stars, embers, snow, aurora, fireflies, warp, tide, constellations,
+    # lava, circuit, meteors, storm, cycle, fire, plasma, life, pipes, terrain, aquarium, blossom,
+    # scope, globe, bonsai, nightfall, bubbles, glow, synthwave, city, hex, lowpoly, palms, ufo,
+    # highway, canal, matrix, topo, arctic. The animation behind the panels. off shows a still ground.
+    # cycle plays them one after the other.
+    scene = glow
+    # one of the words, on, off. The screen glass effect over the home: scanlines, curve and glow. on
+    # or off.
+    crt = off
+    # one of the words, glass, amber, green, vhs, curved. Which glass the crt effect uses, for example
+    # green phosphor or a wobbling tape.
+    crt_look = glass
+    # one of the words, on, off. Shows real rain, snow and fog behind the panels from the weather. on
+    # or off.
+    wallpaper_weather = off
+    # one of the words, sky, big, waybar. The look of the weather panel: sky, big numbers or a one
+    # line bar.
+    weather_style = big
+    # one of the words, round, square, heavy, double, none. The shape of the frame round each panel.
+    frame = round
+    # one of the words, off, sun, hours. Changes the theme by itself. sun follows sunrise and sunset.
+    # hours follows set hours. off never changes it.
+    theme_auto = off
+    # one of the words, none, phosphor, amber, matrix, ice, crimson, violet, cyan, sakura, toxic,
+    # navy, paper, chalk, riso, forest, evergreen, eink, catppuccin-mocha, tokyo-night, gruvbox, nord,
+    # catppuccin-latte, dracula, rose-pine, everforest, kanagawa, catppuccin-macchiato. The theme used
+    # by day when theme_auto is on. none keeps the main theme.
+    theme_day = none
+    # one of the words, none, phosphor, amber, matrix, ice, crimson, violet, cyan, sakura, toxic,
+    # navy, paper, chalk, riso, forest, evergreen, eink, catppuccin-mocha, tokyo-night, gruvbox, nord,
+    # catppuccin-latte, dracula, rose-pine, everforest, kanagawa, catppuccin-macchiato. The theme used
+    # at night when theme_auto is on. none keeps the main theme.
+    theme_night = none
+    # one of the words, 0, 10, 20, 30, 40, 50, 60, 70, 80. A warm night filter over the home, in
+    # percent. 0 is off.
+    night_filter = 0
+    # whole number, 0 to 3. How much of your picture shows through the panels. 0 is automatic, 3 is
+    # the most.
+    see_through = 0
+    # one of the words, small, medium, large. How big the letters are everywhere.
+    text_size = medium
+    # one of the words, block, round, led, ascii, shade, round_led. The big letters the clock is drawn
+    # with.
+    clock_font = block
+    # one of the words, system, vt323. The font of the text. system uses the phone font. vt323 uses
+    # the built in terminal font.
+    mono = system
+    # one of the words, auto, weekday, day_month, month_day, dots, slashes, iso. How the date is
+    # written. auto follows the language of the phone.
+    date = auto
+    # one of the words, phone, 12h, 24h. Hours on the clock and in every panel. phone follows the
+    # phone. A panel can choose its own in windows.
+    clock = 24h
+    # one of the words, f, c. Temperature unit: f for Fahrenheit, c for Celsius.
+    units = c
+    # one of the words, auto, metno, ecmwf, icon, gfs, meteofrance. The forecast model. auto picks the
+    # best one for each place.
+    weather_model = auto
+    # one of the words, system, 200, 300, 400, 500, 700, 1000. How long a long press takes, in
+    # milliseconds. system uses the phone setting.
+    hold_time = system
+    # one of the words, full, quiet, bare. How much text surrounds the content of each panel. full
+    # shows all of it, bare shows the least.
+    text_lines = full
+    # one of the words, sheet, notifications, quick, search, none. What a pull down on the home does.
+    pull_down = sheet
+    # one of the words, off, double_tap. double_tap locks the phone when you double tap empty space.
+    # off turns it off.
+    lock_gesture = off
+    # one of the words, count, dot, none. How an app shows that it has notifications: a count, a dot,
+    # or nothing.
+    badges = count
+    # one of the words, last, first, stay. Where the home button goes when you come back from an app.
+    # last keeps the page you left.
+    return_page = last
+    # one of the words, system, portrait, landscape, auto. How the home turns. system follows the
+    # phone.
+    rotation = system
+    # one of the words, auto, off, 8, 12, 16, 20, 24, 28, 32, 36, 40, 48, 56, 64, 80. The gap at the
+    # hinge of a two screen phone, in dp. auto finds it. off uses none.
+    hinge_gap = auto
+    # on or off. Keeps the panels in place, so a long press does not move them.
+    lock_layout = true
+    # on or off. After the last page comes the first page.
+    loop_pages = false
+    # on or off. Shows the bright line where two pages meet while you swipe.
+    swipe_line = true
+    # on or off. Shows the flicker of letters the swipe line leaves.
+    swipe_letters = true
+    # one of the words, off, system, quiet. Which notifications show. off shows all. system hides
+    # system ones. quiet also hides silent ones.
+    notif_filter = system
+    # one of the words, off, soft, normal, strong. How strong the vibration is for taps and holds.
+    haptics_strength = normal
+    # on or off. A small vibration tick while you scroll a list.
+    haptics_ticks = true
+    # one of the words, 30, 60, max. Frames drawn each second while something moves. max uses the
+    # highest the screen can show.
+    frame_rate = 60
+    # on or off. Panel and menu animations. false removes them and saves battery.
+    animations = true
+    # on or off. A ripple where you touch the screen.
+    ripples = true
+    # on or off. Shows the status bar of Android above the home.
+    status_bar = false
+    # on or off. Shows the top bar of the home with the time and the battery.
+    top_bar = true
+    # on or off. Shows the dock of apps at the bottom.
+    dock = true
+    # whole number, 3 to 8. The most apps the dock shows.
+    dock_apps = 5
+    # on or off. The dock fills its row. false keeps the apps together.
+    dock_fill = true
+    # on or off. Shows the full app names in the dock, not short ones.
+    dock_full_names = false
+    # one of the words, theme_inks, real_colours, letters, as_drawn, as_drawn_tinted. How app icons
+    # look on a shelf: in theme colours, in real colours, as letters, or as drawn.
+    shelf_icons = theme_inks
+    # one of the words, auto, on, off. Shows the app names under the icons of a shelf. auto decides
+    # from the room.
+    shelf_labels = auto
+    # on or off. A short pull down shows a small sheet first. A long pull opens it fully.
+    two_step = true
+    # on or off. Shows tabs for the apps in the notification list.
+    notifications_tabs = true
+    # on or off. Shows a snooze button on a notification.
+    notifications_snooze = true
+    # on or off. Shows a quick mark as read button on a notification.
+    quick_mark = true
+    # on or off. Shows the all, frequent, recent and new row above the app list.
+    apps_tabs = true
+    # one of the words, all, frequent, recent, new. Which list of apps opens first.
+    apps_open_on = all
+    # one of the words, name, used. How apps are ordered: by name, or by how often you use them.
+    drun_sort = used
+    # on or off. Opens the app at once when only one app matches your search.
+    drun_open_single = false
+    # on or off. Opens the app list with the keyboard ready for a search.
+    apps_keyboard_first = false
+    # on or off. Packs the app list closer, so more apps fit.
+    apps_compact = false
+    # on or off. Shows a small icon before each name in the app list.
+    apps_list_icons = false
+    # on or off. Shows the header line with the count above the app list.
+    apps_head = true
+    # on or off. Draws a box round the app list. false puts the names on the background.
+    apps_frame = true
+    # one of the words, auto, 1, 2, 3. Apps in each row of the list. auto decides from the width.
+    apps_per_row = auto
+    # on or off. Shows how often or how long ago you used an app, on the right.
+    apps_notes = true
+    # on or off. Shows the section letter before the first app of each letter.
+    apps_letters = true
+    # on or off. Shows the a to z letters on the right edge.
+    apps_rail = true
+    # one of the words, mirror, bars, blocks, wave, dots, term, mono. The look of the music bars.
+    visualizer = mirror
+    # on or off. Draws a reflection under the music bars.
+    visualizer_reflect = true
+    # on or off. Shows the real album cover. false shows a drawn one.
+    album_cover_art = false
+    # on or off. Shows the album cover big behind the player.
+    album_back = true
+    # one of the words, home, phosphor, amber, matrix, ice, crimson, violet, cyan, sakura, toxic,
+    # navy, paper, chalk, riso, forest, evergreen, eink, catppuccin-mocha, tokyo-night, gruvbox, nord,
+    # catppuccin-latte, dracula, rose-pine, everforest, kanagawa, catppuccin-macchiato. The theme of
+    # the lock screen. home uses the theme of the home.
+    lock_theme = home
+    # one of the words, big, small. The size of the clock on the lock screen.
+    lock_clock_style = big
+    # on or off. Shows the clock on the lock screen.
+    lock_clock = true
+    # on or off. Shows the weather on the lock screen.
+    lock_weather = true
+    # on or off. Shows the battery on the lock screen.
+    lock_battery = true
+    # on or off. Shows your next calendar event on the lock screen.
+    lock_event = true
+    # on or off. Shows the title of the event, not only the time.
+    lock_event_titles = false
+    # on or off. Shows today's events on the lock screen.
+    lock_today = false
+    # on or off. Shows a greeting on the lock screen.
+    lock_greeting = true
+    # on or off. Shows the music player on the lock screen.
+    lock_media = true
+    # on or off. Shows your next alarm on the lock screen.
+    lock_alarm = true
+    # on or off. Puts the notifications above the clock on the lock screen.
+    lock_notifs_first = false
+    # one of the words, off, names, full. What the lock screen shows of notifications: nothing, app
+    # names, or the full text.
+    lock_notifs = names
+    # one of the words, weather, rain, snow, stars, off. The sky behind the lock screen. weather
+    # follows the real weather.
+    lock_sky = weather
+    # on or off. Lets the lock screen move.
+    lock_motion = true
+    # one of the words, off, battery, day, year, weather, steps, holidays, moon. One extra number or
+    # line on the lock screen. off shows none.
+    lock_stat = off
+    # one of the words, home, phosphor, amber, matrix, ice, crimson, violet, cyan, sakura, toxic,
+    # navy, paper, chalk, riso, forest, evergreen, eink, catppuccin-mocha, tokyo-night, gruvbox, nord,
+    # catppuccin-latte, dracula, rose-pine, everforest, kanagawa, catppuccin-macchiato. The theme of
+    # the screen saver. home uses the theme of the home.
+    dream_theme = home
+    # on or off. Shows the battery readings on the screen saver while it charges.
+    dream_readings = true
+    # on or off. Shows the charge graph on the screen saver.
+    dream_graph = true
+    # on or off. Dims the screen saver.
+    dream_dim = false
+    # one of the words, home, off, rain, stars, embers, snow, aurora, fireflies, warp, tide,
+    # constellations, lava, circuit, meteors, storm, cycle, fire, plasma, life, pipes, terrain,
+    # aquarium, blossom, scope, globe, bonsai, nightfall, bubbles, glow, synthwave, city, hex,
+    # lowpoly, palms, ufo, highway, canal, matrix, topo, arctic. The animation behind the screen
+    # saver. home uses the one of the home.
+    dream_scene = home
+    # one of the words, home, off, rain, stars, embers, snow, aurora, fireflies, warp, tide,
+    # constellations, lava, circuit, meteors, storm, cycle, fire, plasma, life, pipes, terrain,
+    # aquarium, blossom, scope, globe, bonsai, nightfall, bubbles, glow, synthwave, city, hex,
+    # lowpoly, palms, ufo, highway, canal, matrix, topo, arctic. The animation behind the lock screen.
+    # home uses the one of the home.
+    lock_scene = off
+    # list, words such as emergency, holidays, sky, battery, countdown, since, progress, lifedots,
+    # wordclock, gauges, storage, uptime, pomodoro, stopwatch, water, habits, planets, world, aurora,
+    # matrix, donut, fire, pipes, sea, life, health, devices, wind, none. The small panels on the lock
+    # screen, as a list. none shows no panel.
+    lock_panels = none
+    # one of the words, theme, split, sunset, aurora, mono, flow. The colours of the clock digits.
+    clock_colors = theme
+    # one of the words, auto, side, stacked. How the clock sits in its panel. auto decides from the
+    # room.
+    clock_layout = auto
+    # one of the words, blink, steady, pulse. How the colon between hours and minutes behaves.
+    clock_colon = blink
+    # one of the words, seconds, day. What the rail under the clock shows.
+    clock_rail = seconds
+    # one of the words, full, upper, week. How the date under the clock is written.
+    clock_date = full
+    # one of the words, auto, 1, 2, 3, 4. The size of the clock digits. auto fits the panel. 1 is the
+    # smallest, 4 the biggest.
+    clock_size = auto
+    # whole number, 0 to 100. Where the clock sits across its panel, in percent. 0 is left, 100 is
+    # right.
+    clock_across = 50
+    # whole number, 0 to 100. Where the clock sits down its panel, in percent. 0 is the top, 100 is
+    # the bottom.
+    clock_down = 50
+    # whole number, 0 to 90. How much your own clock picture is dimmed, in percent.
+    clock_dim = 40
+}
+
+# ===== windows { } =====
+# The options of single windows (panels). A key is the window kind, an underscore and the option.
+windows {
+    # ---- passwords ----
+    # one of the words, phrase, password. What the passwords window makes: a phrase of words or a
+    # password of characters.
+    passwords_kind = password
+    # whole number, 8 to 128. The length of a password, in characters.
+    passwords_length = 20
+    # list, words such as upper, lower, digits, symbols. Which kinds of characters a password uses,
+    # joined with +.
+    passwords_chars = upper+lower+digits+symbols
+    # on or off. Leaves out letters that look alike, such as O and 0.
+    passwords_avoid = true
+    # whole number, 3 to 12. The number of words in a phrase.
+    passwords_words = 6
+    # one of the words, dot, space, underscore, comma, plus, none. What goes between the words of a
+    # phrase.
+    passwords_sep = dot
+    # on or off. Starts each word of a phrase with a capital letter.
+    passwords_caps = false
+    # on or off. Adds a number to a phrase.
+    passwords_number = false
+    # on or off. Hides a password until you tap it.
+    passwords_hide = true
+    # on or off. The decode effect when a new password shows.
+    passwords_decode = true
+    # on or off. Colours the kinds of characters.
+    passwords_colors = true
+    # on or off. Shows the strength meter.
+    passwords_meter = true
+    # on or off. The glow round the password.
+    passwords_glow = true
+    # on or off. The ring round the strength meter.
+    passwords_ring = true
+    # ---- rates ----
+    # one of the words, auto, eur, usd, gbp, chf, jpy, cny, cad, aud, nzd, sek, nok, dkk, pln, czk,
+    # huf, ron, try, inr, brl, mxn, krw, sgd, hkd, zar. The base currency of the rates window. auto
+    # uses the currency of your region.
+    rates_base = auto
+    # list, words such as eur, usd, gbp, chf, jpy, cny, cad, aud, nzd, sek, nok, dkk, pln, czk, huf,
+    # ron, try, inr, brl, mxn, krw, sgd, hkd, zar. The currencies the rates window follows, as a list.
+    rates_pairs = usd, gbp, chf, jpy
+    # one of the words, 30, 90, 365. The days of history the rates chart shows.
+    rates_range = 30
+    # one of the words, 1, 10, 100, 1000. The amount the rates window converts.
+    rates_amount = 100
+    # ---- ticker ----
+    # list. The symbols the ticker window follows, as a list, for example AAPL or BTC-USD.
+    ticker_symbols = ^GSPC, AAPL, NVDA, BTC-USD, ETH-USD
+    # one of the words, line, area, bars, candles, dots. The look of the ticker window. Pick one of
+    # the values.
+    ticker_style = area
+    # one of the words, 1d, 5d, 1mo, 1y. The time span of the ticker chart.
+    ticker_range = 1d
+    # ---- portfolio ----
+    # one of the words, EUR, USD, GBP, CHF, JPY, CAD, AUD. The currency the portfolio window shows its
+    # total in.
+    portfolio_currency = EUR
+    # one of the words, on, off. Hides the amounts in the portfolio window.
+    portfolio_hide = off
+    # ---- ping ----
+    # one of the words, 1, 2, 5. How often the ping window checks, in seconds.
+    ping_every = 2
+    # ---- world ----
+    # list. The places the world clock shows, as a list of time zones. local stands for this phone.
+    world_clock = local, Europe/London, America/New_York, Asia/Tokyo
+    # ---- tldr ----
+    # list, words such as git, linux, hyprland, vim, adb. Which command packs the tldr window knows,
+    # joined with +.
+    tldr_packs = git+linux+hyprland+vim+adb
+    # ---- binary ----
+    # one of the words, bcd, binary. bcd shows each digit in binary. binary shows the whole time as
+    # one binary number.
+    binary_style = bcd
+    # on or off. Shows the seconds in the binary window.
+    binary_seconds = true
+    # ---- breathe ----
+    # one of the words, box, 478, coherent, sigh. The breathing pattern of the breathe window.
+    breathe_pattern = box
+    # one of the words, 1, 2, 3, 5, 10. How long a breathing session lasts, in minutes.
+    breathe_minutes = 3
+    # on or off. A small tick at each change of the breath.
+    breathe_tick = true
+    # ---- aurora ----
+    # one of the words, now, tonight, 3days. Which time the aurora window shows.
+    aurora_view = now
+    # ---- calendars ----
+    # one of the words, list, cards, big, bars. The look of the calendars window. Pick one of the
+    # values.
+    calendars_style = list
+    # ---- convert ----
+    # one of the words, card, terminal, chart. The look of the convert window. Pick one of the values.
+    convert_style = card
+    # ---- data ----
+    # one of the words, bars, area, dots, calendar. The look of the data window. Pick one of the
+    # values.
+    data_style = bars
+    # ---- define ----
+    # one of the words, card, terminal, chips. The look of the define window. Pick one of the values.
+    define_style = card
+    # ---- word ----
+    # one of the words, card, terminal, big, flash. The look of the word window. Pick one of the
+    # values.
+    word_style = card
+    # ---- dice ----
+    # one of the words, coin, 1d6, 2d6, 3d6, 4d6, 5d6, d20. What the dice window rolls.
+    dice_mode = 2d6
+    # ---- donut ----
+    # one of the words, ascii, shade, braille. The look of the donut window. Pick one of the values.
+    donut_style = ascii
+    # one of the words, slow, normal, fast. How fast the donut turns.
+    donut_speed = normal
+    # ---- fasting ----
+    # one of the words, ring, arc, bar, timeline. The look of the fasting window. Pick one of the
+    # values.
+    fasting_style = ring
+    # ---- fire ----
+    # one of the words, ascii, blocks, braille. The look of the fire window. Pick one of the values.
+    fire_style = ascii
+    # ---- glyph ----
+    # one of the words, round, square, bare. The look of the glyph window. Pick one of the values.
+    glyph_style = round
+    # one of the words, off, 10, 30. How often the glyph turns by itself, in seconds. off keeps it
+    # still.
+    glyph_turn = off
+    # one of the words, 1, 3, 5, 10, 15, 25. The length of the timer of the glyph window, in minutes.
+    glyph_minutes = 5
+    # ---- git ----
+    # one of the words, both, github, gitlab. Which code sites the git window reads.
+    git_site = both
+    # one of the words, green, theme. green uses the green of the code sites. theme uses the colours
+    # of your theme.
+    git_colors = theme
+    # ---- habits ----
+    # one of the words, auto, list, weeks, graph. How the habits window shows your habits. auto
+    # decides from the room.
+    habits_view = auto
+    # one of the words, monday, sunday. The first day of the week in the habits window.
+    habits_week = monday
+    # ---- progress ----
+    # one of the words, monday, sunday. The first day of the week in the progress window.
+    progress_week = monday
+    # ---- iss ----
+    # one of the words, iss, tiangong, hubble. Which craft the iss window follows.
+    iss_craft = iss
+    # one of the words, you, world. Centres the map on you or on the world.
+    iss_centre = world
+    # ---- life ----
+    # one of the words, blocks, cells, braille. The look of the life window. Pick one of the values.
+    life_style = blocks
+    # one of the words, soup, glider, pentomino, acorn. How the game of life starts.
+    life_seed = soup
+    # one of the words, slow, normal, fast. How fast the game of life runs.
+    life_speed = normal
+    # ---- lifedots ----
+    # one of the words, life, year, month, week, day. The time span of the lifedots window.
+    lifedots_span = year
+    # one of the words, dots, squares, braille, bar. The look of the lifedots window. Pick one of the
+    # values.
+    lifedots_style = dots
+    # ---- live ----
+    # one of the words, bars, pills, rings, dots. The look of the live window. Pick one of the values.
+    live_style = bars
+    # ---- lyrics ----
+    # one of the words, karaoke, terminal, single, words. The look of the lyrics window. Pick one of
+    # the values.
+    lyrics_style = karaoke
+    # on or off. Shows the lyrics in big letters.
+    lyrics_big = false
+    # ---- matrix ----
+    # one of the words, slow, normal, fast. How fast the matrix rain falls.
+    matrix_speed = normal
+    # ---- mood ----
+    # one of the words, pixels, dots, calendar, line. The look of the mood window. Pick one of the
+    # values.
+    mood_style = pixels
+    # ---- onthisday ----
+    # one of the words, picks, events, births, deaths. Which kind of event the on this day window
+    # shows.
+    onthisday_kind = picks
+    # ---- people ----
+    # one of the words, circles, list, letters. The look of the people window. Pick one of the values.
+    people_style = circles
+    # ---- planets ----
+    # one of the words, list, sky, tonight, compass. The look of the planets window. Pick one of the
+    # values.
+    planets_style = list
+    # ---- pipes ----
+    # on or off. Draws the pipes in neon colours.
+    pipes_neon = true
+    # one of the words, 0, 2, 4, 6, 8. The number of pipes drawn together. 0 decides from the room.
+    pipes_count = 0
+    # one of the words, slow, normal, fast. How fast the pipes grow.
+    pipes_speed = normal
+    # one of the words, heavy, light, round, double. The look of the pipes.
+    pipes_style = heavy
+    # ---- quakes ----
+    # one of the words, today, week, significant. Which earthquakes the quakes window lists.
+    quakes_show = today
+    # one of the words, nearest, newest. Orders the list by distance from you, or by time.
+    quakes_order = newest
+    # ---- radar ----
+    # one of the words, town, region, country. How far the radar window looks.
+    radar_zoom = region
+    # ---- ring ----
+    # one of the words, arcs, dots, blocks, radial, timeline. The look of the ring window. Pick one of
+    # the values.
+    ring_style = arcs
+    # one of the words, 12, 24. The ring window shows 12 or 24 hours round the dial.
+    ring_hours = 24
+    # on or off. Shows all day events on the ring.
+    ring_allday = true
+    # ---- screentime ----
+    # one of the words, bars, line, dots, heat. The look of the screentime window. Pick one of the
+    # values.
+    screentime_style = bars
+    # one of the words, arc, ring. The shape of the gauge in the screen time window.
+    screentime_gauge = ring
+    # ---- sea ----
+    # one of the words, waves, surf, calm. The look of the sea window. Pick one of the values.
+    sea_style = waves
+    # one of the words, feet, metres. Wave height in feet or metres.
+    sea_units = metres
+    # ---- wind ----
+    # one of the words, streaks, rose, windsock, barbs, bars, calm. The look of the wind window. Pick
+    # one of the values.
+    wind_style = streaks
+    # one of the words, knots, kmh, ms, mph, beaufort. The unit of the wind speed.
+    wind_units = knots
+    # on or off. Shows or hides the place field in the wind window. false hides it.
+    wind_show_place = true
+    # on or off. Shows or hides the hero field in the wind window. false hides it.
+    wind_show_hero = true
+    # on or off. Shows or hides the unit field in the wind window. false hides it.
+    wind_show_unit = true
+    # on or off. Shows or hides the word field in the wind window. false hides it.
+    wind_show_word = true
+    # on or off. Shows or hides the from field in the wind window. false hides it.
+    wind_show_from = true
+    # on or off. Shows or hides the degrees field in the wind window. false hides it.
+    wind_show_degrees = true
+    # on or off. Shows or hides the arrow field in the wind window. false hides it.
+    wind_show_arrow = true
+    # on or off. Shows or hides the gusts field in the wind window. false hides it.
+    wind_show_gusts = true
+    # on or off. Shows or hides the force field in the wind window. false hides it.
+    wind_show_force = true
+    # on or off. Shows or hides the peak field in the wind window. false hides it.
+    wind_show_peak = true
+    # on or off. Shows or hides the bars field in the wind window. false hides it.
+    wind_show_bars = true
+    # on or off. Shows or hides the bararrows field in the wind window. false hides it.
+    wind_show_bararrows = true
+    # on or off. Shows or hides the barlabels field in the wind window. false hides it.
+    wind_show_barlabels = true
+    # ---- emergency ----
+    # on or off. Shows or hides the header field in the emergency window. false hides it.
+    emergency_show_header = true
+    # on or off. Shows or hides the cross field in the emergency window. false hides it.
+    emergency_show_cross = true
+    # on or off. Shows or hides the who field in the emergency window. false hides it.
+    emergency_show_who = true
+    # on or off. Shows or hides the blood field in the emergency window. false hides it.
+    emergency_show_blood = true
+    # on or off. Shows or hides the bloodhero field in the emergency window. false hides it.
+    emergency_show_bloodhero = true
+    # on or off. Shows or hides the contact0 field in the emergency window. false hides it.
+    emergency_show_contact0 = true
+    # on or off. Shows or hides the contact1 field in the emergency window. false hides it.
+    emergency_show_contact1 = true
+    # on or off. Shows or hides the contact2 field in the emergency window. false hides it.
+    emergency_show_contact2 = true
+    # on or off. Shows or hides the relation field in the emergency window. false hides it.
+    emergency_show_relation = true
+    # on or off. Shows or hides the allergies field in the emergency window. false hides it.
+    emergency_show_allergies = true
+    # on or off. Shows or hides the medications field in the emergency window. false hides it.
+    emergency_show_medications = true
+    # on or off. Shows or hides the conditions field in the emergency window. false hides it.
+    emergency_show_conditions = true
+    # on or off. Shows or hides the donor field in the emergency window. false hides it.
+    emergency_show_donor = true
+    # on or off. Shows or hides the extra field in the emergency window. false hides it.
+    emergency_show_extra = true
+    # on or off. Draws the star of life on the emergency card.
+    emergency_star = false
+    # ---- snake ----
+    # on or off. Walls kill the snake. false lets it come out on the other side.
+    snake_walls = true
+    # one of the words, calm, normal, fast. How fast the snake moves.
+    snake_speed = normal
+    # one of the words, daily, random. daily puts the apples in the same places for everyone on one
+    # day. random puts them anywhere.
+    snake_apples = random
+    # on or off. Plays a demo game when nobody plays.
+    snake_attract = true
+    # ---- stopwatch ----
+    # on or off. Shows tenths of a second on the stopwatch.
+    stopwatch_tenths = true
+    # ---- speed ----
+    # one of the words, gauge, terminal, graph. The look of the speed window. Pick one of the values.
+    speed_style = gauge
+    # ---- term ----
+    # one of the words, block, bar, underline. The shape of the cursor in the terminal window.
+    term_cursor = block
+    # one of the words, 100, 400, 1000, 2000. How many lines the terminal window keeps.
+    term_lines = 400
+    # ---- uptime ----
+    # one of the words, status, terminal, graph. The look of the uptime window. Pick one of the
+    # values.
+    uptime_style = status
+    # ---- wifi ----
+    # one of the words, all, 2.4, 5, 6. Which wifi band the wifi window lists.
+    wifi_band = all
+    # one of the words, list, channels, radar. The look of the wifi window. Pick one of the values.
+    wifi_style = list
+    # ---- wordclock ----
+    # one of the words, auto, english, deutsch. The language of the word clock. auto follows the
+    # phone.
+    wordclock_language = auto
+    # on or off. Shows the date in the word clock.
+    wordclock_date = true
+    # on or off. Shows a greeting in the word clock.
+    wordclock_greeting = true
+    # ---- air ----
+    # one of the words, us, eu. The air quality scale: us or eu.
+    air_scale = eu
+    # ---- apod ----
+    # one of the words, dither, duotone, halftone, blocks, ascii, photo. The look of the apod window.
+    # Pick one of the values.
+    apod_style = dither
+    # ---- art ----
+    # one of the words, art, banner, both. How the art window shows a picture: as art, as a banner, or
+    # both.
+    art_mode = art
+    # ---- hass ----
+    # one of the words, tiles, terminal, graph. The look of the hass window. Pick one of the values.
+    hass_style = tiles
+    # ---- ambience ----
+    # one of the words, aquarium, fire, lava. Which scene the ambience window plays.
+    ambience_scene = aquarium
+    # ---- pomodoro ----
+    # on or off. Plays a sound when a pomodoro ends.
+    pomodoro_sound = true
+    # ---- clock ----
+    # one of the words, auto, 12h, 24h. Shows the time in the clock window as 12h or 24h. auto follows
+    # the clock option in general.
+    clock_hours = auto
+    # ---- weather ----
+    # one of the words, auto, 12h, 24h. Shows the time in the weather window as 12h or 24h. auto
+    # follows the clock option in general.
+    weather_hours = auto
+    # ---- agenda ----
+    # one of the words, auto, 12h, 24h. Shows the time in the agenda window as 12h or 24h. auto
+    # follows the clock option in general.
+    agenda_hours = auto
+    # ---- events ----
+    # one of the words, auto, 12h, 24h. Shows the time in the events window as 12h or 24h. auto
+    # follows the clock option in general.
+    events_hours = auto
+    # ---- brief ----
+    # one of the words, auto, 12h, 24h. Shows the time in the brief window as 12h or 24h. auto follows
+    # the clock option in general.
+    brief_hours = auto
+    # ---- log ----
+    # one of the words, auto, 12h, 24h. Shows the time in the log window as 12h or 24h. auto follows
+    # the clock option in general.
+    log_hours = auto
+    # ---- lock ----
+    # one of the words, auto, 12h, 24h. Shows the time in the lock window as 12h or 24h. auto follows
+    # the clock option in general.
+    lock_hours = auto
+    # ---- charge ----
+    # one of the words, auto, 12h, 24h. Shows the time in the charge window as 12h or 24h. auto
+    # follows the clock option in general.
+    charge_hours = auto
+    # ---- world ----
+    # one of the words, auto, 12h, 24h. Shows the time in the world window as 12h or 24h. auto follows
+    # the clock option in general.
+    world_hours = auto
+    # ---- alarm ----
+    # one of the words, auto, 12h, 24h. Shows the time in the alarm window as 12h or 24h. auto follows
+    # the clock option in general.
+    alarm_hours = auto
+    # ---- binary ----
+    # one of the words, auto, 12h, 24h. Shows the time in the binary window as 12h or 24h. auto
+    # follows the clock option in general.
+    binary_hours = auto
+    # ---- countdown ----
+    # one of the words, auto, 12h, 24h. Shows the time in the countdown window as 12h or 24h. auto
+    # follows the clock option in general.
+    countdown_hours = auto
+    # ---- pomodoro ----
+    # one of the words, auto, 12h, 24h. Shows the time in the pomodoro window as 12h or 24h. auto
+    # follows the clock option in general.
+    pomodoro_hours = auto
+    # ---- punch ----
+    # one of the words, auto, 12h, 24h. Shows the time in the punch window as 12h or 24h. auto follows
+    # the clock option in general.
+    punch_hours = auto
+    # ---- fasting ----
+    # one of the words, auto, 12h, 24h. Shows the time in the fasting window as 12h or 24h. auto
+    # follows the clock option in general.
+    fasting_hours = auto
+    # ---- meeting ----
+    # one of the words, auto, 12h, 24h. Shows the time in the meeting window as 12h or 24h. auto
+    # follows the clock option in general.
+    meeting_hours = auto
+    # ---- dash ----
+    # one of the words, auto, 12h, 24h. Shows the time in the dash window as 12h or 24h. auto follows
+    # the clock option in general.
+    dash_hours = auto
+    # ---- glyph ----
+    # one of the words, auto, 12h, 24h. Shows the time in the glyph window as 12h or 24h. auto follows
+    # the clock option in general.
+    glyph_hours = auto
+    # ---- script ----
+    # one of the words, auto, 12h, 24h. Shows the time in the script window as 12h or 24h. auto
+    # follows the clock option in general.
+    script_hours = auto
+    # ---- terminal ----
+    # one of the words, auto, 12h, 24h. Shows the time in the terminal window as 12h or 24h. auto
+    # follows the clock option in general.
+    terminal_hours = auto
+    # ---- sky ----
+    # one of the words, auto, 12h, 24h. Shows the time in the sky window as 12h or 24h. auto follows
+    # the clock option in general.
+    sky_hours = auto
+    # ---- planets ----
+    # one of the words, auto, 12h, 24h. Shows the time in the planets window as 12h or 24h. auto
+    # follows the clock option in general.
+    planets_hours = auto
+    # ---- aurora ----
+    # one of the words, auto, 12h, 24h. Shows the time in the aurora window as 12h or 24h. auto
+    # follows the clock option in general.
+    aurora_hours = auto
+    # ---- iss ----
+    # one of the words, auto, 12h, 24h. Shows the time in the iss window as 12h or 24h. auto follows
+    # the clock option in general.
+    iss_hours = auto
+    # ---- launches ----
+    # one of the words, auto, 12h, 24h. Shows the time in the launches window as 12h or 24h. auto
+    # follows the clock option in general.
+    launches_hours = auto
+    # ---- matchday ----
+    # one of the words, auto, 12h, 24h. Shows the time in the matchday window as 12h or 24h. auto
+    # follows the clock option in general.
+    matchday_hours = auto
+    # ---- radar ----
+    # one of the words, auto, 12h, 24h. Shows the time in the radar window as 12h or 24h. auto follows
+    # the clock option in general.
+    radar_hours = auto
+    # ---- sea ----
+    # one of the words, auto, 12h, 24h. Shows the time in the sea window as 12h or 24h. auto follows
+    # the clock option in general.
+    sea_hours = auto
+    # ---- wind ----
+    # one of the words, auto, 12h, 24h. Shows the time in the wind window as 12h or 24h. auto follows
+    # the clock option in general.
+    wind_hours = auto
+    # ---- air ----
+    # one of the words, auto, 12h, 24h. Shows the time in the air window as 12h or 24h. auto follows
+    # the clock option in general.
+    air_hours = auto
+    # ---- ping ----
+    # one of the words, auto, 12h, 24h. Shows the time in the ping window as 12h or 24h. auto follows
+    # the clock option in general.
+    ping_hours = auto
+    # ---- screentime ----
+    # one of the words, auto, 12h, 24h. Shows the time in the screentime window as 12h or 24h. auto
+    # follows the clock option in general.
+    screentime_hours = auto
+    # list. The windows that get scanlines over their glass, as a list of window kinds. Only the clock
+    # is used now. none turns them off.
+    scanlines = none
+    # ---- pomodoro ----
+    # whole number, 1 to 99. The length of a focus round, in minutes.
+    pomodoro_focus = 25
+    # whole number, 1 to 99. The length of a short break, in minutes.
+    pomodoro_short = 5
+    # whole number, 1 to 99. The length of a long break, in minutes.
+    pomodoro_long = 15
+    # ---- browser ----
+    # one of the words, duckduckgo, wiby, wikipedia. The search engine of the browser window.
+    browser_engine = duckduckgo
+    # on or off. Opens pages in reader mode.
+    browser_reader = true
+    # on or off. Lets pages in the browser window run scripts.
+    browser_js = true
+    # ---- photo ----
+    # one of the words, original, duotone, halftone, ascii, blocks. The filter the photo window puts
+    # on a picture.
+    photo_look = original
+    # ---- matrix ----
+    # one of the words, 0, 1, 2. Which set of glyphs the matrix window rains: 0, 1 or 2.
+    matrix_glyphs = 0
+    # ---- news ----
+    # one of the words, 0, 1, 2. The style of the news window: 0, 1 or 2.
+    news_look = 0
+    # one of the words, 0, 1, 2. How fast the news window moves on to the next story. 0 is slow, 2 is
+    # fast.
+    news_speed = 1
+    # ---- discord ----
+    # on or off. How much of a link preview the discord window shows. true shows it in full. false
+    # shows a short one.
+    discord_embeds = true
+    # ---- fortune ----
+    # on or off. Draws the cow round the fortune.
+    fortune_cow = true
+    # ---- gps ----
+    # on or off. Writes coordinates as degrees, minutes and seconds.
+    gps_dms = false
+    # on or off. Shows the name of the place in the gps window.
+    gps_place_shown = true
+    # one of the words, 0, 1, 2. How the gps window listens. 0 uses gps. 1 is balanced. 2 is low
+    # power.
+    gps_mode = 0
+    # ---- people ----
+    # on or off. What a tap on a person does. true opens a text message. false starts a call.
+    people_texts = false
+    # ---- terminal ----
+    # on or off. What the terminal window runs when it opens. true shows a clean prompt. false runs
+    # fastfetch.
+    terminal_clean = false
+    # ---- holidays ----
+    # on or off. Names the holidays in the local language. false uses English names.
+    holidays_local = false
+    # ---- cyberspace ----
+    # on or off. Shows the night side of the globe in the cyberspace window.
+    cyberspace_globe_night = true
+    # ---- water ----
+    # one of the words, 250, 330, 500. The size of one glass in the water window, in millilitres.
+    water_size = 250
+    # ---- lifedots ----
+    # one of the words, 70, 80, 90, 100. The length of a life in years that the lifedots window
+    # counts.
+    lifedots_years = 80
+    # ---- air ----
+    # on or off. The specks effect of the air window. true shows it, false turns it off.
+    air_specks = true
+    # on or off. The grains effect of the air window. true shows it, false turns it off.
+    air_grains = true
+    # on or off. The draw effect of the air window. true shows it, false turns it off.
+    air_draw = true
+    # ---- apod ----
+    # on or off. The develop effect of the apod window. true shows it, false turns it off.
+    apod_develop = true
+    # ---- ambience ----
+    # on or off. The glow effect of the ambience window. true shows it, false turns it off.
+    ambience_glow = true
+    # on or off. The real effect of the ambience window. true shows it, false turns it off.
+    ambience_real = true
+    # ---- art ----
+    # on or off. The type effect of the art window. true shows it, false turns it off.
+    art_type = true
+    # on or off. The twinkle effect of the art window. true shows it, false turns it off.
+    art_twinkle = true
+    # ---- aurora ----
+    # on or off. The sway effect of the aurora window. true shows it, false turns it off.
+    aurora_sway = true
+    # on or off. The stars effect of the aurora window. true shows it, false turns it off.
+    aurora_stars = true
+    # on or off. The shimmer effect of the aurora window. true shows it, false turns it off.
+    aurora_shimmer = true
+    # ---- binary ----
+    # on or off. The gradient effect of the binary window. true shows it, false turns it off.
+    binary_gradient = true
+    # on or off. The afterglow effect of the binary window. true shows it, false turns it off.
+    binary_afterglow = true
+    # on or off. The halo effect of the binary window. true shows it, false turns it off.
+    binary_halo = true
+    # ---- breathe ----
+    # on or off. The trail effect of the breathe window. true shows it, false turns it off.
+    breathe_trail = true
+    # on or off. The fill effect of the breathe window. true shows it, false turns it off.
+    breathe_fill = true
+    # on or off. The bloom effect of the breathe window. true shows it, false turns it off.
+    breathe_bloom = true
+    # ---- calendars ----
+    # on or off. The glow effect of the calendars window. true shows it, false turns it off.
+    calendars_glow = true
+    # on or off. The sheen effect of the calendars window. true shows it, false turns it off.
+    calendars_sheen = true
+    # ---- convert ----
+    # on or off. The roll effect of the convert window. true shows it, false turns it off.
+    convert_roll = true
+    # on or off. The glow effect of the convert window. true shows it, false turns it off.
+    convert_glow = true
+    # ---- countdown ----
+    # on or off. The ring effect of the countdown window. true shows it, false turns it off.
+    countdown_ring = true
+    # on or off. The gradient effect of the countdown window. true shows it, false turns it off.
+    countdown_gradient = true
+    # on or off. The flip effect of the countdown window. true shows it, false turns it off.
+    countdown_flip = true
+    # on or off. The weeks effect of the countdown window. true shows it, false turns it off.
+    countdown_weeks = true
+    # ---- dash ----
+    # on or off. The ramp effect of the dash window. true shows it, false turns it off.
+    dash_ramp = true
+    # on or off. The glow effect of the dash window. true shows it, false turns it off.
+    dash_glow = true
+    # ---- cycle ----
+    # on or off. The glow effect of the cycle window. true shows it, false turns it off.
+    cycle_glow = true
+    # on or off. The heads effect of the cycle window. true shows it, false turns it off.
+    cycle_heads = true
+    # on or off. The tips effect of the cycle window. true shows it, false turns it off.
+    cycle_tips = true
+    # ---- define ----
+    # on or off. The glow effect of the define window. true shows it, false turns it off.
+    define_glow = true
+    # ---- devices ----
+    # on or off. The map effect of the devices window. true shows it, false turns it off.
+    devices_map = true
+    # on or off. The rows effect of the devices window. true shows it, false turns it off.
+    devices_rows = true
+    # on or off. The graph effect of the devices window. true shows it, false turns it off.
+    devices_graph = true
+    # on or off. The fill effect of the devices window. true shows it, false turns it off.
+    devices_fill = true
+    # ---- dice ----
+    # on or off. The bounce effect of the dice window. true shows it, false turns it off.
+    dice_bounce = true
+    # on or off. The flash effect of the dice window. true shows it, false turns it off.
+    dice_flash = true
+    # on or off. The gradient effect of the dice window. true shows it, false turns it off.
+    dice_gradient = true
+    # on or off. The chart effect of the dice window. true shows it, false turns it off.
+    dice_chart = true
+    # ---- data ----
+    # on or off. The rise effect of the data window. true shows it, false turns it off.
+    data_rise = true
+    # on or off. The grad effect of the data window. true shows it, false turns it off.
+    data_grad = true
+    # on or off. The pace effect of the data window. true shows it, false turns it off.
+    data_pace = true
+    # ---- donut ----
+    # on or off. The glow effect of the donut window. true shows it, false turns it off.
+    donut_glow = true
+    # on or off. The ramp effect of the donut window. true shows it, false turns it off.
+    donut_ramp = true
+    # ---- discord ----
+    # on or off. The glow effect of the discord window. true shows it, false turns it off.
+    discord_glow = true
+    # on or off. The pulse effect of the discord window. true shows it, false turns it off.
+    discord_pulse = true
+    # ---- portfolio ----
+    # on or off. The fill effect of the portfolio window. true shows it, false turns it off.
+    portfolio_fill = true
+    # on or off. The flash effect of the portfolio window. true shows it, false turns it off.
+    portfolio_flash = true
+    # ---- fasting ----
+    # on or off. The sweep effect of the fasting window. true shows it, false turns it off.
+    fasting_sweep = true
+    # on or off. The glow effect of the fasting window. true shows it, false turns it off.
+    fasting_glow = true
+    # ---- fire ----
+    # on or off. The glow effect of the fire window. true shows it, false turns it off.
+    fire_glow = true
+    # on or off. The real effect of the fire window. true shows it, false turns it off.
+    fire_real = true
+    # on or off. The sparks effect of the fire window. true shows it, false turns it off.
+    fire_sparks = true
+    # ---- gauges ----
+    # on or off. The glow effect of the gauges window. true shows it, false turns it off.
+    gauges_glow = true
+    # on or off. The ticks effect of the gauges window. true shows it, false turns it off.
+    gauges_ticks = true
+    # ---- glyph ----
+    # on or off. The glow effect of the glyph window. true shows it, false turns it off.
+    glyph_glow = true
+    # on or off. The fade effect of the glyph window. true shows it, false turns it off.
+    glyph_fade = true
+    # on or off. The sweep effect of the glyph window. true shows it, false turns it off.
+    glyph_sweep = true
+    # ---- fortune ----
+    # on or off. The type effect of the fortune window. true shows it, false turns it off.
+    fortune_type = true
+    # on or off. The bubble effect of the fortune window. true shows it, false turns it off.
+    fortune_bubble = true
+    # on or off. The blink effect of the fortune window. true shows it, false turns it off.
+    fortune_blink = true
+    # ---- gps ----
+    # on or off. The sweep effect of the gps window. true shows it, false turns it off.
+    gps_sweep = true
+    # on or off. The glow effect of the gps window. true shows it, false turns it off.
+    gps_glow = true
+    # on or off. The fade effect of the gps window. true shows it, false turns it off.
+    gps_fade = true
+    # ---- git ----
+    # on or off. The fill effect of the git window. true shows it, false turns it off.
+    git_fill = true
+    # on or off. The pulse effect of the git window. true shows it, false turns it off.
+    git_pulse = true
+    # on or off. The snake effect of the git window. true shows it, false turns it off.
+    git_snake = true
+    # on or off. The spark effect of the git window. true shows it, false turns it off.
+    git_spark = true
+    # ---- habits ----
+    # on or off. The heat effect of the habits window. true shows it, false turns it off.
+    habits_heat = true
+    # on or off. The glow effect of the habits window. true shows it, false turns it off.
+    habits_glow = true
+    # on or off. The sweep effect of the habits window. true shows it, false turns it off.
+    habits_sweep = true
+    # on or off. The party effect of the habits window. true shows it, false turns it off.
+    habits_party = true
+    # ---- holidays ----
+    # on or off. The art effect of the holidays window. true shows it, false turns it off.
+    holidays_art = true
+    # on or off. The confetti effect of the holidays window. true shows it, false turns it off.
+    holidays_confetti = true
+    # ---- hass ----
+    # on or off. The glow effect of the hass window. true shows it, false turns it off.
+    hass_glow = true
+    # on or off. The pulse effect of the hass window. true shows it, false turns it off.
+    hass_pulse = true
+    # ---- ip ----
+    # on or off. The decode effect of the ip window. true shows it, false turns it off.
+    ip_decode = true
+    # ---- iss ----
+    # on or off. The glint effect of the iss window. true shows it, false turns it off.
+    iss_glint = true
+    # on or off. The night effect of the iss window. true shows it, false turns it off.
+    iss_night = true
+    # on or off. The footprint effect of the iss window. true shows it, false turns it off.
+    iss_footprint = true
+    # on or off. The lookup effect of the iss window. true shows it, false turns it off.
+    iss_lookup = true
+    # ---- lifedots ----
+    # on or off. The fill effect of the lifedots window. true shows it, false turns it off.
+    lifedots_fill = true
+    # on or off. The blink effect of the lifedots window. true shows it, false turns it off.
+    lifedots_blink = true
+    # ---- launches ----
+    # on or off. The steam effect of the launches window. true shows it, false turns it off.
+    launches_steam = true
+    # on or off. The liftoff effect of the launches window. true shows it, false turns it off.
+    launches_liftoff = true
+    # on or off. The glow effect of the launches window. true shows it, false turns it off.
+    launches_glow = true
+    # ---- life ----
+    # on or off. The ghosts effect of the life window. true shows it, false turns it off.
+    life_ghosts = true
+    # on or off. The glow effect of the life window. true shows it, false turns it off.
+    life_glow = true
+    # on or off. The ramp effect of the life window. true shows it, false turns it off.
+    life_ramp = true
+    # ---- live ----
+    # on or off. The sheen effect of the live window. true shows it, false turns it off.
+    live_sheen = true
+    # on or off. The glow effect of the live window. true shows it, false turns it off.
+    live_glow = true
+    # ---- matrix ----
+    # on or off. The depth effect of the matrix window. true shows it, false turns it off.
+    matrix_depth = true
+    # on or off. The trail effect of the matrix window. true shows it, false turns it off.
+    matrix_trail = true
+    # on or off. The heads effect of the matrix window. true shows it, false turns it off.
+    matrix_heads = true
+    # ---- lyrics ----
+    # on or off. The sweep effect of the lyrics window. true shows it, false turns it off.
+    lyrics_sweep = true
+    # on or off. The glow effect of the lyrics window. true shows it, false turns it off.
+    lyrics_glow = true
+    # on or off. The ease effect of the lyrics window. true shows it, false turns it off.
+    lyrics_ease = true
+    # ---- matchday ----
+    # on or off. The glow effect of the matchday window. true shows it, false turns it off.
+    matchday_glow = true
+    # on or off. The blink effect of the matchday window. true shows it, false turns it off.
+    matchday_blink = true
+    # ---- network ----
+    # on or off. The fill effect of the network window. true shows it, false turns it off.
+    network_fill = true
+    # on or off. The edge effect of the network window. true shows it, false turns it off.
+    network_edge = true
+    # on or off. The digits effect of the network window. true shows it, false turns it off.
+    network_digits = true
+    # on or off. The scan effect of the network window. true shows it, false turns it off.
+    network_scan = true
+    # ---- ping ----
+    # on or off. The beat effect of the ping window. true shows it, false turns it off.
+    ping_beat = true
+    # on or off. The flash effect of the ping window. true shows it, false turns it off.
+    ping_flash = true
+    # on or off. The sweep effect of the ping window. true shows it, false turns it off.
+    ping_sweep = true
+    # ---- people ----
+    # on or off. The hues effect of the people window. true shows it, false turns it off.
+    people_hues = true
+    # on or off. The glow effect of the people window. true shows it, false turns it off.
+    people_glow = true
+    # ---- planets ----
+    # on or off. The glow effect of the planets window. true shows it, false turns it off.
+    planets_glow = true
+    # on or off. The stars effect of the planets window. true shows it, false turns it off.
+    planets_stars = true
+    # ---- mood ----
+    # on or off. The pop effect of the mood window. true shows it, false turns it off.
+    mood_pop = true
+    # on or off. The glow effect of the mood window. true shows it, false turns it off.
+    mood_glow = true
+    # ---- photo ----
+    # on or off. The develop effect of the photo window. true shows it, false turns it off.
+    photo_develop = true
+    # ---- pet ----
+    # on or off. The idle effect of the pet window. true shows it, false turns it off.
+    pet_idle = true
+    # on or off. The bubbles effect of the pet window. true shows it, false turns it off.
+    pet_bubbles = true
+    # on or off. The gradient effect of the pet window. true shows it, false turns it off.
+    pet_gradient = true
+    # ---- progress ----
+    # on or off. The gradient effect of the progress window. true shows it, false turns it off.
+    progress_gradient = true
+    # on or off. The shimmer effect of the progress window. true shows it, false turns it off.
+    progress_shimmer = true
+    # on or off. The map effect of the progress window. true shows it, false turns it off.
+    progress_map = true
+    # ---- onthisday ----
+    # on or off. The roll effect of the onthisday window. true shows it, false turns it off.
+    onthisday_roll = true
+    # on or off. The slide effect of the onthisday window. true shows it, false turns it off.
+    onthisday_slide = true
+    # on or off. The sepia effect of the onthisday window. true shows it, false turns it off.
+    onthisday_sepia = true
+    # ---- qr ----
+    # on or off. The sweep effect of the qr window. true shows it, false turns it off.
+    qr_sweep = true
+    # on or off. The scan effect of the qr window. true shows it, false turns it off.
+    qr_scan = true
+    # on or off. The finder effect of the qr window. true shows it, false turns it off.
+    qr_finder = true
+    # ---- radar ----
+    # on or off. The sweep effect of the radar window. true shows it, false turns it off.
+    radar_sweep = true
+    # on or off. The loop effect of the radar window. true shows it, false turns it off.
+    radar_loop = true
+    # on or off. The pulse effect of the radar window. true shows it, false turns it off.
+    radar_pulse = true
+    # ---- punch ----
+    # on or off. The pulse effect of the punch window. true shows it, false turns it off.
+    punch_pulse = true
+    # on or off. The slide effect of the punch window. true shows it, false turns it off.
+    punch_slide = true
+    # on or off. The gold effect of the punch window. true shows it, false turns it off.
+    punch_gold = true
+    # ---- pipes ----
+    # on or off. The heads effect of the pipes window. true shows it, false turns it off.
+    pipes_heads = true
+    # on or off. The age effect of the pipes window. true shows it, false turns it off.
+    pipes_age = true
+    # on or off. The dissolve effect of the pipes window. true shows it, false turns it off.
+    pipes_dissolve = true
+    # ---- ring ----
+    # on or off. The sweep effect of the ring window. true shows it, false turns it off.
+    ring_sweep = true
+    # on or off. The shimmer effect of the ring window. true shows it, false turns it off.
+    ring_shimmer = true
+    # on or off. The glow effect of the ring window. true shows it, false turns it off.
+    ring_glow = true
+    # ---- quakes ----
+    # on or off. The ripples effect of the quakes window. true shows it, false turns it off.
+    quakes_ripples = true
+    # on or off. The night effect of the quakes window. true shows it, false turns it off.
+    quakes_night = true
+    # on or off. The seismo effect of the quakes window. true shows it, false turns it off.
+    quakes_seismo = true
+    # on or off. The shake effect of the quakes window. true shows it, false turns it off.
+    quakes_shake = true
+    # ---- speed ----
+    # on or off. The sweep effect of the speed window. true shows it, false turns it off.
+    speed_sweep = true
+    # on or off. The glow effect of the speed window. true shows it, false turns it off.
+    speed_glow = true
+    # ---- screentime ----
+    # on or off. The grow effect of the screentime window. true shows it, false turns it off.
+    screentime_grow = true
+    # on or off. The grad effect of the screentime window. true shows it, false turns it off.
+    screentime_grad = true
+    # on or off. The glow effect of the screentime window. true shows it, false turns it off.
+    screentime_glow = true
+    # ---- rates ----
+    # on or off. The draw effect of the rates window. true shows it, false turns it off.
+    rates_draw = true
+    # on or off. The pulse effect of the rates window. true shows it, false turns it off.
+    rates_pulse = true
+    # on or off. The flash effect of the rates window. true shows it, false turns it off.
+    rates_flash = true
+    # ---- sensors ----
+    # on or off. The gradient effect of the sensors window. true shows it, false turns it off.
+    sensors_gradient = true
+    # on or off. The glow effect of the sensors window. true shows it, false turns it off.
+    sensors_glow = true
+    # on or off. The ease effect of the sensors window. true shows it, false turns it off.
+    sensors_ease = true
+    # ---- since ----
+    # on or off. The roll effect of the since window. true shows it, false turns it off.
+    since_roll = true
+    # on or off. The gold effect of the since window. true shows it, false turns it off.
+    since_gold = true
+    # on or off. The ash effect of the since window. true shows it, false turns it off.
+    since_ash = true
+    # on or off. The sheen effect of the since window. true shows it, false turns it off.
+    since_sheen = true
+    # ---- sea ----
+    # on or off. The foam effect of the sea window. true shows it, false turns it off.
+    sea_foam = true
+    # on or off. The glow effect of the sea window. true shows it, false turns it off.
+    sea_glow = true
+    # on or off. The drift effect of the sea window. true shows it, false turns it off.
+    sea_drift = true
+    # ---- wind ----
+    # on or off. The streaks effect of the wind window. true shows it, false turns it off.
+    wind_streaks = true
+    # on or off. The glow effect of the wind window. true shows it, false turns it off.
+    wind_glow = true
+    # on or off. The gusts effect of the wind window. true shows it, false turns it off.
+    wind_gusts = true
+    # on or off. The ramp effect of the wind window. true shows it, false turns it off.
+    wind_ramp = true
+    # on or off. The count effect of the wind window. true shows it, false turns it off.
+    wind_count = true
+    # on or off. The peak effect of the wind window. true shows it, false turns it off.
+    wind_peak = true
+    # on or off. The flap effect of the wind window. true shows it, false turns it off.
+    wind_flap = true
+    # ---- emergency ----
+    # on or off. The ecg effect of the emergency window. true shows it, false turns it off.
+    emergency_ecg = true
+    # on or off. The breathe effect of the emergency window. true shows it, false turns it off.
+    emergency_breathe = true
+    # on or off. The beat effect of the emergency window. true shows it, false turns it off.
+    emergency_beat = true
+    # on or off. The scan effect of the emergency window. true shows it, false turns it off.
+    emergency_scan = true
+    # on or off. The glow effect of the emergency window. true shows it, false turns it off.
+    emergency_glow = true
+    # on or off. The red effect of the emergency window. true shows it, false turns it off.
+    emergency_red = true
+    # on or off. The still effect of the emergency window. true shows it, false turns it off.
+    emergency_still = true
+    # ---- tally ----
+    # on or off. The roll effect of the tally window. true shows it, false turns it off.
+    tally_roll = true
+    # on or off. The spark effect of the tally window. true shows it, false turns it off.
+    tally_spark = true
+    # on or off. The gold effect of the tally window. true shows it, false turns it off.
+    tally_gold = true
+    # ---- snake ----
+    # on or off. The trail effect of the snake window. true shows it, false turns it off.
+    snake_trail = true
+    # on or off. The burst effect of the snake window. true shows it, false turns it off.
+    snake_burst = true
+    # on or off. The shatter effect of the snake window. true shows it, false turns it off.
+    snake_shatter = true
+    # ---- terminal ----
+    # on or off. The glow effect of the terminal window. true shows it, false turns it off.
+    terminal_glow = true
+    # on or off. The blink effect of the terminal window. true shows it, false turns it off.
+    terminal_blink = true
+    # ---- ticker ----
+    # on or off. The draw effect of the ticker window. true shows it, false turns it off.
+    ticker_draw = true
+    # on or off. The pulse effect of the ticker window. true shows it, false turns it off.
+    ticker_pulse = true
+    # on or off. The flash effect of the ticker window. true shows it, false turns it off.
+    ticker_flash = true
+    # on or off. The tape effect of the ticker window. true shows it, false turns it off.
+    ticker_tape = true
+    # ---- stopwatch ----
+    # on or off. The sweep effect of the stopwatch window. true shows it, false turns it off.
+    stopwatch_sweep = true
+    # on or off. The chart effect of the stopwatch window. true shows it, false turns it off.
+    stopwatch_chart = true
+    # on or off. The gradient effect of the stopwatch window. true shows it, false turns it off.
+    stopwatch_gradient = true
+    # on or off. The glow effect of the stopwatch window. true shows it, false turns it off.
+    stopwatch_glow = true
+    # ---- trace ----
+    # on or off. The packet effect of the trace window. true shows it, false turns it off.
+    trace_packet = true
+    # ---- uptime ----
+    # on or off. The pulse effect of the uptime window. true shows it, false turns it off.
+    uptime_pulse = true
+    # on or off. The glow effect of the uptime window. true shows it, false turns it off.
+    uptime_glow = true
+    # ---- tldr ----
+    # on or off. The type effect of the tldr window. true shows it, false turns it off.
+    tldr_type = true
+    # on or off. The colour effect of the tldr window. true shows it, false turns it off.
+    tldr_colour = true
+    # on or off. The flash effect of the tldr window. true shows it, false turns it off.
+    tldr_flash = true
+    # ---- whoami ----
+    # on or off. The scan effect of the whoami window. true shows it, false turns it off.
+    whoami_scan = true
+    # on or off. The light effect of the whoami window. true shows it, false turns it off.
+    whoami_light = true
+    # ---- water ----
+    # on or off. The slosh effect of the water window. true shows it, false turns it off.
+    water_slosh = true
+    # on or off. The bubbles effect of the water window. true shows it, false turns it off.
+    water_bubbles = true
+    # on or off. The glow effect of the water window. true shows it, false turns it off.
+    water_glow = true
+    # ---- wordclock ----
+    # on or off. The ignite effect of the wordclock window. true shows it, false turns it off.
+    wordclock_ignite = true
+    # on or off. The bloom effect of the wordclock window. true shows it, false turns it off.
+    wordclock_bloom = true
+    # on or off. The shimmer effect of the wordclock window. true shows it, false turns it off.
+    wordclock_shimmer = true
+    # ---- wifi ----
+    # on or off. The hues effect of the wifi window. true shows it, false turns it off.
+    wifi_hues = true
+    # on or off. The glow effect of the wifi window. true shows it, false turns it off.
+    wifi_glow = true
+    # on or off. The sweep effect of the wifi window. true shows it, false turns it off.
+    wifi_sweep = true
+    # ---- word ----
+    # on or off. The glow effect of the word window. true shows it, false turns it off.
+    word_glow = true
+}
+
+# ===== pages { } =====
+# The pages and what is on them: their order, panels, names and what each panel shows.
+pages {
+    # text. The pages in the order they show, as page ids joined with commas. none keeps the usual
+    # order.
+    order = none
+    # text. The panels on page 1 (the main page). Starts with the grid, g=COLUMNSxROWS, then one panel
+    # as kind,column,row,width,height, each ended by a semicolon. Android widgets and app shelves are
+    # not saved here. none keeps the page as it is.
+    plan_1 = none
+    # text. The panels on page 1 (the main page) when a foldable phone is folded. Same form as plan_1.
+    # Phones that do not fold never write it. none keeps the page as it is.
+    fold_plan_1 = none
+    # text. What each panel on page 1 (the main page) shows. One entry per panel as kind=part+part,
+    # joined with semicolons. none shows every part.
+    hide_1 = none
+    # text. The preset name of page 1 (the main page), up to 24 characters. none leaves it unnamed.
+    title_1 = none
+    # text. The name you gave page 1 (the main page), up to 16 characters. none leaves the usual name.
+    label_1 = none
+    # text. The panels on page 2. Starts with the grid, g=COLUMNSxROWS, then one panel as
+    # kind,column,row,width,height, each ended by a semicolon. Android widgets and app shelves are not
+    # saved here. none keeps the page as it is.
+    plan_2 = none
+    # text. The panels on page 2 when a foldable phone is folded. Same form as plan_2. Phones that do
+    # not fold never write it. none keeps the page as it is.
+    fold_plan_2 = none
+    # text. What each panel on page 2 shows. One entry per panel as kind=part+part, joined with
+    # semicolons. none shows every part.
+    hide_2 = none
+    # text. The preset name of page 2, up to 24 characters. none leaves it unnamed.
+    title_2 = none
+    # text. The name you gave page 2, up to 16 characters. none leaves the usual name.
+    label_2 = none
+    # text. The panels on page 3. Starts with the grid, g=COLUMNSxROWS, then one panel as
+    # kind,column,row,width,height, each ended by a semicolon. Android widgets and app shelves are not
+    # saved here. none keeps the page as it is.
+    plan_3 = none
+    # text. The panels on page 3 when a foldable phone is folded. Same form as plan_3. Phones that do
+    # not fold never write it. none keeps the page as it is.
+    fold_plan_3 = none
+    # text. What each panel on page 3 shows. One entry per panel as kind=part+part, joined with
+    # semicolons. none shows every part.
+    hide_3 = none
+    # text. The preset name of page 3, up to 24 characters. none leaves it unnamed.
+    title_3 = none
+    # text. The name you gave page 3, up to 16 characters. none leaves the usual name.
+    label_3 = none
+    # text. The panels on page 4. Starts with the grid, g=COLUMNSxROWS, then one panel as
+    # kind,column,row,width,height, each ended by a semicolon. Android widgets and app shelves are not
+    # saved here. none keeps the page as it is.
+    plan_4 = none
+    # text. The panels on page 4 when a foldable phone is folded. Same form as plan_4. Phones that do
+    # not fold never write it. none keeps the page as it is.
+    fold_plan_4 = none
+    # text. What each panel on page 4 shows. One entry per panel as kind=part+part, joined with
+    # semicolons. none shows every part.
+    hide_4 = none
+    # text. The preset name of page 4, up to 24 characters. none leaves it unnamed.
+    title_4 = none
+    # text. The name you gave page 4, up to 16 characters. none leaves the usual name.
+    label_4 = none
+    # text. The panels on page 5. Starts with the grid, g=COLUMNSxROWS, then one panel as
+    # kind,column,row,width,height, each ended by a semicolon. Android widgets and app shelves are not
+    # saved here. none keeps the page as it is.
+    plan_5 = none
+    # text. The panels on page 5 when a foldable phone is folded. Same form as plan_5. Phones that do
+    # not fold never write it. none keeps the page as it is.
+    fold_plan_5 = none
+    # text. What each panel on page 5 shows. One entry per panel as kind=part+part, joined with
+    # semicolons. none shows every part.
+    hide_5 = none
+    # text. The preset name of page 5, up to 24 characters. none leaves it unnamed.
+    title_5 = none
+    # text. The name you gave page 5, up to 16 characters. none leaves the usual name.
+    label_5 = none
+    # text. The panels on page 6. Starts with the grid, g=COLUMNSxROWS, then one panel as
+    # kind,column,row,width,height, each ended by a semicolon. Android widgets and app shelves are not
+    # saved here. none keeps the page as it is.
+    plan_6 = none
+    # text. The panels on page 6 when a foldable phone is folded. Same form as plan_6. Phones that do
+    # not fold never write it. none keeps the page as it is.
+    fold_plan_6 = none
+    # text. What each panel on page 6 shows. One entry per panel as kind=part+part, joined with
+    # semicolons. none shows every part.
+    hide_6 = none
+    # text. The preset name of page 6, up to 24 characters. none leaves it unnamed.
+    title_6 = none
+    # text. The name you gave page 6, up to 16 characters. none leaves the usual name.
+    label_6 = none
+    # text. The panels on page 7. Starts with the grid, g=COLUMNSxROWS, then one panel as
+    # kind,column,row,width,height, each ended by a semicolon. Android widgets and app shelves are not
+    # saved here. none keeps the page as it is.
+    plan_7 = none
+    # text. The panels on page 7 when a foldable phone is folded. Same form as plan_7. Phones that do
+    # not fold never write it. none keeps the page as it is.
+    fold_plan_7 = none
+    # text. What each panel on page 7 shows. One entry per panel as kind=part+part, joined with
+    # semicolons. none shows every part.
+    hide_7 = none
+    # text. The preset name of page 7, up to 24 characters. none leaves it unnamed.
+    title_7 = none
+    # text. The name you gave page 7, up to 16 characters. none leaves the usual name.
+    label_7 = none
+    # text. The panels on page 8. Starts with the grid, g=COLUMNSxROWS, then one panel as
+    # kind,column,row,width,height, each ended by a semicolon. Android widgets and app shelves are not
+    # saved here. none keeps the page as it is.
+    plan_8 = none
+    # text. The panels on page 8 when a foldable phone is folded. Same form as plan_8. Phones that do
+    # not fold never write it. none keeps the page as it is.
+    fold_plan_8 = none
+    # text. What each panel on page 8 shows. One entry per panel as kind=part+part, joined with
+    # semicolons. none shows every part.
+    hide_8 = none
+    # text. The preset name of page 8, up to 24 characters. none leaves it unnamed.
+    title_8 = none
+    # text. The name you gave page 8, up to 16 characters. none leaves the usual name.
+    label_8 = none
+    # text. The panels on page 9. Starts with the grid, g=COLUMNSxROWS, then one panel as
+    # kind,column,row,width,height, each ended by a semicolon. Android widgets and app shelves are not
+    # saved here. none keeps the page as it is.
+    plan_9 = none
+    # text. The panels on page 9 when a foldable phone is folded. Same form as plan_9. Phones that do
+    # not fold never write it. none keeps the page as it is.
+    fold_plan_9 = none
+    # text. What each panel on page 9 shows. One entry per panel as kind=part+part, joined with
+    # semicolons. none shows every part.
+    hide_9 = none
+    # text. The preset name of page 9, up to 24 characters. none leaves it unnamed.
+    title_9 = none
+    # text. The name you gave page 9, up to 16 characters. none leaves the usual name.
+    label_9 = none
+    # text. The panels on page 10. Starts with the grid, g=COLUMNSxROWS, then one panel as
+    # kind,column,row,width,height, each ended by a semicolon. Android widgets and app shelves are not
+    # saved here. none keeps the page as it is.
+    plan_10 = none
+    # text. The panels on page 10 when a foldable phone is folded. Same form as plan_10. Phones that
+    # do not fold never write it. none keeps the page as it is.
+    fold_plan_10 = none
+    # text. What each panel on page 10 shows. One entry per panel as kind=part+part, joined with
+    # semicolons. none shows every part.
+    hide_10 = none
+    # text. The preset name of page 10, up to 24 characters. none leaves it unnamed.
+    title_10 = none
+    # text. The name you gave page 10, up to 16 characters. none leaves the usual name.
+    label_10 = none
+}

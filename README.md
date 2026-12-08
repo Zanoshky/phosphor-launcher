@@ -49,3 +49,16 @@ The guide source is plain HTML in [docs](docs).
 ## License
 
 Marko shares the guide text and images in this repo under [CC BY 4.0](LICENSE). The Phosphor app itself is proprietary and is not covered by this license.
+
+## Config pages
+
+`docs/config.html` is the online editor and reference for `phosphor.conf`. `docs/phosphor.conf.txt`, `docs/phosphor-conf.json` and `docs/llms.txt` come from the same data. A script writes all four from the spec the app makes from its own source. Do not edit them by hand.
+
+After each release, make the spec in the app repo, then make the pages here:
+
+```
+cd ~/coding/phosphor && ./gradlew :app:testDebugUnitTest --tests '*ConfSpecExportTest*'
+cd ~/coding/phosphor-launcher && node scripts/conf-pages.mjs ~/coding/phosphor/app/build/conf-spec/phosphor-conf.json
+```
+
+Then commit and push. The script needs only Node.

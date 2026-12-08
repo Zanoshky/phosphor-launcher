@@ -1,0 +1,35 @@
+# Phosphor conf
+
+> phosphor.conf is the settings file of Phosphor 3.42, an Android launcher. It has 541 options in 3 sections. This index lists the full reference in forms that scripts and AI can read.
+
+## Config
+
+- [Config editor and reference](https://zanoshky.github.io/phosphor-launcher/config.html): pick values, see the file change, copy or download it
+- [phosphor.conf.txt](https://zanoshky.github.io/phosphor-launcher/phosphor.conf.txt): every option with its default, range and meaning, as plain text
+- [phosphor-conf.json](https://zanoshky.github.io/phosphor-launcher/phosphor-conf.json): the same data as JSON (sections, options, free form lines)
+
+## Guide
+
+- [Home](https://zanoshky.github.io/phosphor-launcher/)
+- [User guide](https://zanoshky.github.io/phosphor-launcher/guide.html)
+- [Cookbook of short recipes](https://zanoshky.github.io/phosphor-launcher/cookbook.html)
+- [Runbook: what to do when something breaks](https://zanoshky.github.io/phosphor-launcher/runbook.html)
+- [FAQ](https://zanoshky.github.io/phosphor-launcher/faq.html)
+
+## How to write a conf
+
+- Hyprland style: section { key = value }, # comments, one setting per line.
+- A line is `key = value`. A section starts with `name {` and ends with `}`.
+- A line that starts with `#` is a comment.
+- An option that is not in the file keeps its default. A bad value or an unknown key is skipped and listed as a note.
+- A number must be inside its range. A word option takes only the listed words.
+
+Example:
+
+```
+general {
+    theme = phosphor
+}
+```
+
+Paste the text into the app and save. The app reloads at once.
