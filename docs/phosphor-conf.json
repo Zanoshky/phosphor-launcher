@@ -1,7 +1,7 @@
 {
   "app": "phosphor",
   "file": "phosphor.conf",
-  "version": "3.42",
+  "version": "3.43",
   "format": "Hyprland style: section { key = value }, # comments, one setting per line",
   "sections": [
     { "name": "general", "about": "The look and feel of the whole home: colours, background, the home itself, the app list, music and the lock screen and screen saver." },

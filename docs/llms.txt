@@ -1,6 +1,6 @@
 # Phosphor conf
 
-> phosphor.conf is the settings file of Phosphor 3.42, an Android launcher. It has 541 options in 3 sections. This index lists the full reference in forms that scripts and AI can read.
+> phosphor.conf is the settings file of Phosphor 3.43, an Android launcher. It has 541 options in 3 sections. This index lists the full reference in forms that scripts and AI can read.
 
 ## Config
 

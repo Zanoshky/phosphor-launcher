@@ -1,4 +1,4 @@
-# phosphor.conf reference for Phosphor 3.42
+# phosphor.conf reference for Phosphor 3.43
 # Hyprland style: section { key = value }, # comments, one setting per line.
 # Every option is shown as key = default, with its kind, range and meaning above it.
 # An option that is not in your file keeps its default. An option marked unset has no default value.
