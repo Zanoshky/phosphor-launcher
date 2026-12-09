@@ -1,7 +1,7 @@
 {
   "app": "phosphor",
   "file": "phosphor.conf",
-  "version": "3.43",
+  "version": "3.44",
   "format": "Hyprland style: section { key = value }, # comments, one setting per line",
   "sections": [
     { "name": "general", "about": "The look and feel of the whole home: colours, background, the home itself, the app list, music and the lock screen and screen saver." },
@@ -151,7 +151,7 @@
     { "section": "windows", "key": "donut_speed", "group": "donut", "kind": "word", "default": "normal", "values": ["slow", "normal", "fast"], "about": "How fast the donut turns." },
     { "section": "windows", "key": "fasting_style", "group": "fasting", "kind": "word", "default": "ring", "values": ["ring", "arc", "bar", "timeline"], "about": "The look of the fasting window. Pick one of the values." },
     { "section": "windows", "key": "fire_style", "group": "fire", "kind": "word", "default": "ascii", "values": ["ascii", "blocks", "braille"], "about": "The look of the fire window. Pick one of the values." },
-    { "section": "windows", "key": "glyph_style", "group": "glyph", "kind": "word", "default": "round", "values": ["round", "square", "bare"], "about": "The look of the glyph window. Pick one of the values." },
+    { "section": "windows", "key": "glyph_style", "group": "glyph", "kind": "word", "default": "square", "values": ["round", "square", "bare"], "about": "The look of the glyph window. Pick one of the values." },
     { "section": "windows", "key": "glyph_turn", "group": "glyph", "kind": "word", "default": "off", "values": ["off", "10", "30"], "about": "How often the glyph turns by itself, in seconds. off keeps it still." },
     { "section": "windows", "key": "glyph_minutes", "group": "glyph", "kind": "word", "default": "5", "values": ["1", "3", "5", "10", "15", "25"], "about": "The length of the timer of the glyph window, in minutes." },
     { "section": "windows", "key": "git_site", "group": "git", "kind": "word", "default": "both", "values": ["both", "github", "gitlab"], "about": "Which code sites the git window reads." },

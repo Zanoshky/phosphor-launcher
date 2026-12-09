@@ -1,4 +1,4 @@
-# phosphor.conf reference for Phosphor 3.43
+# phosphor.conf reference for Phosphor 3.44
 # Hyprland style: section { key = value }, # comments, one setting per line.
 # Every option is shown as key = default, with its kind, range and meaning above it.
 # An option that is not in your file keeps its default. An option marked unset has no default value.
@@ -395,7 +395,7 @@ windows {
     fire_style = ascii
     # ---- glyph ----
     # one of the words, round, square, bare. The look of the glyph window. Pick one of the values.
-    glyph_style = round
+    glyph_style = square
     # one of the words, off, 10, 30. How often the glyph turns by itself, in seconds. off keeps it
     # still.
     glyph_turn = off
