@@ -22,87 +22,87 @@
 <main id="main">
 
 <h1>Runbook<span class="cursor" aria-hidden="true"></span></h1>
-<p class="lede">When something is not right: what you see, why it happens, and the taps that fix it. Faster than any of these: open settings and type in <code>search settings</code>. Still stuck? <a href="report.html">Report a bug</a>.</p>
+<p class="lede">Use this page when something is not right. It shows what you see, why it happens and the taps that fix it. For a faster way, open settings and type in <code>search settings</code>. If you cannot fix the problem, <a href="report.html">report a bug</a>.</p>
 <section class="box lit" id="home" aria-labelledby="home-h"><h2 class="tag" id="home-h">home opens the old launcher</h2>
-<p>Android has one home app, and an update or a reset can give it back to the old one.</p>
-<ol class="steps"><li>Hold empty space or tap ◆. If <code>set as home</code> is in the main menu, tap it and pick Phosphor.</li><li>Or in Android: settings, apps, default apps, home app, Phosphor.</li></ol>
+<p>Android has one home app. An update or a reset can change it back to the old launcher.</p>
+<ol class="steps"><li>Hold empty space or tap ◆. If <code>set as home</code> is in the main menu, tap it. Then pick Phosphor.</li><li>Or open Android settings, apps, default apps, home app, Phosphor.</li></ol>
 </section>
 <section class="box " id="lock" aria-labelledby="lock-h"><h2 class="tag" id="lock-h">double tap will not lock</h2>
-<p>The lock gesture runs through the phosphor lock service. Android, or a battery saver, sometimes turns accessibility services off after an update.</p>
-<ol class="steps"><li>Open settings, <code>home</code>, <code>lock gesture ›</code>.</li><li>Tap <code>phosphor lock service</code> and turn it on again in Android's accessibility page.</li><li>Back on home, double tap empty space.</li></ol><p>Fingerprint and face unlock keep working. Some phones also need you to turn off battery optimisation for Phosphor.</p>
+<p>The lock gesture uses the phosphor lock service. Sometimes Android or a battery saver turns off accessibility services after an update.</p>
+<ol class="steps"><li>Open settings, <code>home</code>, <code>lock gesture ›</code>.</li><li>Tap <code>phosphor lock service</code>. Turn it on again in Android's accessibility page.</li><li>Go back to home. Double tap empty space.</li></ol><p>Fingerprint and face unlock continue to work. On some phones, you must also turn off battery optimisation for Phosphor.</p>
 </section>
 <section class="box " id="notif" aria-labelledby="notif-h"><h2 class="tag" id="notif-h">notifications are empty</h2>
-<p>The log, the badges and the media panel need notification access. Without it they stay empty.</p>
-<ol class="steps"><li>Open settings, <code>privacy</code>, <code>privacy and permissions</code>.</li><li>Tap <code>notification access</code> and turn Phosphor on in Android's page.</li></ol><p>Nothing read this way leaves the phone. If you hid an app's notifications, settings, <code>home</code>, <code>notifications</code> lists it: tap it to show it again.</p>
-<p>On a Xiaomi phone (MIUI or HyperOS) the notifications can go quiet after an app update or a force stop. The reason is that Android refuses the link in the background. Since 3.29 Phosphor reconnects it a few seconds after home shows: open home and wait. If they stay empty, turn <code>notification access</code> off and on again in Android's page. Then make sure that autostart is on for Phosphor in the phone's own settings.</p>
+<p>The log, the badges and the media panel need notification access. Without it, they stay empty.</p>
+<ol class="steps"><li>Open settings, <code>privacy</code>, <code>privacy and permissions</code>.</li><li>Tap <code>notification access</code>. Turn Phosphor on in Android's page.</li></ol><p>Nothing that Phosphor reads this way leaves the phone. If you hid the notifications of an app, settings, <code>home</code>, <code>notifications</code> lists the app. Tap it to show the notifications again.</p>
+<p>On a Xiaomi phone (MIUI or HyperOS), the notifications can stop after an app update or a force stop. The reason is that Android refuses the link in the background. Since 3.29, Phosphor connects again a few seconds after home shows. Open home and wait. If the notifications stay empty, turn <code>notification access</code> off and on again in Android's page. Then make sure that autostart is on for Phosphor in the phone's own settings.</p>
 </section>
 <section class="box " id="weather" aria-labelledby="weather-h"><h2 class="tag" id="weather-h">weather is empty or wrong</h2>
-<p>Weather follows the phone's location, rounded to approximately 1 km. With location off, or far from a town, it has nothing to go on.</p>
-<ol class="steps"><li>Open settings, <code>clock and weather</code>, <code>weather places</code>.</li><li>Type a city instead of <code>auto</code>, or add several.</li></ol><p>A typed place needs no location permission at all.</p>
-<p>If tapping the weather says <code>fetching</code> and then <code>offline</code> while air quality still works, update Phosphor from Google Play. Version 2.72 asked the weather service in a way it now refuses; 2.81 and later fix it.</p>
-<p>If the forecast looks off for where you live, try another model: settings, <code>clock and weather</code>, <code>forecast model</code>. <code>auto</code> is the default and picks per place.</p>
+<p>Weather uses the location of the phone, rounded to approximately 1 km. If location is off, or you are far from a town, the weather has no data to use.</p>
+<ol class="steps"><li>Open settings, <code>clock and weather</code>, <code>weather places</code>.</li><li>Type a city instead of <code>auto</code>. You can add more than one city.</li></ol><p>A place that you type needs no location permission.</p>
+<p>Tap the weather. It can show <code>fetching</code> and then <code>offline</code> while air quality still works. If this occurs, update Phosphor from Google Play. Version 2.72 sent requests to the weather service in a way that the service now refuses. Version 2.81 and later fix this.</p>
+<p>If the forecast is wrong for your place, try another model. Open settings, <code>clock and weather</code>, <code>forecast model</code>. <code>auto</code> is the default. It picks a model for each place.</p>
 </section>
 <section class="box " id="privatespace" aria-labelledby="privatespace-h"><h2 class="tag" id="privatespace-h">private space apps are missing</h2>
-<p>Private space needs Android 15 or up. Phosphor lists its apps only while you unlock the space. Each app has the mark <code>private</code>. If you lock the space, Phosphor does not read it. Unlock the space, then return home.</p>
+<p>Private space needs Android 15 or newer. Phosphor lists the apps of the space only while the space is unlocked. Each app has the mark <code>private</code>. If you lock the space, Phosphor does not read it. Unlock the space, then go back to home.</p>
 </section>
 <section class="box " id="textgone" aria-labelledby="textgone-h"><h2 class="tag" id="textgone-h">titles, counts or hints are gone</h2>
-<p>Settings, <code>home</code>, <code>text lines</code> is on <code>quiet</code> or <code>bare</code>. Set it to <code>full</code>. A long press that feels too slow or too fast is <code>hold time</code>, in the same place.</p>
+<p>Settings, <code>home</code>, <code>text lines</code> is set to <code>quiet</code> or <code>bare</code>. Set it to <code>full</code>. If a long press is too slow or too fast, change <code>hold time</code>. It is in the same place.</p>
 </section>
 <section class="box " id="saver" aria-labelledby="saver-h"><h2 class="tag" id="saver-h">the screen saver never starts</h2>
-<p>Android starts a screen saver only when the screen times out while charging, and only if its own "when to start" says so. You must also pick Phosphor.</p>
-<ol class="steps"><li>Open settings, <code>phone</code>, <code>screen saver</code>.</li><li>If you see <code>when to start</code> saying not while charging, tap it and pick while charging in Android's page.</li><li>Put the phone on the charger and let the screen time out.</li></ol>
+<p>Android starts a screen saver only when the screen times out while the phone charges. The Android setting "when to start" must also allow it. You must also pick Phosphor.</p>
+<ol class="steps"><li>Open settings, <code>phone</code>, <code>screen saver</code>.</li><li>If <code>when to start</code> shows not while charging, tap it. Pick while charging in Android's page.</li><li>Put the phone on the charger. Let the screen time out.</li></ol>
 </section>
 <section class="box " id="pro" aria-labelledby="pro-h"><h2 class="tag" id="pro-h">pro is missing</h2>
-<p>Pro belongs to the Google account that bought it, not to the phone.</p>
-<ol class="steps"><li>Make sure the Play Store uses the same Google account.</li><li>Open settings, <code>phosphor pro</code>, <code>restore purchase</code>.</li></ol><p>A panel with a padlock card is a pro panel. Tap it to see what pro adds.</p>
+<p>Pro belongs to the Google account that bought it. It does not belong to the phone.</p>
+<ol class="steps"><li>Make sure that the Play Store uses the same Google account.</li><li>Open settings, <code>phosphor pro</code>, <code>restore purchase</code>.</li></ol><p>A panel with a padlock card is a pro panel. Tap it to see what pro adds.</p>
 </section>
 <section class="box " id="sub" aria-labelledby="sub-h"><h2 class="tag" id="sub-h">the subscription fails</h2>
-<p>The subscription runs through the Google Play app. A copy not installed from Google Play, an old Play Store, or no account on the phone can not reach it.</p>
-<ol class="steps"><li>Open the Play Store once and make sure that you signed in.</li><li>Update Phosphor and the Play Store from Google Play.</li><li>Try the row again at the end of settings.</li></ol><p>It is optional, and nothing free or in pro moves behind it. To cancel: tap the same row, or Play Store, your profile, payments and subscriptions.</p>
+<p>The subscription uses the Google Play app. These cannot reach it: a copy that you did not install from Google Play, an old Play Store, or a phone with no account.</p>
+<ol class="steps"><li>Open the Play Store once. Make sure that you signed in.</li><li>Update Phosphor and the Play Store from Google Play.</li><li>Try the row again at the end of settings.</li></ol><p>The subscription is optional. Nothing free or in pro moves behind it. To cancel, tap the same row. Or open Play Store, your profile, payments and subscriptions.</p>
 </section>
 <section class="box " id="termux" aria-labelledby="termux-h"><h2 class="tag" id="termux-h">termux will not run</h2>
-<p>Settings, <code>for ricers</code>, <code>termux</code>, then <code>4 test</code> says what is wrong.</p>
-<ol class="steps"><li>Not installed, or the Google Play Termux: get Termux from F-Droid or GitHub. Back up your files first. If you uninstall Termux, it deletes them.</li><li>Commands from other apps turned off: do step 2, then test again.</li><li>Termux has not finished setting itself up: open it once and wait for the prompt.</li><li>Phosphor not allowed yet: do step 3.</li><li>No answer from Termux: open Termux once, and set its battery use to unrestricted.</li></ol><p>Termux scripts are for insiders only; pro does not open them. More fixes at <a href="https://termux.zanoski.com/">termux.zanoski.com</a>.</p>
+<p>Open settings, <code>for ricers</code>, <code>termux</code>. Then tap <code>4 test</code>. It shows what is wrong.</p>
+<ol class="steps"><li>Termux is not installed, or it is the Google Play Termux: get Termux from F-Droid or GitHub. Back up your files first. If you uninstall Termux, it deletes them.</li><li>Commands from other apps are off: do step 2, then test again.</li><li>Termux did not finish its setup: open it once and wait for the prompt.</li><li>Phosphor is not allowed yet: do step 3.</li><li>Termux does not answer: open Termux once. Set its battery use to unrestricted.</li></ol><p>Termux scripts are for insiders only. Pro does not open them. For more fixes, go to <a href="https://termux.zanoski.com/">termux.zanoski.com</a>.</p>
 </section>
 <section class="box " id="school" aria-labelledby="school-h"><h2 class="tag" id="school-h">school breaks do not show</h2>
-<p>The holidays panel gets school dates from OpenHolidays, once a month, so it needs the internet now and then.</p>
-<ol class="steps"><li>Hold the holidays panel. <code>school holidays</code> should say <code>with holidays</code> or <code>only school</code>, not <code>off</code>.</li><li>Check <code>country</code>. OpenHolidays has approximately 36 countries. For any other, add your breaks with <code>add a break of your own</code>.</li><li>The panel says <code>pick your school zone in the menu</code>: tap <code>school zone</code> and pick yours.</li><li><code>school zone</code> says <code>loading</code> or <code>offline</code>: get online and tap <code>refresh</code>.</li><li>If Phosphor refused a break of your own: start with the dates, day then month, like <code>23 12 6 1 ski week</code>. A break is at most 120 days.</li></ol><p>A break marked <code>parts</code> holds only in some places of your zone. See <a href="guide.html#school">school holidays</a>.</p>
+<p>The holidays panel gets school dates from OpenHolidays once a month. It needs the internet from time to time.</p>
+<ol class="steps"><li>Hold the holidays panel. <code>school holidays</code> must show <code>with holidays</code> or <code>only school</code>. It must not show <code>off</code>.</li><li>Check <code>country</code>. OpenHolidays has approximately 36 countries. For any other country, use <code>add a break of your own</code>.</li><li>If the panel shows <code>pick your school zone in the menu</code>, tap <code>school zone</code>. Pick your zone.</li><li>If <code>school zone</code> shows <code>loading</code> or <code>offline</code>, go online. Then tap <code>refresh</code>.</li><li>If Phosphor refused a break of your own, start with the dates, day then month, for example <code>23 12 6 1 ski week</code>. A break is at most 120 days.</li></ol><p>A break marked <code>parts</code> applies only in some places of your zone. See <a href="guide.html#school">school holidays</a>.</p>
 </section>
 <section class="box " id="lockpanel" aria-labelledby="lockpanel-h"><h2 class="tag" id="lockpanel-h">a lock panel is gone or looks old</h2>
-<p>Each lock starts with fresh panels. They move and fetch only while the phone is locked and the screen is on.</p>
-<ol class="steps"><li>Looks old: lock the phone and turn the screen on again. Behind an unlocked home the lock holds still.</li><li>The lock holds 2 panels, or 3 on a tablet or in landscape. If you add one more panel, the first one goes off. If you turn a phone back upright, it shows only the first two.</li><li>Uptime and aurora need pro. Health and devices need pro and their access allowed in their panel first.</li><li>Phosphor takes off a panel that had a problem until the lock shows again. Lock the phone once more.</li><li>Check settings, <code>phone</code>, <code>lock screen</code>, <code>widgets on the lock</code>. A panel on the lock shows its number.</li></ol><p>The lock shows plain black? Phosphor started in safe mode: open home and tap <code>try again</code>. See <a href="guide.html#lockpanels">your panels on the lock</a>.</p>
+<p>Each lock starts with new panels. They move and fetch data only while the phone is locked and the screen is on.</p>
+<ol class="steps"><li>If a panel looks old, lock the phone and turn the screen on again. Behind an unlocked home, the lock does not move.</li><li>The lock holds 2 panels, or 3 on a tablet or in landscape. If you add one more panel, the first panel goes off. If you turn a phone upright again, it shows only the first two.</li><li>Uptime and aurora need pro. Health and devices need pro. You must also allow their access in their panel first.</li><li>If a panel had a problem, Phosphor takes it off until the lock shows again. Lock the phone once more.</li><li>Check settings, <code>phone</code>, <code>lock screen</code>, <code>widgets on the lock</code>. A panel on the lock shows its number.</li></ol><p>If the lock shows plain black, Phosphor started in safe mode. Open home and tap <code>try again</code>. See <a href="guide.html#lockpanels">your panels on the lock</a>.</p>
 </section>
 <section class="box " id="health" aria-labelledby="health-h"><h2 class="tag" id="health-h">the health panel is empty</h2>
-<p>Steps, heart and sleep come from Health Connect, and only the types you allow.</p>
-<ol class="steps"><li>Tap the health panel and allow what it asks for.</li><li>Or open Health Connect, app permissions, Phosphor, and turn on steps, heart rate and sleep.</li></ol><p>Without Health Connect it still counts steps with the phone's own counter.</p>
+<p>Steps, heart and sleep come from Health Connect. Phosphor reads only the types that you allow.</p>
+<ol class="steps"><li>Tap the health panel. Allow what it asks for.</li><li>Or open Health Connect, app permissions, Phosphor. Turn on steps, heart rate and sleep.</li></ol><p>Without Health Connect, the panel still counts steps with the step counter of the phone.</p>
 </section>
 <section class="box " id="news" aria-labelledby="news-h"><h2 class="tag" id="news-h">a news feed will not add or shows nothing</h2>
-<p>The news panel reads any RSS or Atom feed. It only fetches while it is on screen, so it needs the internet then.</p>
-<ol class="steps"><li><code>no feed on that page</code>: the site does not point to a feed. Look on the site for an RSS link and add that address instead.</li><li><code>not a feed</code> or <code>that is not a web address</code>: check for a typo. A full address like <code>https://bbc.co.uk/news</code> and a plain site name like <code>bbc.co.uk</code> both work.</li><li><code>that feed is already in the list</code>: it is there. Hold the panel and tap <code>feeds</code> to see it.</li><li>A feed says <code>failed ›</code> in <code>feeds</code>: tap it to see the last try and why. Sites that ask us to wait or do not let us in often work again later. Tap <code>refresh</code>.</li><li>The panel shows one feed only: hold it, <code>feeds</code>, <code>all feeds</code>.</li></ol><p>Removed a default by mistake? <code>feeds</code>, <code>put back the defaults</code>. See <a href="cookbook.html#newsfeeds">your own news feeds</a>.</p>
+<p>The news panel reads any RSS or Atom feed. It fetches data only while it is on screen. It needs the internet at that time.</p>
+<ol class="steps"><li><code>no feed on that page</code>: The site does not point to a feed. Look on the site for an RSS link. Add that address instead.</li><li><code>not a feed</code> or <code>that is not a web address</code>: Check for a typing error. A full address such as <code>https://bbc.co.uk/news</code> works. A plain site name such as <code>bbc.co.uk</code> also works.</li><li><code>that feed is already in the list</code>: The feed is in the list. Hold the panel and tap <code>feeds</code> to see it.</li><li>A feed shows <code>failed ›</code> in <code>feeds</code>: Tap it to see the last try and the reason. Some sites ask us to wait, or do not let us in. These sites often work again later. Tap <code>refresh</code>.</li><li>The panel shows only one feed: Hold the panel, then tap <code>feeds</code>, <code>all feeds</code>.</li></ol><p>Did you remove a default feed by mistake? Tap <code>feeds</code>, <code>put back the defaults</code>. See <a href="cookbook.html#newsfeeds">your own news feeds</a>.</p>
 </section>
 <section class="box " id="lan" aria-labelledby="lan-h"><h2 class="tag" id="lan-h">home network out of reach</h2>
-<p>On newer Android, reaching devices on your own wifi needs local network access.</p>
-<ol class="steps"><li>Allow it when Phosphor asks.</li><li>Missed it? Android settings, apps, Phosphor, permissions, and allow nearby devices or local network.</li></ol>
+<p>On newer Android, local network access lets the phone reach devices on your own wifi.</p>
+<ol class="steps"><li>Allow it when Phosphor asks.</li><li>If you missed the request, open Android settings, apps, Phosphor, permissions. Allow nearby devices or local network.</li></ol>
 </section>
 <section class="box " id="battery" aria-labelledby="battery-h"><h2 class="tag" id="battery-h">the battery drains fast</h2>
 <p>Motion, crt effects and many live panels redraw the screen often.</p>
-<ol class="steps"><li>Open settings and search for <code>frame rate</code>. Set it to 30.</li><li>Turn crt off, or pick a look without motion.</li><li>Dark themes save the most on OLED screens.</li></ol><p>Battery saver lowers the frame rate for you unless you picked one.</p>
+<ol class="steps"><li>Open settings and search for <code>frame rate</code>. Set it to 30.</li><li>Turn crt off, or pick a look without motion.</li><li>Use a dark theme. Dark themes save the most battery on OLED screens.</li></ol><p>Battery saver lowers the frame rate for you, unless you picked a frame rate.</p>
 </section>
 <section class="box " id="replyfail" aria-labelledby="replyfail-h"><h2 class="tag" id="replyfail-h">reply says could not send</h2>
 <p>The messaging app refused the reply. Phosphor did not keep your text.</p>
-<ol class="steps"><li>Open the messaging app once, then try the reply again.</li><li>Check that Phosphor still has notification access: setup guide, step 3.</li><li>If it still fails, answer in the app itself.</li></ol>
+<ol class="steps"><li>Open the messaging app once. Then try the reply again.</li><li>Make sure that Phosphor still has notification access: setup guide, step 3.</li><li>If the reply still fails, answer in the messaging app.</li></ol>
 </section>
 <section class="box " id="lost" aria-labelledby="lost-h"><h2 class="tag" id="lost-h">something is gone</h2>
-<p>Phosphor hides most things. It does not delete them.</p>
-<ol class="steps"><li>A hidden app: settings, <code>home</code>, <code>hidden apps</code>, tap it.</li><li>A panel: hold empty space, <code>edit layout</code>, and look on each page, or add it again.</li><li>Just changed something? Most menus have <code>undo</code>.</li></ol>
+<p>Phosphor hides most items. It does not delete them.</p>
+<ol class="steps"><li>For a hidden app, open settings, <code>home</code>, <code>hidden apps</code>. Tap the app.</li><li>For a panel, hold empty space and tap <code>edit layout</code>. Look on each page, or add the panel again.</li><li>If you just changed something, use <code>undo</code>. Most menus have it.</li></ol>
 </section>
 <section class="box " id="panelrow" aria-labelledby="panelrow-h"><h2 class="tag" id="panelrow-h">i cannot find a panel setting</h2>
-<p>Since 3.30 every panel menu is short, and a setting sits in one of three places.</p>
-<ol class="steps"><li>Hold the panel and let go. Check <code>shows</code> for parts and motion, <code>look</code> for its look, and <code>options</code> for the rest.</li><li>Still not there? Open settings, <code>panels</code>, and pick the panel kind. Or search settings for the word.</li><li>No move or size rows? Tap <code>place</code>, then <code>rearrange</code>: tap where the panel goes, or drag its ◢ corner to size it. See <a href="guide.html#panelsettings">all panel settings</a>.</li></ol>
+<p>Since 3.30, every panel menu is short. Each setting is in one of three places.</p>
+<ol class="steps"><li>Hold the panel, then let go. Check <code>shows</code> for parts and motion. Check <code>look</code> for the look of the panel. Check <code>options</code> for the other settings.</li><li>If the setting is not there, open settings, <code>panels</code>. Pick the panel kind. Or search settings for the word.</li><li>If you see no move or size rows, tap <code>place</code>, then <code>rearrange</code>. Tap where the panel goes. Or drag its ◢ corner to change the size. See <a href="guide.html#panelsettings">all panel settings</a>.</li></ol>
 </section>
 <section class="box " id="reset" aria-labelledby="reset-h"><h2 class="tag" id="reset-h">start again from fresh</h2>
-<p>When too much has changed, a clean start is quicker.</p>
-<ol class="steps"><li>Hold empty space or tap ◆, <code>help</code>, then <code>reset to defaults</code> at the end.</li><li>Confirm with <code>yes, reset it</code>.</li></ol><p>Changed your mind? The same place offers <code>bring back the saved copy</code>.</p>
+<p>If you changed too much, a clean start is quicker.</p>
+<ol class="steps"><li>Hold empty space or tap ◆. Tap <code>help</code>. Then tap <code>reset to defaults</code> at the end.</li><li>Confirm with <code>yes, reset it</code>.</li></ol><p>Did you change your mind? The same place has <code>bring back the saved copy</code>.</p>
 </section>
 </main>
 <footer>
@@ -113,7 +113,7 @@
     <li><a href="https://github.com/Zanoshky/phosphor-launcher/issues">Issues</a></li>
     <li><a href="https://github.com/Zanoshky/phosphor-launcher/blob/main/LICENSE">License</a></li>
   </ul>
-  <p>Marko shares the guide text and images under CC BY 4.0. The Phosphor app itself is proprietary. Made by Marko Zanoski.</p>
+  <p>Marko shares the guide text and images under CC BY 4.0. The Phosphor app itself is proprietary. Marko Zanoski made Phosphor.</p>
 </footer>
 </div>
 </body>
