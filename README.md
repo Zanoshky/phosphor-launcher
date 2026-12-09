@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/img/phone-1-home.webp" width="320" alt="The Phosphor home screen">
+  <img src="docs/img/look-house.webp" width="320" alt="The Phosphor home screen">
 </p>
 
 This repo is the public home for Phosphor users. It has the user guide, bug reports and feature requests. The app is a paid Android launcher. Its source code is not here.
