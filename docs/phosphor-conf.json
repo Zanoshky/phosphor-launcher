@@ -1,7 +1,7 @@
 {
   "app": "phosphor",
   "file": "phosphor.conf",
-  "version": "3.45",
+  "version": "3.53",
   "format": "Hyprland style: section { key = value }, # comments, one setting per line",
   "sections": [
     { "name": "general", "about": "The look and feel of the whole home: colours, background, the home itself, the app list, music and the lock screen and screen saver." },
@@ -23,6 +23,7 @@
     { "section": "general", "key": "theme_night", "group": "", "kind": "word", "default": "none", "values": ["none", "phosphor", "amber", "matrix", "ice", "crimson", "violet", "cyan", "sakura", "toxic", "navy", "paper", "chalk", "riso", "forest", "evergreen", "eink", "catppuccin-mocha", "tokyo-night", "gruvbox", "nord", "catppuccin-latte", "dracula", "rose-pine", "everforest", "kanagawa", "catppuccin-macchiato"], "about": "The theme used at night when theme_auto is on. none keeps the main theme." },
     { "section": "general", "key": "night_filter", "group": "", "kind": "word", "default": "0", "values": ["0", "10", "20", "30", "40", "50", "60", "70", "80"], "about": "A warm night filter over the home, in percent. 0 is off." },
     { "section": "general", "key": "see_through", "group": "", "kind": "int", "default": "0", "min": 0, "max": 3, "about": "How much of your picture shows through the panels. 0 is automatic, 3 is the most." },
+    { "section": "general", "key": "picture_strength", "group": "", "kind": "text", "default": "auto", "about": "How strong your picture is, from 0 to 100 percent, or auto. auto keeps the picture's own strength and see_through." },
     { "section": "general", "key": "text_size", "group": "", "kind": "word", "default": "medium", "values": ["small", "medium", "large"], "about": "How big the letters are everywhere." },
     { "section": "general", "key": "clock_font", "group": "", "kind": "word", "default": "block", "values": ["block", "round", "led", "ascii", "shade", "round_led"], "about": "The big letters the clock is drawn with." },
     { "section": "general", "key": "mono", "group": "", "kind": "word", "default": "system", "values": ["system", "vt323"], "about": "The font of the text. system uses the phone font. vt323 uses the built in terminal font." },
@@ -54,6 +55,7 @@
     { "section": "general", "key": "dock_apps", "group": "", "kind": "int", "default": "5", "min": 3, "max": 8, "about": "The most apps the dock shows." },
     { "section": "general", "key": "dock_fill", "group": "", "kind": "bool", "default": "true", "about": "The dock fills its row. false keeps the apps together." },
     { "section": "general", "key": "dock_full_names", "group": "", "kind": "bool", "default": "false", "about": "Shows the full app names in the dock, not short ones." },
+    { "section": "general", "key": "app_names", "group": "", "kind": "word", "default": "lowercase", "values": ["as_written", "lowercase"], "about": "How app names look in the apps list, on a shelf and in the dock. lowercase is the launcher look. as_written shows capital letters as the app wrote them." },
     { "section": "general", "key": "shelf_icons", "group": "", "kind": "word", "default": "theme_inks", "values": ["theme_inks", "real_colours", "letters", "as_drawn", "as_drawn_tinted"], "about": "How app icons look on a shelf: in theme colours, in real colours, as letters, or as drawn." },
     { "section": "general", "key": "shelf_labels", "group": "", "kind": "word", "default": "auto", "values": ["auto", "on", "off"], "about": "Shows the app names under the icons of a shelf. auto decides from the room." },
     { "section": "general", "key": "two_step", "group": "", "kind": "bool", "default": "true", "about": "A short pull down shows a small sheet first. A long pull opens it fully." },

@@ -1,4 +1,4 @@
-# phosphor.conf reference for Phosphor 3.45
+# phosphor.conf reference for Phosphor 3.53
 # Hyprland style: section { key = value }, # comments, one setting per line.
 # Every option is shown as key = default, with its kind, range and meaning above it.
 # An option that is not in your file keeps its default. An option marked unset has no default value.
@@ -59,6 +59,9 @@ general {
     # whole number, 0 to 3. How much of your picture shows through the panels. 0 is automatic, 3 is
     # the most.
     see_through = 0
+    # text. How strong your picture is, from 0 to 100 percent, or auto. auto keeps the picture's own
+    # strength and see_through.
+    picture_strength = auto
     # one of the words, small, medium, large. How big the letters are everywhere.
     text_size = medium
     # one of the words, block, round, led, ascii, shade, round_led. The big letters the clock is drawn
@@ -135,6 +138,10 @@ general {
     dock_fill = true
     # on or off. Shows the full app names in the dock, not short ones.
     dock_full_names = false
+    # one of the words, as_written, lowercase. How app names look in the apps list, on a shelf and in
+    # the dock. lowercase is the launcher look. as_written shows capital letters as the app wrote
+    # them.
+    app_names = lowercase
     # one of the words, theme_inks, real_colours, letters, as_drawn, as_drawn_tinted. How app icons
     # look on a shelf: in theme colours, in real colours, as letters, or as drawn.
     shelf_icons = theme_inks
