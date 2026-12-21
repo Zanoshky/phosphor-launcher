@@ -7,7 +7,7 @@
 // Writes docs/config.html, docs/<app>.conf.txt, docs/<app>-conf.json, docs/llms.txt.
 // The page frame (head links, skip link, header, footer) comes from docs/index.html.
 // An optional scripts/conf-lab.html (a <style> block, a <section> and a <script>)
-// is placed above the editor.
+// is placed above the editor. After it runs, run python3 seo.py (canonical, og tags, JSON-LD, sitemap).
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
