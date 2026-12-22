@@ -1,7 +1,7 @@
 {
   "app": "phosphor",
   "file": "phosphor.conf",
-  "version": "3.53",
+  "version": "3.54",
   "format": "Hyprland style: section { key = value }, # comments, one setting per line",
   "sections": [
     { "name": "general", "about": "The look and feel of the whole home: colours, background, the home itself, the app list, music and the lock screen and screen saver." },
@@ -50,6 +50,7 @@
     { "section": "general", "key": "animations", "group": "", "kind": "bool", "default": "true", "about": "Panel and menu animations. false removes them and saves battery." },
     { "section": "general", "key": "ripples", "group": "", "kind": "bool", "default": "true", "about": "A ripple where you touch the screen." },
     { "section": "general", "key": "status_bar", "group": "", "kind": "bool", "default": "false", "about": "Shows the status bar of Android above the home." },
+    { "section": "general", "key": "nav_band", "group": "", "kind": "word", "default": "off", "values": ["off", "fade", "solid"], "about": "What sits behind three button navigation. off lets the picture run under the buttons, fade lets the theme background rise from the edge, solid puts the buttons on a band of it." },
     { "section": "general", "key": "top_bar", "group": "", "kind": "bool", "default": "true", "about": "Shows the top bar of the home with the time and the battery." },
     { "section": "general", "key": "dock", "group": "", "kind": "bool", "default": "true", "about": "Shows the dock of apps at the bottom." },
     { "section": "general", "key": "dock_apps", "group": "", "kind": "int", "default": "5", "min": 3, "max": 8, "about": "The most apps the dock shows." },

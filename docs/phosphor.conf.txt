@@ -1,4 +1,4 @@
-# phosphor.conf reference for Phosphor 3.53
+# phosphor.conf reference for Phosphor 3.54
 # Hyprland style: section { key = value }, # comments, one setting per line.
 # Every option is shown as key = default, with its kind, range and meaning above it.
 # An option that is not in your file keeps its default. An option marked unset has no default value.
@@ -128,6 +128,10 @@ general {
     ripples = true
     # on or off. Shows the status bar of Android above the home.
     status_bar = false
+    # one of the words, off, fade, solid. What sits behind three button navigation. off lets the
+    # picture run under the buttons, fade lets the theme background rise from the edge, solid puts the
+    # buttons on a band of it.
+    nav_band = off
     # on or off. Shows the top bar of the home with the time and the battery.
     top_bar = true
     # on or off. Shows the dock of apps at the bottom.
