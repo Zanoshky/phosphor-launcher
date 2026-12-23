@@ -1,7 +1,7 @@
 {
   "app": "phosphor",
   "file": "phosphor.conf",
-  "version": "3.55",
+  "version": "3.56",
   "format": "Hyprland style: section { key = value }, # comments, one setting per line",
   "sections": [
     { "name": "general", "about": "The look and feel of the whole home: colours, background, the home itself, the app list, music and the lock screen and screen saver." },
@@ -95,6 +95,7 @@
     { "section": "general", "key": "lock_notifs", "group": "", "kind": "word", "default": "names", "values": ["off", "names", "full"], "about": "What the lock screen shows of notifications: nothing, app names, or the full text." },
     { "section": "general", "key": "lock_sky", "group": "", "kind": "word", "default": "weather", "values": ["weather", "rain", "snow", "stars", "off"], "about": "The sky behind the lock screen. weather follows the real weather." },
     { "section": "general", "key": "lock_motion", "group": "", "kind": "bool", "default": "true", "about": "Lets the lock screen move." },
+    { "section": "general", "key": "lock_glow", "group": "", "kind": "bool", "default": "true", "about": "Lets the clock and the text on the lock screen glow. off prints them crisp." },
     { "section": "general", "key": "lock_stat", "group": "", "kind": "word", "default": "off", "values": ["off", "battery", "day", "year", "weather", "steps", "holidays", "moon"], "about": "One extra number or line on the lock screen. off shows none." },
     { "section": "general", "key": "dream_theme", "group": "", "kind": "word", "default": "home", "values": ["home", "phosphor", "amber", "matrix", "ice", "crimson", "violet", "cyan", "sakura", "toxic", "navy", "paper", "chalk", "riso", "forest", "evergreen", "eink", "catppuccin-mocha", "tokyo-night", "gruvbox", "nord", "catppuccin-latte", "dracula", "rose-pine", "everforest", "kanagawa", "catppuccin-macchiato"], "about": "The theme of the screen saver. home uses the theme of the home." },
     { "section": "general", "key": "dream_readings", "group": "", "kind": "bool", "default": "true", "about": "Shows the battery readings on the screen saver while it charges." },

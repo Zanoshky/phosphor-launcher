@@ -1,4 +1,4 @@
-# phosphor.conf reference for Phosphor 3.55
+# phosphor.conf reference for Phosphor 3.56
 # Hyprland style: section { key = value }, # comments, one setting per line.
 # Every option is shown as key = default, with its kind, range and meaning above it.
 # An option that is not in your file keeps its default. An option marked unset has no default value.
@@ -229,6 +229,8 @@ general {
     lock_sky = weather
     # on or off. Lets the lock screen move.
     lock_motion = true
+    # on or off. Lets the clock and the text on the lock screen glow. off prints them crisp.
+    lock_glow = true
     # one of the words, off, battery, day, year, weather, steps, holidays, moon. One extra number or
     # line on the lock screen. off shows none.
     lock_stat = off
