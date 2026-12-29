@@ -604,8 +604,8 @@ windows {
     # one of the words, list, channels, radar. The look of the wifi window. Pick one of the values.
     wifi_style = list
     # ---- wordclock ----
-    # one of the words, auto, english, deutsch. The language of the word clock. auto follows the
-    # phone.
+    # one of the words, auto, english, deutsch, espanol, francais, italiano, indonesia. The language
+    # of the word clock. auto follows the phone.
     wordclock_language = auto
     # on or off. Shows the date in the word clock.
     wordclock_date = true

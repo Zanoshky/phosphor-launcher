@@ -233,7 +233,7 @@
     { "section": "windows", "key": "uptime_style", "group": "uptime", "kind": "word", "default": "status", "values": ["status", "terminal", "graph"], "about": "The look of the uptime window. Pick one of the values." },
     { "section": "windows", "key": "wifi_band", "group": "wifi", "kind": "word", "default": "all", "values": ["all", "2.4", "5", "6"], "about": "Which wifi band the wifi window lists." },
     { "section": "windows", "key": "wifi_style", "group": "wifi", "kind": "word", "default": "list", "values": ["list", "channels", "radar"], "about": "The look of the wifi window. Pick one of the values." },
-    { "section": "windows", "key": "wordclock_language", "group": "wordclock", "kind": "word", "default": "auto", "values": ["auto", "english", "deutsch"], "about": "The language of the word clock. auto follows the phone." },
+    { "section": "windows", "key": "wordclock_language", "group": "wordclock", "kind": "word", "default": "auto", "values": ["auto", "english", "deutsch", "espanol", "francais", "italiano", "indonesia"], "about": "The language of the word clock. auto follows the phone." },
     { "section": "windows", "key": "wordclock_date", "group": "wordclock", "kind": "bool", "default": "true", "about": "Shows the date in the word clock." },
     { "section": "windows", "key": "wordclock_greeting", "group": "wordclock", "kind": "bool", "default": "true", "about": "Shows a greeting in the word clock." },
     { "section": "windows", "key": "air_scale", "group": "air", "kind": "word", "default": "eu", "values": ["us", "eu"], "about": "The air quality scale: us or eu." },
