@@ -17,7 +17,7 @@
   <img src="docs/img/look-house.webp" width="320" alt="The Phosphor home screen">
 </p>
 
-This repo is the public home for Phosphor users. It has the user guide, bug reports and feature requests. The app is a paid Android launcher. Its source code is not here.
+This repo is the public home for Phosphor users. It has the user guide, bug reports and feature requests. The app is a free Android launcher, with an optional Pro. Its source code is not here.
 
 ## Quick start
 
