@@ -1,4 +1,4 @@
-# phosphor.conf reference for Phosphor 3.63
+# phosphor.conf reference for Phosphor 3.67
 # Hyprland style: section { key = value }, # comments, one setting per line.
 # Every option is shown as key = default, with its kind, range and meaning above it.
 # An option that is not in your file keeps its default. An option marked unset has no default value.
@@ -10,8 +10,14 @@
 general {
     # one of the words, phosphor, amber, matrix, ice, crimson, violet, cyan, sakura, toxic, navy,
     # paper, chalk, riso, forest, evergreen, eink, catppuccin-mocha, tokyo-night, gruvbox, nord,
-    # catppuccin-latte, dracula, rose-pine, everforest, kanagawa, catppuccin-macchiato. The colour
-    # theme of the home. Only the built in themes can be named here.
+    # catppuccin-latte, dracula, rose-pine, everforest, kanagawa, catppuccin-macchiato, prism,
+    # pure-black, pure-white, gold, ember, jade, orchid, rosegold, blueprint, dune, nebula, miami,
+    # glacier, c128, gruvbox-material, rose-pine-moon, solarized-dark, tokyo-night-storm,
+    # kanagawa-dragon, rose-pine-dawn, one-dark, matte-black, catppuccin-frappe, tokyo-night-moon,
+    # oxocarbon, synthwave-84, osaka-jade, flexoki-light, monokai-pro, lumon, ristretto, cyberdream,
+    # hackerman, ethereal, c64, vt320, night-red, night-blue, night-yellow, night-pink, night-rose,
+    # night-green, day-blue, day-pink, day-green, day-orange, day-violet. The colour theme of the
+    # home. Only the built in themes can be named here.
     theme = phosphor
     # one of the words, plain, cats_paw, dragon_sunset, falcon_heavy, kennedy_sunset,
     # apollo_earthrise, iss_aurora, great_wave. The picture behind the panels. plain shows only the
@@ -45,13 +51,13 @@ general {
     theme_auto = off
     # one of the words, none, phosphor, amber, matrix, ice, crimson, violet, cyan, sakura, toxic,
     # navy, paper, chalk, riso, forest, evergreen, eink, catppuccin-mocha, tokyo-night, gruvbox, nord,
-    # catppuccin-latte, dracula, rose-pine, everforest, kanagawa, catppuccin-macchiato. The theme used
-    # by day when theme_auto is on. none keeps the main theme.
+    # catppuccin-latte, dracula, rose-pine, everforest, kanagawa, catppuccin-macchiato, prism. The
+    # theme used by day when theme_auto is on. none keeps the main theme.
     theme_day = none
     # one of the words, none, phosphor, amber, matrix, ice, crimson, violet, cyan, sakura, toxic,
     # navy, paper, chalk, riso, forest, evergreen, eink, catppuccin-mocha, tokyo-night, gruvbox, nord,
-    # catppuccin-latte, dracula, rose-pine, everforest, kanagawa, catppuccin-macchiato. The theme used
-    # at night when theme_auto is on. none keeps the main theme.
+    # catppuccin-latte, dracula, rose-pine, everforest, kanagawa, catppuccin-macchiato, prism. The
+    # theme used at night when theme_auto is on. none keeps the main theme.
     theme_night = none
     # one of the words, 0, 10, 20, 30, 40, 50, 60, 70, 80. A warm night filter over the home, in
     # percent. 0 is off.
@@ -196,8 +202,8 @@ general {
     album_back = true
     # one of the words, home, phosphor, amber, matrix, ice, crimson, violet, cyan, sakura, toxic,
     # navy, paper, chalk, riso, forest, evergreen, eink, catppuccin-mocha, tokyo-night, gruvbox, nord,
-    # catppuccin-latte, dracula, rose-pine, everforest, kanagawa, catppuccin-macchiato. The theme of
-    # the lock screen. home uses the theme of the home.
+    # catppuccin-latte, dracula, rose-pine, everforest, kanagawa, catppuccin-macchiato, prism. The
+    # theme of the lock screen. home uses the theme of the home.
     lock_theme = home
     # one of the words, big, small. The size of the clock on the lock screen.
     lock_clock_style = big
@@ -236,8 +242,8 @@ general {
     lock_stat = off
     # one of the words, home, phosphor, amber, matrix, ice, crimson, violet, cyan, sakura, toxic,
     # navy, paper, chalk, riso, forest, evergreen, eink, catppuccin-mocha, tokyo-night, gruvbox, nord,
-    # catppuccin-latte, dracula, rose-pine, everforest, kanagawa, catppuccin-macchiato. The theme of
-    # the screen saver. home uses the theme of the home.
+    # catppuccin-latte, dracula, rose-pine, everforest, kanagawa, catppuccin-macchiato, prism. The
+    # theme of the screen saver. home uses the theme of the home.
     dream_theme = home
     # on or off. Shows the battery readings on the screen saver while it charges.
     dream_readings = true
@@ -762,6 +768,11 @@ windows {
     # list. The windows that get scanlines over their glass, as a list of window kinds. Only the clock
     # is used now. none turns them off.
     scanlines = none
+    # ---- panel ----
+    # list. A colour of its own for single panels, as a list of kind:colour, like wordclock:mix,
+    # weather:blue. The colours are red, orange, yellow, green, cyan, blue, purple, pink, and mix,
+    # which gives each kind of text its own colour. none lets every panel follow the theme.
+    panel_colours = none
     # ---- pomodoro ----
     # whole number, 1 to 99. The length of a focus round, in minutes.
     pomodoro_focus = 25
