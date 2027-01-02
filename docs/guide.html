@@ -682,7 +682,7 @@
 <p>Under settings, open <code>motion and battery</code>. It has these rows:</p>
 <dl class="keys">
   <dt>frame rate</dt><dd>Choose 30, 60 (the default) or max. It sets everything that moves on its own. Idle animations follow it too (3.50). Touch and scroll always run at the screen's full rate.</dd>
-  <dt>animations</dt><dd>Choose off to keep the motion still.</dd>
+  <dt>animations</dt><dd>Choose off to keep the motion still. Menus then open at once and a pressed row lights without a spring (3.68).</dd>
   <dt>touch ripples</dt><dd>A ripple shows where you touch.</dd>
   <dt>page swipe line</dt><dd>The bright line shows where two pages meet as you swipe.</dd>
   <dt>letters by the line</dt><dd>The line leaves a flicker on the letters.</dd>
@@ -855,6 +855,7 @@
 
 <ul class="term">
   <li>Everything you touch has a target of at least 48dp.</li>
+  <li>The back and close buttons of a menu have a touch area of 56dp (3.68). A mouse tones the row under it. A keyboard walks an open menu: the arrow keys and Tab move, Enter runs the row and Escape goes back. This helps on tablets and Chromebooks.</li>
   <li>Phosphor lifts text to a 7:1 contrast on its background in every theme. The big clock follows the 3:1 rule for large text.</li>
   <li>TalkBack reads every button, row and panel. The tour announces each step.</li>
   <li>Phosphor follows the system font size up to 200%. With large text, each page becomes one full size panel. Menus wrap long titles and values. They do not cut them.</li>
